@@ -126,7 +126,7 @@ def main():
                 # parece nome de skill
                 if cit in nomes or cit in EXTERNAS:
                     continue
-                if cit.endswith(("-vX", "-ano")) or cit.startswith(("briefing-", "repertorio-", "benchmark-", "content-", "frontend-", "canvas-", "seo-audit", "ai-seo", "ad-creative", "marketing-", "short-form", "hook-system", "carousel-", "reverse-", "pillar-", "competitor-", "customer-", "programmatic-", "print-color", "break-", "text-wrap", "box-sizing", "social-media", "web-artifacts", "algorithmic-", "page-", "table-header")):
+                if cit.endswith(("-vX", "-ano")) or cit.startswith(("briefing-", "repertorio-", "benchmark-", "content-", "frontend-", "canvas-", "seo-audit", "ai-seo", "ad-creative", "marketing-", "short-form", "hook-system", "carousel-", "reverse-", "pillar-", "competitor-", "customer-", "programmatic-", "print-color", "photocraft-", "break-", "text-wrap", "box-sizing", "social-media", "web-artifacts", "algorithmic-", "page-", "table-header")):
                     continue
                 avisos.append(f"{md.relative_to(RAIZ)}: `{cit}` parece nome de skill e não existe neste plugin")
         # nome simples de arquivo de referência citado dentro da mesma pasta
@@ -146,7 +146,7 @@ def main():
               "skills/design-documentos/scripts/html_para_pdf.py", "skills/design-documentos/scripts/conferir_pdf.py",
               "skills/brand-kit/assets/manual-base.html", "skills/brand-kit/scripts/inventario_marca.py", "skills/brand-kit/scripts/check_svg.py",
               "skills/sem-cara-de-ia/scripts/snapshot.mjs", "skills/sem-cara-de-ia/scripts/story.mjs", "skills/sem-cara-de-ia/scripts/story-path.mjs",
-              "skills/sem-cara-de-ia/LICENCA-CC-BY-4.0.txt", "skills/arte/references/linguagens-visuais.md", "skills/metodo-orbe/references/vicios-de-ia.md", "skills/metodo-orbe/references/perguntas-em-caixa.md",
+              "skills/sem-cara-de-ia/LICENCA-CC-BY-4.0.txt", "skills/arte/references/linguagens-visuais.md", "skills/metodo-orbe/references/vicios-de-ia.md", "skills/metodo-orbe/references/perguntas-em-caixa.md", "skills/montar-arte/scripts/montar_arte.py",
               "LICENCAS-TERCEIROS.md"):
         if not (RAIZ / a).is_file():
             erros.append(f"falta {a}")

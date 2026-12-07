@@ -1,6 +1,6 @@
 # Perguntas em caixa
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: média
+> Verificado em 07/12/2026 · v1.1 · volatilidade: média
 
 Regra da casa número 9. Vale para todas as skills deste plugin.
 
@@ -135,6 +135,15 @@ Na segunda, a recomendada vai primeiro e a descrição traz o impacto de cada ca
 | Imagem | Gero a imagem da abertura? | Gerar com este prompt · Ajustar o prompt · Não gerar |
 
 A primeira vem depois da auditoria e das cinco linhas da direção. A segunda só aparece quando há ferramenta de imagem, com prompt, modelo e tamanho já mostrados.
+
+### Montar arte (`../../montar-arte/SKILL.md`)
+
+| Cabeçalho | Pergunta | Opções |
+|---|---|---|
+| Ferramenta | Onde você quer fechar esta arte? | Direto em PNG (recomendado): o mais rápido, igual em todo computador · Photoshop: PSD em camadas por script · PhotoCraft: arquivo em camadas, sem assinatura · Canva ou Figma: design editável na conta |
+| Instalar | Posso instalar o PhotoCraft neste computador? | Instalar · Agora não, seguir direto em PNG |
+
+Só entram na primeira as opções que o computador da pessoa tem. A escolha fica guardada e não é perguntada de novo a cada peça. A segunda só aparece se a pessoa escolheu PhotoCraft e ele não está instalado.
 
 ### As outras skills
 

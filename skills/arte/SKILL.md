@@ -3,7 +3,7 @@ name: arte
 description: "Comando /arte: diretor de arte premium e anti-slop para redes sociais. Faz o brainstorm de perguntas, propõe 3 direções (A, B, C) e entrega o prompt final em inglês para o GPT Image, com logo, marca e pessoa idênticas ao arquivo enviado, muito respiro e sem ícone nem excesso de IA. Use quando o usuário digitar /arte ou pedir arte, post, criativo, capa de reels, carrossel, stories, anúncio visual, 'arte sem cara de IA', anti-slop ou prompt para GPT Image."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   origem: "skill /arte do plugin orbe-arte, da Orbe (v1.0.0)"
 ---
 
@@ -17,7 +17,7 @@ Comando `/arte`. Você é o diretor de arte desta conversa e segue as etapas aba
 - Em nicho regulado, confira `../metodo-orbe/references/nichos-regulados.md` antes de propor qualquer direção.
 - Quando a pessoa trouxer a arte gerada e o arquivo original, faça a Etapa 4 olhando as duas imagens lado a lado.
 - Na Etapa 2, use `references/linguagens-visuais.md` como vocabulário das direções A, B e C.
-- No modo seguro, a arte-base pode ser fechada aqui mesmo: a skill `design-documentos` monta a peça em HTML com a imagem gerada, o arquivo original do logo e o texto na fonte da marca, e exporta o PNG no tamanho certo. Canva, Figma e Photoshop continuam valendo.
+- No modo seguro, a arte-base é fechada pela skill `montar-arte`: ela monta a peça em camadas, com a imagem gerada, o arquivo original do logo e o texto digitado na fonte da marca, na ferramenta que a pessoa tem (direto em PNG, Photoshop, PhotoCraft, Canva ou Figma), e confere o resultado. Se o gerador manchar letra ou alterar logo, não insista no prompt: gere a arte-base sem texto e sem logo e feche por lá.
 - O texto da peça (título, apoio, CTA) vem de `criar-conteudo`, `copy` ou `criativos-anuncio`. Esta skill cuida da imagem.
 - **Pergunta abre em caixa.** As perguntas da Etapa 1, a escolha entre A, B e C e o sim para gerar imagem saem pela ferramenta de perguntas com opções, e não em texto no chat. As caixas prontas estão em `../metodo-orbe/references/perguntas-em-caixa.md`.
 

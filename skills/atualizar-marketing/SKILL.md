@@ -3,7 +3,7 @@ name: atualizar-marketing
 description: "Pesquisa de mercado e autoatualização do plugin orbe-marketing. Use quando pedirem para atualizar o plugin de marketing, pesquisar o que mudou no mercado, checar mudanças do Instagram, TikTok, WhatsApp, Google ou das respostas de IA, revisar tendências, conferir normas de nicho regulado, ou digitarem /atualizar-marketing. Pesquisa fontes primárias, compara com o que as skills afirmam hoje, propõe as mudanças com diff para aprovação e registra a rodada."
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Atualizar marketing
@@ -32,6 +32,7 @@ Leia antes: `../metodo-orbe/SKILL.md` (regras 4 e 5: número sem fonte não exis
 | `brand-kit/references/entregaveis-e-qa.md` | Baixa | 180 dias | Tamanhos de peça por canal, contra `estado-do-mercado.md` |
 | `brand-kit/references/exemplo-brandkit-orbe.md` | Média | sob demanda | Só quando a Orbe revisar a própria identidade |
 | `perguntas-em-caixa.md` | Média | 90 dias | Nome e limites da ferramenta de perguntas em cada ambiente (Claude Code, Cowork, chat) e as caixas que a equipe pediu para mudar |
+| `montar-arte/references/adobe.md`, `photocraft.md`, `canva-e-figma.md` | Alta | 30 dias | Versão e maturidade do PhotoCraft, abertura do MCP local da Adobe, ferramentas dos conectores do Canva e da Figma, regra de licença, e o que a equipe relatou ao usar cada rota |
 | `vicios-de-ia.md` | Alta | 30 dias | Vícios novos que a equipe pegou em revisão e o que mudou nos geradores de texto e de imagem |
 | `sem-cara-de-ia/references/sinais.md`, `visuais.md`, `video-antes-e-depois.md` | Média | 90 dias | Repositório heydamir/unslop: sinais, passadas e scripts novos |
 | `arte/references/linguagens-visuais.md` | Média | 90 dias | Referências de alto padrão salvas pela equipe no trimestre |

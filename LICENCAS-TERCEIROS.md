@@ -80,6 +80,10 @@ A skill `arte` é a skill /arte do plugin orbe-arte, criada pela Orbe (v1.0.0, r
 
 Mentoria Agência de Valor (Programa ACES): as skills `av-design-system` e `av-brand-engine`, recebidas pela Orbe como aluna. Não trazem licença aberta, então nada foi copiado: nem texto, nem código, nem modelo. Ficaram as ideias de método, reescritas do zero em `brand-kit/references/regras-da-marca.md` e `brand-kit/scripts/inventario_marca.py`: um arquivo de marca curto que outras skills leem, o índice de arquivos de logo com a tabela "qual usar", a declaração do que a marca não tem, a classificação de logo clara ou escura para escolher o fundo e a conferência de contraste (fórmula pública da WCAG 2). O conteúdo de gestão de agência da mentoria (`av-value-engine`, `aces-library`, arquivos de operação) ficou de fora por decisão da Orbe.
 
+## Ferramentas citadas pela skill montar-arte
+
+A skill `montar-arte` foi escrita pela Orbe. Ela cita e orienta o uso de programas de terceiros, sem incluir código nem arquivo deles: PhotoCraft (storytold/photocraft, MIT ou Apache 2.0), Adobe Photoshop e Illustrator, Canva e Figma. Os nomes são marcas dos respectivos donos. As instruções vêm da documentação pública de cada um e de um guia de terceiros sobre o PhotoCraft, com os links em cada referência.
+
 ## Páginas consultadas, sem conteúdo incorporado
 
 marketing-skills.com, agenticskills.io e mcpmarket.com foram consultados como catálogos. Nenhum texto dessas páginas foi incorporado.

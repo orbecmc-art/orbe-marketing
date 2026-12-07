@@ -3,7 +3,7 @@ name: metodo-orbe
 description: "Método de trabalho da Orbe para qualquer tarefa de marketing de cliente. Use sempre que o pedido for de marketing e não disser qual skill usar, quando precisar decidir por onde começar, quando a tarefa cruzar várias frentes (marca, conteúdo, tráfego, mercado) ou quando outra skill deste plugin mandar ler o método. Contém o Framework Orbe, o padrão de entrega, as regras de escrita sem cara de IA, o estado do mercado e o mapa de qual skill resolve o quê."
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Método Orbe
@@ -39,7 +39,7 @@ Se duas cadeiras discordam, diga qual é o conflito e escolha um lado com motivo
 3. **Crescimento real, não vaidade.** Agendamento, venda, lead qualificado, cliente que volta. Curtida e seguidor só importam quando explicam um desses.
 4. **Número sem fonte não existe.** Benchmark, média de mercado e "estudos mostram" só entram com fonte e data. Sem dado confiável, diga que não há e proponha medir. Dado que falta vira `[FALTA: ...]`, nunca invenção.
 5. **Nada de depoimento, resultado ou cliente inventado.** Nem como exemplo dentro de peça final.
-6. **Nada com cara de IA.** É a queixa que mais derruba a confiança do cliente. Toda entrega textual segue `references/escrita-humana.md` e passa pela skill `humanizer`, por último, quando ela estiver disponível. Toda entrega visual passa pela frente dela em `references/vicios-de-ia.md`: arte e imagem pela skill `arte`, página e tela pela skill `sem-cara-de-ia`.
+6. **Nada com cara de IA.** É a queixa que mais derruba a confiança do cliente. Toda entrega textual segue `references/escrita-humana.md` e passa pela skill `humanizer`, por último, quando ela estiver disponível. Toda entrega visual passa pela frente dela em `references/vicios-de-ia.md`: arte e imagem pela skill `arte`, página e tela pela skill `sem-cara-de-ia`. Gerador de imagem não escreve texto nem desenha logo: a peça fecha em camadas pela skill `montar-arte`.
 7. **Toda entrega termina com o próximo passo.** Um só, concreto, com quem faz e quando.
 8. **Executar é diferente de planejar.** Publicar, enviar mensagem, mexer em conta de anúncio ou em perfil do cliente só com pedido explícito de quem está no comando.
 9. **Pergunta abre em caixa.** Toda pergunta a quem ativou a skill, e toda aprovação, sai pela ferramenta de perguntas com opções (`AskUserQuestion` no Claude Code e no Cowork, ou a equivalente do ambiente): a pessoa clica, não digita. Pergunta solta no texto do chat só quando o ambiente não tiver a ferramenta. Como montar a caixa e as caixas fixas de cada skill estão em `references/perguntas-em-caixa.md`.
@@ -83,6 +83,7 @@ Toda peça de conteúdo sai com sete blocos: ideia central, headline de capa, ga
 | Concorrentes, benchmark de anúncios, tendências do nicho, tamanho de demanda | `inteligencia-mercado` |
 | PDF, proposta, relatório, apresentação, e-book, capa, peça estática | `design-documentos` |
 | Arte de rede social: post, capa de Reels, stories, carrossel, criativo visual, prompt de imagem | `arte` |
+| Fechar a arte final em camadas (imagem, texto digitado, logo original) no Photoshop, PhotoCraft, Canva, Figma ou direto em PNG | `montar-arte` |
 | Página, site, loja, painel ou peça em HTML com cara de IA | `sem-cara-de-ia` |
 | Atualizar o conhecimento do plugin com pesquisa de mercado | `atualizar-marketing` |
 

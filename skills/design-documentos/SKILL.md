@@ -3,7 +3,7 @@ name: design-documentos
 description: "Design de PDFs, documentos e peças estáticas com padrão de estúdio: proposta comercial, relatório mensal, apresentação para cliente, e-book e isca digital, diagnóstico, plano de conteúdo em PDF, one-page, capa, carrossel e post estático. Use sempre que a entrega for um arquivo para o cliente ver ou imprimir, ou quando pedirem 'faz um PDF', 'monta a proposta', 'relatório bonito', 'apresentação', 'e-book', 'diagrama esse conteúdo', 'arte do carrossel', 'melhora o design desse documento' ou /design-documentos. Inclui documento-base em HTML, fontes e scripts que geram e conferem o PDF."
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
 ---
 
 # Design de documentos
@@ -15,6 +15,8 @@ O conteúdo vem primeiro. Se o texto ainda não existe, escreva com a skill cert
 Leia antes: o `brandkit-<cliente>.md` do projeto e `../metodo-orbe/references/escrita-humana.md` para todo texto que aparecer no documento. A seção de tokens do brandkit entra direto no `:root` do documento-base. Se o projeto ainda não tem brandkit, rode `brand-kit` no modo regras antes do primeiro documento do cliente. O manual de marca em 16:9 é da skill `brand-kit`, que usa os scripts daqui.
 
 **Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
+
+Para post estático de uma tela só (imagem de fundo, texto e logo), use a skill `montar-arte`, que trabalha por ficha de camadas e também entrega PSD. Esta skill segue para documento, carrossel e peça de várias páginas.
 
 ## Como o PDF é feito
 

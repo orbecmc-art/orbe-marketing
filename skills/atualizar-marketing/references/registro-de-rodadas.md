@@ -13,6 +13,18 @@ Uma entrada por rodada, a mais nova em cima. Formato fixo:
 - Ficou aberto: <o que não deu para conferir>
 ```
 
+## 07/12/2026 · v1.4.0 do plugin
+
+- Escopo: como fechar post estático sem letra manchada nem logo alterada pelo gerador de imagem, e em que ferramenta. Estudo do PhotoCraft (github.com/storytold/photocraft), do conector e do MCP local da Adobe, do servidor MCP da Figma e do conector do Canva.
+- Mudou: entrou a skill `montar-arte`, com a ficha de montagem em camadas, o script que gera PNG, HTML e o script do Photoshop, e três referências de ferramenta (Adobe, PhotoCraft, Canva e Figma). `arte` passa a fechar a arte-base por ela. O método ganhou a linha da skill e a frase de que gerador não escreve nem desenha logo.
+- Forma de trabalhar: o gerador de imagem faz só a arte-base. Texto é digitado com a fonte da marca e logo entra do arquivo original, na ferramenta que cada pessoa tem. Peça aprovada vira modelo do cliente, em ficha. Uma assinatura da Adobe atende uma pessoa só.
+- Conferido sem mudança: a rota direta foi rodada neste ambiente com fundo, logo e texto de teste. A logo no PNG final bateu com o arquivo original e os avisos de logo ampliada, texto cortado e área segura dispararam.
+- Ficou aberto:
+  - O script do Photoshop teve só a sintaxe conferida. Falta rodar em um Photoshop da equipe.
+  - PhotoCraft, Canva e Figma ainda não foram usados pela Orbe nesta montagem. As instruções do PhotoCraft vêm do README e de um guia de terceiros.
+  - Conferir se o plano do Canva da Orbe permite modelo com campos de dados.
+  - O MCP local da Adobe está previsto para beta fechado no início de 2027. Reavaliar a rota do Photoshop quando abrir.
+
 ## 07/12/2026 · v1.3.0 do plugin
 
 - Escopo: como as skills perguntam e como a entrada de cliente monta o plano. Limites da ferramenta de perguntas conferidos na documentação da Anthropic (1 a 4 perguntas por caixa, 2 a 4 opções, cabeçalho de 12 caracteres, seleção múltipla, campo "Outro").
