@@ -1,0 +1,12 @@
+{
+  "name": "orbe",
+  "description": "Plugins da Orbe Assessoria",
+  "owner": { "name": "Orbe Assessoria" },
+  "plugins": [
+    {
+      "name": "orbe-marketing",
+      "source": "./",
+      "description": "Método da Orbe, onboarding de cliente, conteúdo, copy, criativos, SEO, CRO, inteligência de mercado, design de documentos e rotina de atualização."
+    }
+  ]
+}
