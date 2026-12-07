@@ -3,7 +3,7 @@ name: brand-kit
 description: "Brand kit do cliente: regras de marca para o projeto e brandkit completo. Use quando um cliente entrar e for preciso deixar a marca regrada (cores, tipografia, logo, tom de voz e escrita), quando pedirem brandkit, manual de marca, manual de identidade visual e verbal, guia de estilo, paleta, 'quais são as cores e fontes do cliente', análise de logo, refinamento ou rebranding, ou /brand-kit. Analisa a logo, mede cores e contraste, pesquisa referências, escreve o arquivo de regras que as outras skills leem e monta o manual com aplicações, SVG e PNG. Não se aplica a uma peça isolada sem contexto de marca."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Brand kit
@@ -113,6 +113,7 @@ Use linguagem humana, específica ao negócio e fácil de apresentar. Cada regra
 - Redes sociais devem ter imagens relevantes, mensagens úteis e arquivos individuais prontos para uso. Conteúdo vertical deve ter exemplo em 9:16, enquadramento humano e espaço para legenda e interface. Não entregue um fotograma como se fosse vídeo produzido.
 - Mockups de ambientes precisam de escala, perspectiva, materiais, luz e sombras coerentes. Use o logo oficial como ativo fiel. Não redesenhe a marca por geração de imagem. Quando usar imagens geradas, mantenha claro seu caráter conceitual, na página e no guia de arquivos.
 - A referência visual é uma direção de apresentação, não autorização para copiar ativos de terceiros ou a identidade de outra marca.
+- Marca nova ou refinada não nasce com vício de IA: sem degradê roxo e azul, faísca, esfera brilhante nem símbolo genérico. Confira a proposta contra `../metodo-orbe/references/vicios-de-ia.md`. As artes de aplicação em rede social seguem a skill `arte`.
 
 ## Arquivos obrigatórios no kit completo
 

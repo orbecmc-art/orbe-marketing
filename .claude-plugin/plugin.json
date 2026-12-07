@@ -1,6 +1,6 @@
 {
   "name": "orbe-marketing",
-  "version": "1.1.0",
-  "description": "Marketing da Orbe em um plugin só: método da agência (Framework Orbe), onboarding de cliente com brand kit (cores, tipografia, logo e tom de voz), estratégia e criação de conteúdo, copy, criativos de anúncio, SEO local e busca por IA, CRO, inteligência de mercado, design de PDFs e documentos, e rotina de atualização com pesquisa de mercado.",
+  "version": "1.2.0",
+  "description": "Marketing da Orbe em um plugin só: método da agência (Framework Orbe), onboarding de cliente com brand kit (cores, tipografia, logo e tom de voz), estratégia e criação de conteúdo, copy, criativos de anúncio, SEO local e busca por IA, CRO, inteligência de mercado, design de PDFs e documentos, arte de rede social e correção de página com cara de IA, e rotina de atualização com pesquisa de mercado.",
   "author": { "name": "Orbe Agência" }
 }

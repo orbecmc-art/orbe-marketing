@@ -3,7 +3,7 @@ name: copy
 description: "Texto que vende para os clientes da Orbe: página de serviço, landing page, home, página de produto, bio, e-mail, proposta, roteiro e mensagens de WhatsApp, descrição de produto e revisão de texto existente. Use quando pedirem 'escreve a copy', 'texto da página', 'landing page', 'melhora esse texto', 'roteiro de atendimento', 'mensagem de WhatsApp', 'script de vendas', 'descrição do produto' ou /copy. Para roteiro e legenda de rede social, use criar-conteudo; para texto de anúncio, criativos-anuncio."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Copy
@@ -97,6 +97,7 @@ Diz o que acontece depois do toque. "Agendar avaliação pelo WhatsApp" vence "S
 3. Nicho regulado conferido em `../metodo-orbe/references/nichos-regulados.md`.
 4. O título funciona sozinho, sem o resto da página.
 5. Lido no celular, cabe sem rolar demais até o primeiro CTA.
+6. Texto de página vai para uma página: se o layout dela tem cara de IA, o texto bom não salva. O visual passa pela skill `sem-cara-de-ia`.
 
 ## Referências
 

@@ -3,7 +3,7 @@ name: cro
 description: "Otimização de conversão de páginas, formulários e funis dos clientes da Orbe. Use quando pedirem para analisar uma landing page, página de serviço, página de produto, home, formulário ou link da bio que não converte, quando o anúncio traz clique e não traz contato ou venda, ou quando pedirem 'analisa essa página', 'por que não converte', 'melhorar conversão', 'auditoria de landing page', 'teste A/B' ou /cro. Cobre também o trecho entre o clique e a conversa no WhatsApp."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # CRO
@@ -53,6 +53,8 @@ Dá para entender a página só pelos títulos? Parágrafos curtos? Contraste su
 
 ### 5. Confiança
 Avaliações com nome e origem, registro profissional, endereço, fotos reais da equipe e do lugar, tempo de mercado, política de troca e garantia. Estão perto do ponto de decisão?
+
+Página com cara de IA derruba a confiança antes de qualquer argumento: degradê roxo e azul, emoji de ícone, título que serviria a qualquer empresa, prova social sem fonte. Passe os dez sinais de tela e página de `../metodo-orbe/references/vicios-de-ia.md`. Achou três ou mais, a correção visual é da skill `sem-cara-de-ia`, que audita, define a direção e conserta em nove passadas.
 
 ### 6. Objeções
 As cinco dúvidas que mais aparecem no atendimento estão respondidas? Preço ou faixa, tempo, dor ou risco, "serve para mim?", "e se não der certo?".

@@ -1,6 +1,6 @@
 # Licenças de terceiros
 
-O orbe-marketing foi escrito pela Orbe a partir do estudo de skills públicas. Nenhum arquivo de terceiros foi copiado como está, com exceção das fontes tipográficas. Métodos, estruturas e listas foram reescritos em português, adaptados ao mercado brasileiro e à carteira da agência, e cada arquivo que parte de uma dessas fontes traz a atribuição no fim. Este documento reúne as licenças.
+O orbe-marketing foi escrito pela Orbe a partir do estudo de skills públicas. Nenhum arquivo de terceiros foi copiado como está, com exceção das fontes tipográficas e dos scripts e imagens da unslop, listados abaixo. Métodos, estruturas e listas foram reescritos em português, adaptados ao mercado brasileiro e à carteira da agência, e cada arquivo que parte de uma dessas fontes traz a atribuição no fim. Este documento reúne as licenças.
 
 ## Fontes de estudo com licença MIT
 
@@ -47,6 +47,19 @@ O que foi adaptado: o processo de plano, crítica e construção e a lista de pa
 
 Aviso de alterações, conforme a seção 4 da licença: os textos deste plugin são obras derivadas modificadas; não são os arquivos originais. A cópia integral da licença está em `licencas/Apache-2.0.txt`.
 
+## Material com licença Creative Commons Atribuição 4.0 (CC BY 4.0)
+
+Origem: [heydamir/unslop](https://github.com/heydamir/unslop), de Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), criador da série Unslopping. Licença: https://creativecommons.org/licenses/by/4.0/. A cópia integral está em `skills/sem-cara-de-ia/LICENCA-CC-BY-4.0.txt`.
+
+| O que | Como entrou | Onde está |
+|---|---|---|
+| Texto da skill e das referências de sinais, valores, visuais, efeitos, exemplos e vídeo | Adaptado: traduzido para o português, com exemplos da rotina da Orbe, ligação com o brandkit do cliente e com as outras skills, junção de visuais e efeitos, resumo do vídeo e um grupo novo de sinais de peça estática. As partes de escrita da direita para a esquerda e de idiomas asiáticos não vieram | `skills/sem-cara-de-ia/SKILL.md` e `skills/sem-cara-de-ia/references/` |
+| Scripts snapshot.mjs, story.mjs e story-path.mjs | Copiados sem alteração | `skills/sem-cara-de-ia/scripts/` |
+| Cinco imagens de exemplo | Copiadas sem alteração | `skills/sem-cara-de-ia/assets/refs/` |
+| Os dez sinais de tela e página e o teste do molde | Adaptados e resumidos | `skills/metodo-orbe/references/vicios-de-ia.md` |
+
+A skill `sem-cara-de-ia` continua sob CC BY 4.0, e não sob a licença MIT do restante do plugin. Quem copiar ou adaptar mantém o crédito a Damir Sokolovsky e o link do repositório. O vídeo gerado pelo script sai com o crédito "unslop by @heydamir", que não deve ser removido. O autor não endossa este plugin nem a Orbe.
+
 ## Fontes tipográficas (SIL Open Font License 1.1)
 
 Em `skills/design-documentos/assets/fontes/`, copiadas de `canvas-design/canvas-fonts`, de anthropics/skills. Cada família vem com o arquivo de licença original ao lado (`<Família>-OFL.txt`), que traz o aviso de direitos autorais dos autores.
@@ -60,6 +73,8 @@ A OFL permite usar, embutir em documentos e redistribuir as fontes junto com sof
 ## Material da própria Orbe
 
 A skill `brand-kit` vem da skill "Brandkit Completo", criada pela Orbe em 09/2026 para o ChatGPT (`Brandkit_Completo.zip`, no Drive da agência). O texto da skill, o contrato de entrega (`brand-kit/references/entregaveis-e-qa.md`) e o verificador `brand-kit/scripts/check_svg.py` são material próprio, adaptado ao caminho de produção deste plugin. O roteiro do manual e o exemplo de arquivo de regras foram tirados do brandkit da Orbe e da revisão do brandkit da Orbe Ligare. A apresentação de referência em PPTX (21 MB) não foi incluída no repositório; no lugar dela entrou uma folha de contato em baixa resolução.
+
+A skill `arte` é a skill /arte do plugin orbe-arte, criada pela Orbe (v1.0.0, repositório orbecmc-art/orbe-arte). O texto da skill e o arquivo de linguagens visuais vieram como estão, com a seção de como rodar adaptada a este plugin e o cabeçalho de verificação acrescentado. Os hooks, os testes e o script de sincronização do plugin original não vieram.
 
 ## Material estudado, sem cópia
 

@@ -63,6 +63,8 @@ O script `conferir_pdf.py` acha erro mecânico. O que decide a qualidade é olha
 - [ ] Algum item da lista de padrões genéricos de `direcao-visual.md` entrou sem ser escolha?
 - [ ] Qual é o elemento memorável? Se não dá para apontar, não tem.
 - [ ] Tire um elemento decorativo. Fez falta?
+- [ ] Passou pelos dez sinais de peça e imagem de `../../metodo-orbe/references/vicios-de-ia.md`?
+- [ ] Peça de rede social: pelo menos 40% de área vazia ou quieta, um herói, um título, uma linha de apoio e uma assinatura, como pede a skill `arte`?
 
 ## 8. Uso real
 

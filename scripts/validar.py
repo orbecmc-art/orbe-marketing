@@ -142,6 +142,8 @@ def main():
     for a in ("skills/design-documentos/assets/documento-base.html", "skills/design-documentos/assets/carrossel-base.html",
               "skills/design-documentos/scripts/html_para_pdf.py", "skills/design-documentos/scripts/conferir_pdf.py",
               "skills/brand-kit/assets/manual-base.html", "skills/brand-kit/scripts/inventario_marca.py", "skills/brand-kit/scripts/check_svg.py",
+              "skills/sem-cara-de-ia/scripts/snapshot.mjs", "skills/sem-cara-de-ia/scripts/story.mjs", "skills/sem-cara-de-ia/scripts/story-path.mjs",
+              "skills/sem-cara-de-ia/LICENCA-CC-BY-4.0.txt", "skills/arte/references/linguagens-visuais.md", "skills/metodo-orbe/references/vicios-de-ia.md",
               "LICENCAS-TERCEIROS.md"):
         if not (RAIZ / a).is_file():
             erros.append(f"falta {a}")

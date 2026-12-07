@@ -3,7 +3,7 @@ name: criativos-anuncio
 description: "Criação e iteração de criativos de anúncio para Meta, Google, TikTok e WhatsApp: ângulos, conceitos, ganchos, textos, roteiros de vídeo de anúncio, peças estáticas e variações para teste. Use quando pedirem 'criativos', 'ideias de anúncio', 'copy de anúncio', 'variações', 'novos ângulos', 'roteiro de anúncio', 'o criativo cansou', 'brief de criativo' ou /criativos-anuncio. Esta skill cuida da mensagem; estrutura de conta, leitura de dados e benchmarks são do plugin meta-ads-orbe."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Criativos de anúncio
@@ -75,6 +75,8 @@ Cada ângulo vira de um a três conceitos. Conceito é ângulo mais formato.
 | Editorial | Foto forte com pouco texto, cara de revista | Marca de alto padrão, joias, imóveis |
 
 Para cada conceito de estático: modelo, título, texto de apoio, descrição visual suficiente para o designer ou para um gerador de imagem, e a fonte que o ancora.
+
+Quando o pedido for a arte pronta, e não só o conceito, passe o conceito aprovado para a skill `arte`: ela faz as três direções, trava logo, pessoa e produto e entrega o prompt de imagem. Criativo com cara de IA perde no leilão e na confiança: confira os dez sinais de peça e imagem em `../metodo-orbe/references/vicios-de-ia.md` antes de subir.
 
 ## Passo 3 · Gancho e texto
 

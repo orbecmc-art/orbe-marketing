@@ -3,7 +3,7 @@ name: design-documentos
 description: "Design de PDFs, documentos e peças estáticas com padrão de estúdio: proposta comercial, relatório mensal, apresentação para cliente, e-book e isca digital, diagnóstico, plano de conteúdo em PDF, one-page, capa, carrossel e post estático. Use sempre que a entrega for um arquivo para o cliente ver ou imprimir, ou quando pedirem 'faz um PDF', 'monta a proposta', 'relatório bonito', 'apresentação', 'e-book', 'diagrama esse conteúdo', 'arte do carrossel', 'melhora o design desse documento' ou /design-documentos. Inclui documento-base em HTML, fontes e scripts que geram e conferem o PDF."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Design de documentos
@@ -54,14 +54,15 @@ Detalhe e exemplos em `references/direcao-visual.md`.
 
 ### 2. Crítica contra o genérico
 
-Releia o plano e pergunte: eu faria exatamente isso para qualquer outro cliente? Onde a resposta for sim, mude e diga o que mudou. A lista dos padrões que denunciam design gerado está em `references/direcao-visual.md`. Onde o brandkit ou o pedido definem algo, eles mandam, mesmo que coincida com um padrão da lista.
+Releia o plano e pergunte: eu faria exatamente isso para qualquer outro cliente? Onde a resposta for sim, mude e diga o que mudou. A lista dos padrões que denunciam design gerado está em `references/direcao-visual.md`, e os sinais das três frentes (texto, peça, tela) em `../metodo-orbe/references/vicios-de-ia.md`. Onde o brandkit ou o pedido definem algo, eles mandam, mesmo que coincida com um padrão da lista.
 
 ### 3. Construção
 
 - Parta de `assets/documento-base.html` ou `assets/carrossel-base.html`. Troque os tokens em `:root` e o conteúdo. Apague os componentes que não usar e todo o conteúdo de exemplo.
 - Conteúdo real em todas as páginas. Sem lorem ipsum, sem número de exemplo.
 - Estrutura por tipo de documento em `references/tipos-de-documento.md`.
-- Imagens: do cliente, reais, com boa resolução. Caminho relativo ao HTML. Sem imagem de banco genérica e sem pessoa ou resultado gerado por IA apresentado como real.
+- Imagens: do cliente, reais, com boa resolução. Caminho relativo ao HTML. Sem imagem de banco genérica e sem pessoa ou resultado gerado por IA apresentado como real. Quando a peça pedir imagem gerada (fundo, cena, arte-base), a direção e o prompt saem da skill `arte`, e o logo original do cliente entra por cima aqui, no HTML, sem passar pelo gerador.
+- Peça em HTML que vai para a web (página, painel, relatório online) passa pelas nove passadas da skill `sem-cara-de-ia`.
 - Gráfico: quando houver dado, use a skill `dataviz` se estiver disponível, ou SVG simples dentro do HTML, com as cores do plano.
 - Textura ou padrão gerado por código só quando servir à direção, sempre discreto e reprodutível (mesma semente gera o mesmo resultado).
 

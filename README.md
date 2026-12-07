@@ -1,6 +1,6 @@
-# Orbe Marketing · Plugin (v1.1.0)
+# Orbe Marketing · Plugin (v1.2.0)
 
-O jeito de a Orbe fazer marketing, em um plugin só. Treze skills que seguem o mesmo método (Framework Orbe), leem o mesmo briefing e o mesmo brandkit do cliente e entregam no mesmo padrão. Cada skill serve a um momento do trabalho.
+O jeito de a Orbe fazer marketing, em um plugin só. Quinze skills que seguem o mesmo método (Framework Orbe), leem o mesmo briefing e o mesmo brandkit do cliente e entregam no mesmo padrão. Cada skill serve a um momento do trabalho.
 
 | Skill | Quando usar | Comando |
 |---|---|---|
@@ -16,6 +16,8 @@ O jeito de a Orbe fazer marketing, em um plugin só. Treze skills que seguem o m
 | `cro` | Página, formulário ou funil que não converte | `/cro` |
 | `inteligencia-mercado` | Concorrentes, benchmark de anúncios, voz do cliente, demanda de busca de um cliente | `/inteligencia-mercado` |
 | `design-documentos` | PDF, proposta, relatório, apresentação, e-book, carrossel. Com base em HTML, fontes e scripts | `/design-documentos` |
+| `arte` | Arte de rede social com acabamento de estúdio: brainstorm, três direções, prompt final de imagem, trava de fidelidade de logo, pessoa e produto, e conferência. É a /arte do plugin orbe-arte | `/arte` |
+| `sem-cara-de-ia` | Página, site, loja, painel ou peça em HTML com cara de IA: auditoria dos vícios, direção em cinco linhas e nove passadas de correção. Adaptação da unslop, de Damir Sokolovsky | `/sem-cara-de-ia` |
 | `atualizar-marketing` | Pesquisa de mercado e autoatualização do plugin, com diff para aprovação | `/atualizar-marketing` |
 
 Trabalha junto com os outros plugins da casa: `meta-ads-orbe` (plataforma, dados e execução de Meta Ads) e `orbe-video` (edição e motion). Este plugin cuida da estratégia, da mensagem e do documento.
@@ -25,11 +27,13 @@ Trabalha junto com os outros plugins da casa: `meta-ads-orbe` (plataforma, dados
 ```
 novo-cliente (instruções + briefing + brand-kit) → diagnostico-perfil → inteligencia-mercado → estrategia-conteudo
       → criar-conteudo · copy · criativos-anuncio · seo · cro
-      → design-documentos (relatório, proposta, apresentação)
+      → arte (peça de rede social) · design-documentos (relatório, proposta, apresentação) · sem-cara-de-ia (página e tela)
 atualizar-marketing mantém tudo em dia, todo mês
 ```
 
 Todas as skills leem o `briefing-<cliente>.md` e o `brandkit-<cliente>.md` do projeto. Os dois saem da `novo-cliente`, que chama a `brand-kit` para regrar a marca antes de qualquer peça.
+
+**Nada sai com cara de IA.** É a regra 6 do método. A porta de entrada é `skills/metodo-orbe/references/vicios-de-ia.md`, com os sinais de três frentes: texto (escrita humana e humanizer), peça e imagem (`arte`) e tela e página (`sem-cara-de-ia`).
 
 ## Instalação
 
@@ -40,17 +44,19 @@ Todas as skills leem o `briefing-<cliente>.md` e o `brandkit-<cliente>.md` do pr
 
 **Pelo zip.** `bash scripts/empacotar.sh` gera `dist/orbe-marketing-vX.Y.Z.zip`. No Claude Desktop ou no Cowork, envie o zip em Plugins. Para instalar uma skill só, envie a pasta dela em Customize > Skills. As skills dependem de `metodo-orbe`; instale as duas juntas.
 
+**Requisitos da skill sem-cara-de-ia:** para copiar uma página do ar e para o vídeo de antes e depois, Node com Playwright (`npm install -D playwright` e `npx playwright install chromium`); o vídeo pede também o ffmpeg. A auditoria, a direção e as nove passadas não dependem disso.
+
 **Requisitos das skills de design e de brand kit:** Google Chrome ou Chromium e poppler (`brew install poppler` no Mac) para gerar PDF e PNG. O inventário de logos usa o Pillow (`pip3 install Pillow`) para medir PNG e JPG; SVG é lido sem ele. Sem essas ferramentas, as skills ainda fazem a direção, o arquivo de regras e o HTML, e avisam o que não foi gerado.
 
 ## Estrutura
 
 ```
 .claude-plugin/        plugin.json e marketplace.json
-skills/<skill>/        SKILL.md, references/, e em design-documentos e brand-kit também assets/ e scripts/
+skills/<skill>/        SKILL.md, references/, e em design-documentos, brand-kit e sem-cara-de-ia também assets/ e scripts/
 scripts/validar.py     confere frontmatter, cabeçalhos, caminhos citados e referências órfãs
 scripts/empacotar.sh   valida e gera o zip em dist/
 LICENCAS-TERCEIROS.md  de onde veio cada método e as licenças
-licencas/              texto integral da Apache 2.0
+licencas/              texto integral da Apache 2.0 (a CC BY 4.0 da unslop fica na pasta da skill sem-cara-de-ia)
 ```
 
 Convenções:
@@ -59,6 +65,7 @@ Convenções:
 - Fato de mercado leva marca de origem: [P] primária, [S] secundária, [C] leitura da casa, [NC] não conferido.
 - O que falta de informação vira `[FALTA: ...]`. O que foi assumido vira `[SUPOSIÇÃO: ...]`. Nada é inventado.
 - Texto para cliente ou público segue `metodo-orbe/references/escrita-humana.md` e passa pela skill `humanizer`.
+- Peça visual passa pela frente dela em `metodo-orbe/references/vicios-de-ia.md`, pelo teste do molde e pelo teste do corte.
 
 ## Manutenção
 
@@ -79,9 +86,13 @@ Pontos que a versão 1.0 assumiu e que a direção precisa confirmar. Estão lis
 5. O brandkit da própria Orbe entrou na 1.1 como `skills/brand-kit/references/exemplo-brandkit-orbe.md`, tirado do manual de 28 páginas. Falta listar os arquivos de logo (nomes e pasta) e confirmar o que a marca não tem.
 6. Os termos de uso do material da mentoria Agência de Valor, citado em `LICENCAS-TERCEIROS.md`. Nenhum texto ou código de lá foi copiado; se a Orbe preferir, a menção sai.
 
+7. Os hooks do plugin orbe-arte, que lembram de usar a /arte em todo pedido de arte, não vieram na 1.2. Se a Orbe quiser o lembrete automático dentro deste plugin, eles entram na próxima versão.
+8. As skills `arte` e `sem-cara-de-ia` ainda não rodaram em peça e página reais de cliente. Os vícios que escaparem na primeira revisão entram em `vicios-de-ia.md`.
+
 Verificado em 07/12/2026. Documento vivo.
 
 ## Changelog
 
+- **1.2.0 (07/12/2026):** frente contra os vícios de IA no design. Skill `sem-cara-de-ia`, adaptação em português da unslop, de Damir Sokolovsky (CC BY 4.0), com sinais, valores, visuais, exemplos, vídeo de antes e depois e os scripts originais. Skill `arte`, a /arte do plugin orbe-arte da Orbe, com as linguagens visuais validadas. `vicios-de-ia.md` no método, com os sinais de texto, peça e tela, o teste do molde e o teste do corte. Regra 6 do método passa a ser "nada com cara de IA". Design, conteúdo, anúncio, página, copy e brand kit apontam para as skills novas. Quinze skills, 38 referências.
 - **1.1.0 (07/12/2026):** skill `brand-kit`, trazida da skill "Brandkit Completo" da Orbe, com modo regras da marca (`brandkit-<cliente>.md`), referência de voz e escrita, roteiro do manual página a página, modelo de manual em 16:9, inventário de logos com cores e contraste e verificador de SVG. `novo-cliente` passa a entregar cinco blocos, com o brand kit, e as instruções do projeto ganham o bloco de marca. `design-documentos` lê os tokens do brandkit. Entrou a fonte Archivo e o brandkit da própria Orbe como exemplo. Treze skills, 31 referências.
 - **1.0.0 (07/12/2026):** versão inicial. Doze skills, 26 referências, documento-base e carrossel-base em HTML, 11 famílias de fontes livres, scripts de PDF, validação e empacotamento.

@@ -3,7 +3,7 @@ name: criar-conteudo
 description: "Criação de peças de conteúdo para redes sociais no padrão da Orbe. Use quando pedirem roteiro de Reels, TikTok ou Shorts, carrossel, sequência de stories, legenda, série de conteúdo, gancho, headline de capa, ideia de post desenvolvida ou adaptação de uma referência que viralizou. Também atende 'escreve um roteiro', 'faz um carrossel', 'cria um post sobre', 'modela esse vídeo' e /criar-conteudo. Entrega sempre os sete blocos do Framework Orbe. Para planejar o mês, use estrategia-conteudo; para texto de anúncio, criativos-anuncio."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Criar conteúdo
@@ -96,6 +96,7 @@ Para pedido de várias peças, varie tipo, ângulo e abertura. Dez peças com o 
 6. Nicho regulado: passou no checklist de `../metodo-orbe/references/nichos-regulados.md`?
 7. O CTA pede uma ação só?
 8. Nenhum depoimento, número ou caso inventado.
+9. A peça passou pelo teste do molde de `../metodo-orbe/references/vicios-de-ia.md`? Quando o pedido incluir a arte (capa, slide, post), ela sai pela skill `arte`, com o título e o texto daqui.
 
 ## Regras
 

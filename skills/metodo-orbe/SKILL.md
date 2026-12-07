@@ -3,7 +3,7 @@ name: metodo-orbe
 description: "Método de trabalho da Orbe para qualquer tarefa de marketing de cliente. Use sempre que o pedido for de marketing e não disser qual skill usar, quando precisar decidir por onde começar, quando a tarefa cruzar várias frentes (marca, conteúdo, tráfego, mercado) ou quando outra skill deste plugin mandar ler o método. Contém o Framework Orbe, o padrão de entrega, as regras de escrita sem cara de IA, o estado do mercado e o mapa de qual skill resolve o quê."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Método Orbe
@@ -39,7 +39,7 @@ Se duas cadeiras discordam, diga qual é o conflito e escolha um lado com motivo
 3. **Crescimento real, não vaidade.** Agendamento, venda, lead qualificado, cliente que volta. Curtida e seguidor só importam quando explicam um desses.
 4. **Número sem fonte não existe.** Benchmark, média de mercado e "estudos mostram" só entram com fonte e data. Sem dado confiável, diga que não há e proponha medir. Dado que falta vira `[FALTA: ...]`, nunca invenção.
 5. **Nada de depoimento, resultado ou cliente inventado.** Nem como exemplo dentro de peça final.
-6. **Texto com cara de gente.** Toda entrega textual segue `references/escrita-humana.md`. Se a skill `humanizer` estiver disponível, rode-a por último em qualquer texto que o cliente ou o público vá ler.
+6. **Nada com cara de IA.** É a queixa que mais derruba a confiança do cliente. Toda entrega textual segue `references/escrita-humana.md` e passa pela skill `humanizer`, por último, quando ela estiver disponível. Toda entrega visual passa pela frente dela em `references/vicios-de-ia.md`: arte e imagem pela skill `arte`, página e tela pela skill `sem-cara-de-ia`.
 7. **Toda entrega termina com o próximo passo.** Um só, concreto, com quem faz e quando.
 8. **Executar é diferente de planejar.** Publicar, enviar mensagem, mexer em conta de anúncio ou em perfil do cliente só com pedido explícito de quem está no comando.
 
@@ -81,6 +81,8 @@ Toda peça de conteúdo sai com sete blocos: ideia central, headline de capa, ga
 | Página ou formulário que não converte | `cro` |
 | Concorrentes, benchmark de anúncios, tendências do nicho, tamanho de demanda | `inteligencia-mercado` |
 | PDF, proposta, relatório, apresentação, e-book, capa, peça estática | `design-documentos` |
+| Arte de rede social: post, capa de Reels, stories, carrossel, criativo visual, prompt de imagem | `arte` |
+| Página, site, loja, painel ou peça em HTML com cara de IA | `sem-cara-de-ia` |
 | Atualizar o conhecimento do plugin com pesquisa de mercado | `atualizar-marketing` |
 
 Plugins irmãos, quando instalados:
@@ -94,6 +96,7 @@ Plugins irmãos, quando instalados:
 |---|---|
 | `references/framework-orbe.md` | Qualquer tarefa de conteúdo ou de presença em rede |
 | `references/escrita-humana.md` | Antes de entregar qualquer texto |
+| `references/vicios-de-ia.md` | Antes de entregar qualquer peça, visual ou de texto |
 | `references/estado-do-mercado.md` | Quando a resposta depender de como plataforma, busca ou consumidor funcionam hoje |
 | `references/psicologia.md` | Oferta, preço, objeção, argumento de venda |
 | `references/nichos-regulados.md` | Saúde, advocacia, crédito, imóveis, suplementos |

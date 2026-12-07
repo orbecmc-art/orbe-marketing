@@ -13,6 +13,17 @@ Uma entrada por rodada, a mais nova em cima. Formato fixo:
 - Ficou aberto: <o que não deu para conferir>
 ```
 
+## 07/12/2026 · v1.2.0 do plugin
+
+- Escopo: vícios de IA no design. Estudo da skill unslop, de Damir Sokolovsky (github.com/heydamir/unslop, CC BY 4.0), e da skill /arte do plugin "orbe-arte" da Orbe, baixada do ChatGPT.
+- Mudou: entraram as skills `sem-cara-de-ia` (adaptação da unslop, com cinco referências, cinco telas de exemplo e os três scripts originais) e `arte` (a /arte da Orbe, com o arquivo de linguagens visuais). `vicios-de-ia.md` entrou no método como porta de entrada das três frentes. `design-documentos`, `criar-conteudo`, `criativos-anuncio`, `cro`, `copy` e `brand-kit` passaram a apontar para elas.
+- Forma de trabalhar: nada sai com cara de IA. Texto passa por `escrita-humana.md` e pelo humanizer. Arte de rede social passa pela skill `arte`. Página e tela passam pela skill `sem-cara-de-ia`. Toda peça passa pelo teste do molde e pelo teste do corte.
+- Conferido sem mudança: testes do próprio repositório unslop rodados com sucesso neste ambiente (snapshot e vídeo).
+- Ficou aberto:
+  - Os hooks do plugin "orbe-arte" (lembrete automático de usar a /arte) não vieram. Decidir se entram aqui.
+  - Partes da unslop para escrita da direita para a esquerda e para idiomas asiáticos ficaram só no original.
+  - Testar `sem-cara-de-ia` em uma página real de cliente e `arte` em uma peça real, e registrar os vícios que escaparem.
+
 ## 07/12/2026 · v1.1.0 do plugin
 
 - Escopo: brand kit. Estudo da skill "Brandkit Completo" da Orbe (ChatGPT e Drive), das skills de design system e de marca da mentoria Agência de Valor e dos brandkits prontos da Orbe e da Orbe Ligare. Varredura da pasta "Skills & Plugins" do Drive em busca de outras skills de marketing.
@@ -20,7 +31,7 @@ Uma entrada por rodada, a mais nova em cima. Formato fixo:
 - Forma de trabalhar: a marca do cliente fica regrada em `brandkit-<cliente>.md` antes de qualquer peça. Todo par de cores entra com contraste medido.
 - Conferido sem mudança: as demais skills de marketing do Drive ("marketingskills-main", "humanizer-main") já estavam na 1.0. "site-architect", "system-architect", "deploy-vps-hostinger", "superpowers-main" e a pasta "Claude Skill's" são de desenvolvimento e não de marketing.
 - Ficou aberto:
-  - Skill `/arte` do plugin "orbe-arte" no ChatGPT (direção de arte e prompt de imagem): o texto não fica visível na página do plugin. Para trazer, é preciso o arquivo de origem.
+  - Skill `/arte` do plugin "orbe-arte" no ChatGPT: resolvido na v1.2.0.
   - Nomes e pasta dos arquivos de logo da Orbe em `exemplo-brandkit-orbe.md`.
   - Termos de uso do material da mentoria Agência de Valor (nada foi copiado; ver `LICENCAS-TERCEIROS.md`).
   - Testar a skill `brand-kit` com um cliente real, no modo regras e no kit completo.
