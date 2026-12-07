@@ -11,7 +11,7 @@ O que confere:
   - fontes: todas embutidas? alguma fonte de sistema entrou no lugar da escolhida?
   - páginas em branco ou quase em branco
   - última página com pouco conteúdo (página "viúva")
-  - texto de exemplo esquecido (lorem ipsum, Cliente Exemplo, __FONTES__, [FALTA, [SUPOSIÇÃO)
+  - texto de exemplo esquecido (lorem ipsum, Cliente Exemplo, Marca Modelo, __FONTES__, [FALTA, [SUPOSIÇÃO)
   - tamanho do arquivo
 
 Gera um PNG por página em --previas (padrão: <nome>-previas/). Olhe TODAS as
@@ -28,7 +28,7 @@ import subprocess
 import sys
 
 FONTES_DE_SISTEMA = ("Arial", "Helvetica", "Times", "DejaVu", "Liberation", "Noto", "Courier", "Verdana", "Roboto")
-ESQUECIDOS = ("lorem ipsum", "cliente exemplo", "__fontes__", "[falta", "[suposição", "dados de exemplo", "frase de exemplo", "xxxx")
+ESQUECIDOS = ("lorem ipsum", "cliente exemplo", "marca modelo", "__fontes__", "[falta", "[suposição", "dados de exemplo", "frase de exemplo", "xxxx")
 
 
 def rodar(cmd):

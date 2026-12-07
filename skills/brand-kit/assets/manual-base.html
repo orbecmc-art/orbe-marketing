@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Brandkit | Marca Modelo</title>
+<!--
+  MANUAL-BASE · orbe-marketing · skill brand-kit
+  Esqueleto do manual de marca em 16:9 (1600 x 900). Vira PDF e PNG com
+  design-documentos/scripts/html_para_pdf.py (use o parâmetro de PNG para uma imagem por página).
+
+  1. Troque os tokens em :root pelas cores e fontes do cliente (seção 10 do brandkit-<cliente>.md).
+  2. Troque a logo: procure por class="logo" e ponha o SVG oficial no lugar
+     (<img class="logo" src="logos/arquivo.svg">). Nunca redesenhe a logo em CSS.
+  3. Troque todo o texto. O que está escrito aqui explica o que entra em cada lugar.
+  4. Apague as páginas que não se aplicam (ver references/roteiro-do-manual.md) e
+     acerte a numeração do rodapé.
+  5. __FONTES__ é trocado pelo script pelo caminho de design-documentos/assets/fontes.
+
+  "Marca Modelo" e todo o conteúdo abaixo são fictícios. Nunca entregue com eles:
+  o conferir_pdf.py reprova o PDF que ainda tiver "Marca Modelo".
+-->
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Bold.ttf"); font-weight: 700; }
+
+/* ---------- Tokens: troque pelo brandkit do cliente ---------- */
+:root {
+  --claro: #F4F1EC;        /* fundo claro */
+  --escuro: #1E2430;       /* fundo escuro e texto sobre claro */
+  --marca: #C2452D;        /* cor principal da marca */
+  --apoio: #E8DCCB;        /* cor de apoio */
+  --acento: #E0A526;       /* acento: um ponto por peça */
+  --branco: #FFFFFF;
+  --tinta: #1E2430;        /* texto sobre fundo claro */
+  --suave-claro: #5A6170;  /* texto de apoio sobre fundo claro */
+  --suave-escuro: #B9BFCB; /* texto de apoio sobre fundo escuro */
+  --fonte-titulo: "Bricolage Grotesque", sans-serif;
+  --fonte-texto: "Instrument Sans", sans-serif;
+}
+
+@page { size: 1600px 900px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: var(--fonte-texto); font-size: 22px; line-height: 1.45; color: var(--tinta); font-kerning: normal; }
+
+/* ---------- Página ---------- */
+.pg { position: relative; width: 1600px; height: 900px; padding: 76px 88px 84px; overflow: hidden; break-after: page; display: flex; flex-direction: column; }
+.pg:last-child { break-after: auto; }
+.claro  { background: var(--claro);  color: var(--tinta); --suave: var(--suave-claro);  --fio: rgba(30,36,48,.18); }
+.branco { background: var(--branco); color: var(--tinta); --suave: var(--suave-claro);  --fio: rgba(30,36,48,.18); }
+.escuro { background: var(--escuro); color: var(--branco); --suave: var(--suave-escuro); --fio: rgba(255,255,255,.2); }
+.cor    { background: var(--marca);  color: var(--branco); --suave: rgba(255,255,255,.82); --fio: rgba(255,255,255,.3); }
+
+.tag { font-size: 16px; font-weight: 700; color: var(--suave); margin-bottom: 34px; }
+.rod { position: absolute; left: 88px; right: 88px; bottom: 34px; display: flex; justify-content: space-between; font-size: 13px; color: var(--suave); }
+h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: 700; letter-spacing: -0.02em; line-height: 1.02; text-wrap: balance; }
+h1 { font-size: 112px; }
+h2 { font-size: 60px; }
+h3 { font-size: 30px; letter-spacing: -0.01em; line-height: 1.15; }
+p { max-width: 640px; text-wrap: pretty; }
+.apoio { color: var(--suave); }
+.peq { font-size: 17px; line-height: 1.4; }
+.rot { font-size: 14px; font-weight: 700; color: var(--suave); margin-bottom: 8px; }
+.meio { margin-top: auto; margin-bottom: auto; }
+.base { margin-top: auto; }
+.cols { display: grid; gap: 40px; }
+.c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c4 { grid-template-columns: repeat(4, 1fr); }
+.fio { border-top: 1px solid var(--fio); padding-top: 22px; }
+
+/* ---------- Logo de exemplo: troque pelo arquivo oficial ---------- */
+.logo { display: inline-flex; align-items: center; gap: .32em; font-family: var(--fonte-titulo); font-weight: 700; font-size: 44px; letter-spacing: -0.03em; line-height: 1; color: currentColor; }
+.logo i { width: .78em; height: .78em; border-radius: 0 50% 50% 50%; background: var(--logo-simbolo, var(--acento)); }
+.logo.g { font-size: 168px; } .logo.m { font-size: 84px; } .logo.p { font-size: 28px; }
+
+/* ---------- Componentes ---------- */
+.tracos { display: grid; grid-template-columns: 240px 1fr; row-gap: 0; }
+.tracos > * { padding: 20px 0; border-top: 1px solid var(--fio); }
+.tracos b { font-family: var(--fonte-titulo); font-size: 28px; }
+.voz { display: grid; grid-template-columns: 270px 1fr; column-gap: 40px; }
+.voz > * { padding: 22px 0; border-top: 1px solid var(--fio); }
+.voz q { display: block; font-family: var(--fonte-titulo); font-weight: 700; font-size: 32px; line-height: 1.15; quotes: "\201C" "\201D"; margin-bottom: 6px; }
+.quad { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.quad > div { position: relative; display: flex; align-items: center; justify-content: center; }
+.quad small { position: absolute; left: 44px; bottom: 30px; font-size: 14px; }
+.amostras { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; flex: 1; margin: 0 -88px -84px; }
+.amostras > div { padding: 0 32px 46px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 15px; line-height: 1.5; }
+.amostras b { font-size: 19px; display: block; margin-bottom: 4px; }
+.barra { display: flex; height: 76px; border-radius: 4px; overflow: hidden; }
+.barra > div { display: flex; align-items: center; padding-left: 20px; font-weight: 700; font-size: 18px; }
+.par { display: flex; align-items: center; justify-content: space-between; height: 84px; padding: 0 26px; border-radius: 4px; font-weight: 700; font-size: 22px; }
+.par span { font-weight: 400; font-size: 15px; }
+.aa { font-family: var(--fonte-titulo); font-weight: 700; font-size: 380px; line-height: .8; letter-spacing: -0.04em; }
+.abc { font-size: 26px; line-height: 1.45; letter-spacing: .02em; }
+.foto { position: relative; background: repeating-linear-gradient(135deg, rgba(128,128,128,.16) 0 14px, rgba(128,128,128,.08) 14px 28px); border: 1px solid var(--fio); display: flex; align-items: flex-end; padding: 18px 20px; font-size: 14px; color: var(--suave); }
+.post { aspect-ratio: 4 / 5; padding: 30px 28px; display: flex; flex-direction: column; border-radius: 3px; }
+.post h3 { font-size: 34px; margin-top: auto; }
+.post .logo { font-size: 20px; }
+.vert { aspect-ratio: 9 / 16; height: 610px; border-radius: 3px; position: relative; }
+.faixa { position: absolute; left: 22px; bottom: 150px; background: var(--escuro); color: var(--branco); font-size: 14px; font-weight: 700; padding: 8px 12px; display: inline-flex; gap: 8px; align-items: center; }
+.faixa i { width: 8px; height: 8px; border-radius: 50%; background: var(--acento); }
+.leg { position: absolute; left: 22px; right: 22px; bottom: 74px; font-family: var(--fonte-titulo); font-weight: 700; font-size: 22px; line-height: 1.15; color: var(--branco); }
+.erros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px 30px; }
+.erro div { height: 196px; background: var(--escuro); color: var(--branco); display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 3px; position: relative; }
+.erro p { font-size: 16px; margin-top: 10px; }
+.erro p b { color: var(--marca); margin-right: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 19px; }
+th { text-align: left; font-size: 14px; color: var(--suave); padding: 0 16px 12px 0; }
+td { padding: 16px 16px 16px 0; border-top: 1px solid var(--fio); vertical-align: top; }
+td:first-child { font-family: var(--fonte-titulo); font-weight: 700; font-size: 24px; width: 230px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · CAPA -->
+<section class="pg escuro">
+  <div class="meio"><span class="logo g"><i></i>modelo</span></div>
+  <div class="rod"><span>Identidade visual e verbal</span><span>2026</span></div>
+</section>
+
+<!-- 2 · IDEIA CENTRAL -->
+<section class="pg cor">
+  <div class="tag">Marca Modelo</div>
+  <h1 class="meio" style="max-width: 1180px;">A frase que resume a marca, do tamanho de um cartaz.</h1>
+  <p class="base" style="margin-bottom: 20px;">Uma linha de apoio que explica a frase com as palavras do cliente. Tem que existir no briefing ou ser aprovada.</p>
+</section>
+
+<!-- 3 · ESSÊNCIA E POSICIONAMENTO -->
+<section class="pg claro">
+  <div class="tag">Essência e posicionamento</div>
+  <div class="cols c2" style="align-items: start;">
+    <h2>O que a marca defende, em poucas palavras</h2>
+    <p style="padding-top: 10px;">Um parágrafo curto: o que a marca é, para quem e o que ela sustenta. Só o que os materiais comprovam. Sem história, cliente ou resultado inventado.</p>
+  </div>
+  <div class="cols c3 base" style="margin-bottom: 24px;">
+    <div class="fio"><div class="rot">O que a marca enxerga</div><p class="peq">O problema do público, dito do jeito que ele diria.</p></div>
+    <div class="fio"><div class="rot">Como pensa</div><p class="peq">A crença que organiza o trabalho da marca.</p></div>
+    <div class="fio"><div class="rot">Com quem conversa</div><p class="peq">O público, descrito por situação e não por faixa etária.</p></div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>03</span></div>
+</section>
+
+<!-- 4 · PERSONALIDADE -->
+<section class="pg escuro">
+  <div class="tag">Personalidade</div>
+  <h2 style="max-width: 900px; margin-bottom: 44px;">Dois traços que se equilibram, em uma frase.</h2>
+  <div class="tracos base" style="margin-bottom: 24px;">
+    <b>Traço um</b><span>O que isso significa na frase. Tem que dar para escrever uma legenda seguindo esta linha.</span>
+    <b>Traço dois</b><span>Definição executável, com verbo. Nada de adjetivo que serve para qualquer marca.</span>
+    <b>Traço três</b><span>Como a marca se comporta quando explica, vende ou responde.</span>
+    <b>Traço quatro</b><span>O limite: o que este traço não vira.</span>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>04</span></div>
+</section>
+
+<!-- 5 · TOM DE VOZ -->
+<section class="pg branco">
+  <div class="tag">Tom de voz</div>
+  <h2 style="margin-bottom: 36px;">Como a marca conversa</h2>
+  <div class="voz">
+    <div class="rot" style="padding-top: 30px;">No conteúdo</div><div><q>A frase de referência do contexto, entre aspas.</q><span class="peq apoio">A nota: o que a frase faz e por que funciona.</span></div>
+    <div class="rot" style="padding-top: 30px;">Na venda</div><div><q>O benefício antes da lista de recursos.</q><span class="peq apoio">Convite claro, sem pressão artificial.</span></div>
+    <div class="rot" style="padding-top: 30px;">No atendimento</div><div><q>Resposta curta, com o próximo passo.</q><span class="peq apoio">O nome da pessoa e o que acontece agora.</span></div>
+  </div>
+  <p class="peq apoio base" style="max-width: 1100px; margin-bottom: 24px;">Evitar: três coisas que a marca nunca diria, escritas por extenso. Em nicho regulado, o que o conselho veta vem primeiro.</p>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>05</span></div>
+</section>
+
+<!-- 6 · VERSÕES DA LOGO -->
+<section class="pg" style="padding: 0;">
+  <div class="quad">
+    <div style="background: var(--marca); color: var(--branco);"><span class="logo m" style="--logo-simbolo: var(--branco);"><i></i>modelo</span><small>Principal sobre a cor da marca</small></div>
+    <div style="background: var(--claro); color: var(--tinta);"><span class="logo m" style="--logo-simbolo: var(--marca);"><i></i>modelo</span><small>Principal sobre claro</small></div>
+    <div style="background: var(--branco); color: var(--tinta);"><span class="logo m" style="--logo-simbolo: var(--marca);"><i></i></span><small>Símbolo sobre branco, se existir arquivo oficial</small></div>
+    <div style="background: var(--escuro); color: var(--branco);"><span class="logo m"><i></i>modelo</span><small>Principal sobre escuro</small></div>
+  </div>
+</section>
+
+<!-- 7 · RESPIRO E REDUÇÃO -->
+<section class="pg claro">
+  <div class="tag">Regras de uso</div>
+  <h2 style="margin-bottom: 40px;">Respiro e redução</h2>
+  <div class="cols" style="grid-template-columns: 1.4fr 1fr; align-items: center; flex: 1;">
+    <div style="border: 1px dashed var(--marca); padding: 62px; justify-self: start; position: relative;">
+      <span class="logo" style="font-size: 132px; --logo-simbolo: var(--marca); outline: 1px solid var(--fio);"><i></i>modelo</span>
+      <span class="peq apoio" style="position: absolute; left: 8px; top: 20px;">x</span>
+    </div>
+    <div>
+      <div class="rot">Logotipo completo</div><h3 style="font-size: 54px;">120 px</h3><p class="peq apoio" style="margin-bottom: 34px;">ou 25 mm de largura visível</p>
+      <div class="rot">Símbolo</div><h3 style="font-size: 54px;">24 px</h3><p class="peq apoio">ou 8 mm. Abaixo disso, o favicon oficial.</p>
+    </div>
+  </div>
+  <p class="peq apoio" style="max-width: 900px; margin-bottom: 24px;">x é a medida de referência tirada do próprio desenho. Área livre mínima de 1x em todos os lados. Sem medida no manual do cliente, escreva "proposta" ao lado do número.</p>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>07</span></div>
+</section>
+
+<!-- 8 · PALETA -->
+<section class="pg branco">
+  <div class="tag">Paleta</div>
+  <h2 style="margin-bottom: 44px;">A cor principal em primeiro plano</h2>
+  <div class="amostras">
+    <div style="background: var(--marca); color: #fff;"><b>Tijolo</b>#C2452D<br>RGB 194 69 45<br>Cor principal</div>
+    <div style="background: var(--escuro); color: #fff;"><b>Noite</b>#1E2430<br>RGB 30 36 48<br>Fundo e texto</div>
+    <div style="background: var(--apoio);"><b>Linho</b>#E8DCCB<br>RGB 232 220 203<br>Apoio</div>
+    <div style="background: var(--claro);"><b>Areia</b>#F4F1EC<br>RGB 244 241 236<br>Fundo de leitura</div>
+    <div style="background: var(--acento);"><b>Ocre</b>#E0A526<br>RGB 224 165 38<br>Acento</div>
+  </div>
+</section>
+
+<!-- 9 · COR EM USO -->
+<section class="pg escuro">
+  <div class="tag">Cor em uso</div>
+  <h2 style="margin-bottom: 40px;">Acento com intenção</h2>
+  <div class="barra">
+    <div style="flex: 60; background: var(--marca);">60% cor principal</div>
+    <div style="flex: 30; background: var(--claro); color: var(--tinta);">30% claros</div>
+    <div style="flex: 10; background: var(--acento); color: var(--tinta);">10%</div>
+  </div>
+  <p class="peq apoio" style="margin: 14px 0 40px; max-width: 900px;">Referência para campanhas. Em documento de leitura, o fundo claro domina. A proporção vem do manual do cliente ou entra como proposta.</p>
+  <div class="cols c3">
+    <div class="par" style="background: var(--claro); color: var(--tinta);">Texto de leitura<span>13,8:1</span></div>
+    <div class="par" style="background: var(--acento); color: var(--tinta);">Botão e chamada<span>7,1:1</span></div>
+    <div class="par" style="background: var(--branco); color: var(--marca);">Título e destaque<span>5,0:1</span></div>
+  </div>
+  <p class="peq apoio base" style="max-width: 1100px; margin-bottom: 24px;">Evitar: ocre sobre branco (2,2:1) e tijolo sobre ocre (2,3:1). Todo número desta página sai da tabela de contraste do inventário da marca.</p>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>09</span></div>
+</section>
+
+<!-- 10 · TIPOGRAFIA -->
+<section class="pg claro">
+  <div class="tag">Tipografia</div>
+  <div class="cols" style="grid-template-columns: 1fr 1fr; flex: 1; align-items: end;">
+    <div class="aa" style="color: var(--marca); padding-bottom: 60px;">Aa</div>
+    <div style="padding-bottom: 40px;">
+      <h2 style="margin-bottom: 14px;">Nome da família</h2>
+      <p class="apoio" style="margin-bottom: 30px;">O caráter em uma linha: pesada no título, aberta e confortável no texto.</p>
+      <p class="abc" style="margin-bottom: 30px;">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>ã ç é õ 0123456789</p>
+      <p class="peq apoio">Títulos: peso 700, entrelinha curta.<br>Texto: peso 400, entrelinha de 1,35 a 1,55.<br>Licença: livre ou com arquivo fornecido pelo cliente.</p>
+    </div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>10</span></div>
+</section>
+
+<!-- 11 · TIPOGRAFIA EM USO -->
+<section class="pg cor">
+  <div class="tag">Tipografia em uso</div>
+  <div class="cols" style="grid-template-columns: 1.5fr 1fr; flex: 1; align-items: center;">
+    <h1 style="font-size: 124px;">Um título real da marca.</h1>
+    <div>
+      <div class="rot">Uma ideia dominante</div>
+      <p class="peq" style="margin-bottom: 34px;">As quebras de linha seguem a frase. O texto de apoio entra depois, bem menor.</p>
+      <div class="rot">Três níveis</div>
+      <p class="peq">Título, apoio e nota. O contraste vem de escala e peso, e não de cor.</p>
+    </div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>11</span></div>
+</section>
+
+<!-- 12 · ELEMENTOS E GRADE -->
+<section class="pg branco">
+  <div class="tag">Elementos, grade e composição</div>
+  <h2 style="margin-bottom: 40px;">Alinhamento dá unidade</h2>
+  <div class="cols" style="grid-template-columns: 1.25fr 1fr; flex: 1; margin-bottom: 30px;">
+    <div style="background: var(--escuro); color: var(--branco); position: relative; padding: 40px 44px; display: flex; flex-direction: column;">
+      <div style="position: absolute; inset: 0 44px; display: grid; grid-template-columns: repeat(12, 1fr); gap: 12px;">
+        <i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i><i style="background: rgba(255,255,255,.07);"></i>
+      </div>
+      <span class="logo p" style="position: relative;"><i></i>modelo</span>
+      <h3 style="position: relative; font-size: 52px; margin-top: auto; max-width: 420px;">Uma peça real sobre a grade</h3>
+    </div>
+    <div>
+      <div class="rot">Elementos da marca</div>
+      <p class="peq" style="margin-bottom: 26px;">Só o que deriva da identidade: o símbolo, um fio, um padrão. Um elemento de destaque por peça.</p>
+      <div class="rot">Base de espaçamento</div>
+      <p class="peq" style="margin-bottom: 26px;">Múltiplos de 8: 8, 16, 24, 32 e 64.</p>
+      <div class="rot">Margem que respira</div>
+      <p class="peq">Em peça de 1080 px, comece com 64 px. Em 16:9, cerca de 5% nas bordas. As guias saem da peça final.</p>
+    </div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>12</span></div>
+</section>
+
+<!-- 13 · DIREÇÃO FOTOGRÁFICA -->
+<section class="pg escuro" style="padding: 0; flex-direction: row;">
+  <div style="width: 50%; padding: 76px 60px 84px 88px; display: flex; flex-direction: column;">
+    <div class="tag">Direção fotográfica</div>
+    <h2 style="margin-bottom: 36px;">A regra da foto em quatro palavras.</h2>
+    <div class="base" style="margin-bottom: 24px;">
+      <p class="fio peq" style="padding-bottom: 18px;">Luz: de onde vem e que hora do dia.</p>
+      <p class="fio peq" style="padding-bottom: 18px;">Pessoas: quem aparece, com autorização.</p>
+      <p class="fio peq" style="padding-bottom: 18px;">Câmera: altura, distância e enquadramento.</p>
+      <p class="fio peq">Fundo e cor: o lugar e o tratamento.</p>
+    </div>
+  </div>
+  <div class="foto" style="width: 50%; border: 0;">Foto real do cliente. Se for conceitual ou gerada, escreva "imagem conceitual" aqui.</div>
+</section>
+
+<!-- 14 · REDES SOCIAIS -->
+<section class="pg claro">
+  <div class="tag">Aplicação em redes sociais</div>
+  <div class="cols" style="grid-template-columns: 1fr 1fr; align-items: end; margin-bottom: 30px;">
+    <h2>Uma marca, vários assuntos</h2>
+    <p class="peq apoio" style="justify-self: end; max-width: 560px;">Post 4:5, 1080 x 1350. Três assuntos dos pilares de conteúdo, com texto real. Cada peça existe também como arquivo separado.</p>
+  </div>
+  <div class="cols" style="grid-template-columns: repeat(3, 416px); gap: 28px; height: 520px;">
+    <div class="post" style="aspect-ratio: auto; background: var(--marca); color: var(--branco);"><span class="logo" style="--logo-simbolo: var(--branco);"><i></i>modelo</span><h3>Título de capa do pilar um.</h3></div>
+    <div class="post" style="aspect-ratio: auto; background: var(--escuro); color: var(--branco);"><span class="logo"><i></i>modelo</span><h3>Uma pergunta do público.</h3></div>
+    <div class="post" style="aspect-ratio: auto; background: var(--apoio); color: var(--tinta);"><span class="logo" style="--logo-simbolo: var(--marca);"><i></i>modelo</span><h3>Uma prova ou um caso.</h3></div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>14</span></div>
+</section>
+
+<!-- 15 · VÍDEO E VERTICAL -->
+<section class="pg branco">
+  <div class="tag">Vídeo e conteúdo vertical</div>
+  <div class="cols" style="grid-template-columns: 1fr auto; flex: 1; align-items: center;">
+    <div>
+      <h2 style="margin-bottom: 40px;">Presença sem excesso</h2>
+      <div class="rot">Faixa de nome</div>
+      <p class="peq" style="margin-bottom: 28px;">Fundo escuro, nome em branco e o acento. Entra simples e acompanha a fala.</p>
+      <div class="rot">Legenda</div>
+      <p class="peq" style="margin-bottom: 28px;">Poucas palavras por vez, em área livre. Preserve o rosto e confira o recorte na plataforma.</p>
+      <div class="rot">Formato</div>
+      <p class="peq">9:16, 1080 x 1920. Topo e base livres para a interface. Cartela final com logo e convite.</p>
+    </div>
+    <div class="vert foto" style="margin-right: 60px; background: repeating-linear-gradient(135deg, #3A4150 0 14px, #333A48 14px 28px); border: 0;"><span class="faixa"><i></i>Nome · Marca Modelo</span><span class="leg">A legenda fica aqui, em duas linhas.</span></div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>15</span></div>
+</section>
+
+<!-- 16 · DOCUMENTOS COMERCIAIS -->
+<section class="pg escuro">
+  <div class="tag">Documentos comerciais</div>
+  <div class="cols" style="grid-template-columns: 380px 380px 1fr; gap: 36px; flex: 1; align-items: center;">
+    <div style="background: var(--claro); color: var(--tinta); --suave: var(--suave-claro); height: 540px; padding: 36px 32px; display: flex; flex-direction: column;"><span class="logo p" style="--logo-simbolo: var(--marca);"><i></i>modelo</span><h3 style="font-size: 44px; margin-top: auto;">Proposta comercial</h3><p class="peq apoio" style="margin-top: 12px;">Assinatura da marca.</p></div>
+    <div style="background: var(--branco); color: var(--tinta); --suave: var(--suave-claro); height: 540px; padding: 36px 32px;"><span class="logo p" style="--logo-simbolo: var(--marca);"><i></i>modelo</span><h3 style="margin: 60px 0 10px;">O contexto</h3><p class="peq apoio">Um retrato claro da situação e das prioridades.</p><h3 style="margin: 34px 0 10px;">Próximos passos</h3><p class="peq apoio">Ações, responsáveis e critérios.</p></div>
+    <div><h2 style="font-size: 52px; margin-bottom: 22px;">Clareza para decidir</h2><p class="peq apoio">Poucos estilos. Hierarquia clara. Respiro de página. O documento sai pela skill de design de documentos, com os tokens deste brandkit.</p></div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>16</span></div>
+</section>
+
+<!-- 17 · INTEGRIDADE DA MARCA -->
+<section class="pg claro">
+  <div class="tag">Integridade da marca</div>
+  <h2 style="margin-bottom: 34px;">A assinatura precisa continuar inteira</h2>
+  <div class="erros">
+    <div class="erro"><div><span class="logo" style="font-size: 13px;"><i></i>modelo</span></div><p><b>01</b>Não reduzir sem leitura</p></div>
+    <div class="erro"><div style="background: var(--acento);"><span class="logo" style="font-size: 60px;"><i></i>modelo</span></div><p><b>02</b>Não perder contraste</p></div>
+    <div class="erro"><div><span class="logo" style="font-size: 60px; transform: rotate(-14deg);"><i></i>modelo</span></div><p><b>03</b>Não girar nem distorcer</p></div>
+    <div class="erro"><div><span class="logo" style="font-size: 60px; margin-left: 300px;"><i></i>modelo</span></div><p><b>04</b>Não cortar</p></div>
+    <div class="erro"><div><span class="logo" style="font-size: 60px;"><i></i>modelo</span><span style="position: absolute; background: var(--acento); color: var(--tinta); font-size: 16px; font-weight: 700; padding: 4px 12px; transform: rotate(-6deg);">promoção</span></div><p><b>05</b>Não sobrepor conteúdo</p></div>
+    <div class="erro"><div><span class="logo" style="font-size: 60px; --logo-simbolo: #6BD0FF; color: #6BD0FF;"><i></i>modelo</span></div><p><b>06</b>Não recolorir fora da paleta</p></div>
+  </div>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>17</span></div>
+</section>
+
+<!-- 18 · PRODUÇÃO E ARQUIVOS -->
+<section class="pg branco">
+  <div class="tag">Produção e arquivos da marca</div>
+  <h2 style="margin-bottom: 30px;">Pronto para sair do arquivo</h2>
+  <table>
+    <tr><th>Uso</th><th>Parâmetro</th><th>Qual arquivo usar</th></tr>
+    <tr><td>Digital</td><td>RGB, sRGB</td><td>Logo em SVG nas interfaces. PNG transparente quando o formato exigir.</td></tr>
+    <tr><td>Social</td><td>1080 x 1350 e 1080 x 1920</td><td>Modelos de post e de vertical. Revisar o recorte no canal antes de publicar.</td></tr>
+    <tr><td>Impressão</td><td>300 ppi, 3 mm de sangria</td><td>Logo vetorial e prova de cor no papel escolhido.</td></tr>
+    <tr><td>Apresentação</td><td>16:9</td><td>PDF para apresentar, arquivo editável para alterar.</td></tr>
+  </table>
+  <p class="peq apoio base" style="max-width: 1200px; margin-bottom: 24px;">De onde veio a base deste guia, o que é diretriz nova e depende de aprovação, e quais imagens são conceituais e não representam equipe, clientes ou instalações reais.</p>
+  <div class="rod"><span>Marca Modelo · identidade visual e verbal · 1.0</span><span>18</span></div>
+</section>
+
+<!-- 19 · FECHO -->
+<section class="pg cor">
+  <div class="meio"><span class="logo g" style="--logo-simbolo: var(--branco);"><i></i>modelo</span><p style="margin-top: 26px;">A assinatura da marca, em uma linha.</p></div>
+  <div class="rod"><span>Marca Modelo</span><span>Identidade 2026</span></div>
+</section>
+
+</body>
+</html>
