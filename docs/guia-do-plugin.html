@@ -2,29 +2,25 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Orbe Marketing: guia do plugin (v1.0)</title>
+<title>Orbe Marketing: guia do plugin (v1.1)</title>
 <style>
 /* ---------- Fontes (OFL, em assets/fontes) ---------- */
-@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Regular.ttf"); font-weight: 400; }
-@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Bold.ttf"); font-weight: 700; }
-@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Regular.ttf"); font-weight: 400; }
-@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Italic.ttf"); font-weight: 400; font-style: italic; }
-@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Archivo"; src: url("__FONTES__/Archivo-Variavel.ttf"); font-weight: 100 900; font-stretch: 62% 125%; }
 @font-face { font-family: "DM Mono"; src: url("__FONTES__/DMMono-Regular.ttf"); font-weight: 400; }
 
-/* ---------- Tokens: troque pelo brandkit ---------- */
+/* ---------- Tokens: brandkit da Orbe (skills/brand-kit/references/exemplo-brandkit-orbe.md) ---------- */
 :root {
   --papel: #FFFFFF;
-  --tinta: #141A2E;        /* texto */
-  --tinta-suave: #55606E;  /* texto de apoio */
-  --linha: #D5DBE3;        /* fios e bordas */
-  --fundo-suave: #F1F4F7;  /* blocos de apoio */
-  --marca: #1D2A5B;        /* a cor da marca */
+  --tinta: #021F18;        /* texto */
+  --tinta-suave: #4A5A53;  /* texto de apoio */
+  --linha: #D3DBD6;        /* fios e bordas */
+  --fundo-suave: #F3F5F2;  /* blocos de apoio */
+  --marca: #064434;        /* a cor da marca */
   --sobre-marca: #FFFFFF;  /* texto sobre a cor da marca */
   --alerta: #B42318;       /* só para queda ou risco */
 
-  --fonte-titulo: "Bricolage Grotesque", sans-serif;
-  --fonte-texto: "Instrument Sans", sans-serif;
+  --fonte-titulo: "Archivo", sans-serif;
+  --fonte-texto: "Archivo", sans-serif;
   --fonte-numero: "DM Mono", monospace;
 
   /* escala tipográfica (razão 1,25 a partir de 10,5pt) */
@@ -43,8 +39,8 @@
 @page {
   size: A4;
   margin: 22mm 20mm 24mm 20mm;
-  @bottom-left  { content: var(--rodape); font-family: "Instrument Sans", sans-serif; font-size: 8pt; color: #55606E; }
-  @bottom-right { content: counter(page); font-family: "DM Mono", monospace; font-size: 8pt; color: #55606E; }
+  @bottom-left  { content: var(--rodape); font-family: "Archivo", sans-serif; font-size: 8pt; color: #4A5A53; }
+  @bottom-right { content: counter(page); font-family: "DM Mono", monospace; font-size: 8pt; color: #4A5A53; }
 }
 @page capa { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
 
@@ -57,7 +53,7 @@ body {
 }
 
 /* ---------- Texto ---------- */
-h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: 700; line-height: 1.12; margin: 0; break-after: avoid; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: 800; font-stretch: 70%; line-height: 1.08; margin: 0; break-after: avoid; text-wrap: balance; }
 h1 { font-size: var(--t-h1); letter-spacing: -0.02em; margin-bottom: 6mm; }
 h2 { font-size: var(--t-h2); letter-spacing: -0.01em; margin: 11mm 0 4mm; }
 h3 { font-size: var(--t-h3); margin: 7mm 0 2mm; }
@@ -90,7 +86,7 @@ h1.secao, h2.secao { margin-top: 0; }  /* a margem do topo já é a da página *
 .numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 6mm 0 8mm; border-top: 2px solid var(--tinta); break-inside: avoid; }
 .numero { padding: 5mm 5mm 5mm 0; border-bottom: 1px solid var(--linha); }
 .numero + .numero { padding-left: 5mm; border-left: 1px solid var(--linha); }
-.numero .valor { font-family: var(--fonte-titulo); font-weight: 700; font-size: 30pt; line-height: 1; letter-spacing: -0.02em; }
+.numero .valor { font-family: var(--fonte-titulo); font-weight: 800; font-stretch: 70%; font-size: 30pt; line-height: 1; letter-spacing: -0.02em; }
 .numero .rotulo { margin-top: 2mm; font-size: 9.5pt; }
 .numero .base { margin-top: 1mm; font-size: var(--t-nota); color: var(--tinta-suave); }
 .sobe { color: var(--marca); }
@@ -113,7 +109,7 @@ td.n { font-family: var(--fonte-numero); font-size: 9pt; }
 .citacao .quem { font-family: var(--fonte-texto); font-size: 9.5pt; color: var(--tinta-suave); }
 .passos { list-style: none; padding: 0; margin: 5mm 0 7mm; counter-reset: passo; max-width: none; }
 .passos li { counter-increment: passo; display: grid; grid-template-columns: 12mm 1fr; gap: 0 4mm; padding: 4mm 0; border-top: 1px solid var(--linha); margin: 0; break-inside: avoid; }
-.passos li::before { content: counter(passo); font-family: var(--fonte-titulo); font-weight: 700; font-size: 20pt; line-height: 1; color: var(--marca); }
+.passos li::before { content: counter(passo); font-family: var(--fonte-titulo); font-weight: 800; font-stretch: 70%; font-size: 20pt; line-height: 1; color: var(--marca); }
 .passos li strong { display: block; margin-bottom: 1mm; }
 .passos li span { display: block; grid-column: 2; }
 
@@ -132,7 +128,7 @@ td.n { font-family: var(--fonte-numero); font-size: 9pt; }
 .fluxo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 6mm 0 8mm; border-top: 2px solid var(--tinta); break-inside: avoid; }
 .fluxo div { padding: 4mm 4mm 4mm 0; border-bottom: 1px solid var(--linha); font-size: 9.2pt; }
 .fluxo div + div { padding-left: 4mm; border-left: 1px solid var(--linha); }
-.fluxo strong { display: block; font-family: var(--fonte-titulo); font-size: 12pt; margin-bottom: 1.5mm; }
+.fluxo strong { display: block; font-family: var(--fonte-titulo); font-weight: 800; font-stretch: 70%; font-size: 12pt; margin-bottom: 1.5mm; }
 .capa .versao { font-family: var(--fonte-numero); font-size: 10pt; }
 </style>
 </head>
@@ -144,36 +140,37 @@ td.n { font-family: var(--fonte-numero); font-size: 9pt; }
     <h1>Orbe Marketing: guia do plugin</h1>
     <p class="sub">O que cada skill faz, em que momento usar e como o plugin se mantém em dia com o mercado.</p>
   </div>
-  <div class="pe"><span>Para a equipe da Orbe</span><span class="versao">v1.0 de 07/12/2026</span></div>
+  <div class="pe"><span>Para a equipe da Orbe</span><span class="versao">v1.1 de 07/12/2026</span></div>
 </section>
 
-<h1>Um método, doze momentos</h1>
+<h1>Um método, treze momentos</h1>
 <p class="abertura">O plugin reúne o jeito de a Orbe trabalhar em um lugar só. Todas as skills leem o mesmo briefing do cliente, seguem o Framework Orbe e entregam no mesmo formato.</p>
 
 <div class="numeros">
-  <div class="numero"><div class="valor">12</div><div class="rotulo">skills, uma para cada momento do trabalho</div></div>
-  <div class="numero"><div class="valor">26</div><div class="rotulo">arquivos de referência, com data de verificação</div></div>
+  <div class="numero"><div class="valor">13</div><div class="rotulo">skills, uma para cada momento do trabalho</div></div>
+  <div class="numero"><div class="valor">31</div><div class="rotulo">arquivos de referência, com data de verificação</div></div>
   <div class="numero"><div class="valor">16</div><div class="rotulo">projetos de cliente lidos para extrair o padrão das instruções</div><div class="base">de 40 projetos na conta</div></div>
 </div>
 
 <h2>Como o trabalho flui</h2>
 <div class="fluxo">
-  <div><strong>Entrada</strong>novo-cliente cria as instruções do projeto, o briefing e os primeiros 30 dias.</div>
+  <div><strong>Entrada</strong>novo-cliente cria as instruções do projeto, o briefing, as regras da marca e os primeiros 30 dias.</div>
   <div><strong>Leitura</strong>diagnostico-perfil arruma a vitrine. inteligencia-mercado mapeia concorrentes e demanda.</div>
   <div><strong>Plano</strong>estrategia-conteudo define pilares, mistura dos quatro tipos e calendário.</div>
-  <div><strong>Produção</strong>criar-conteudo, copy, criativos-anuncio, seo e cro executam. design-documentos fecha em PDF.</div>
+  <div><strong>Produção</strong>criar-conteudo, copy, criativos-anuncio, seo e cro executam dentro do brand kit. design-documentos fecha em PDF.</div>
 </div>
 
 <div class="destaque">
   <p><strong>Regras que valem em toda skill.</strong> Melhoria estratégica antes da criação. Número só com fonte. Nada de depoimento ou resultado inventado. O que falta de informação fica marcado como falta, e o que foi assumido fica marcado como suposição. Toda entrega termina com um próximo passo.</p>
 </div>
 
-<h2 class="secao">As doze skills</h2>
+<h2 class="secao">As treze skills</h2>
 <table class="skills">
   <thead><tr><th>Skill</th><th>Quando usar</th><th>O que entrega</th></tr></thead>
   <tbody>
     <tr><td>metodo-orbe</td><td>Quando não souber por onde começar</td><td>O caminho, o padrão de entrega e a skill certa</td></tr>
-    <tr><td>novo-cliente</td><td>Cliente fechou</td><td>Instruções do projeto no padrão da casa, briefing, lista de arquivos e plano de 30 dias</td></tr>
+    <tr><td>novo-cliente</td><td>Cliente fechou</td><td>Instruções do projeto no padrão da casa, briefing, regras da marca, lista de arquivos e plano de 30 dias</td></tr>
+    <tr><td>brand-kit</td><td>Na entrada do cliente e quando a marca mudar</td><td>As regras da marca em um arquivo (logo, cores, tipografia, voz e escrita) e, se pedido, o manual em PDF com o pacote de arquivos</td></tr>
     <tr><td>diagnostico-perfil</td><td>Primeira semana e revisões</td><td>Dez pontos da vitrine com correção pronta, textos novos e linha de base</td></tr>
     <tr><td>inteligencia-mercado</td><td>Antes de planejar o trimestre</td><td>Concorrentes, benchmark de anúncios, voz do cliente, demanda de busca e oportunidades</td></tr>
     <tr><td>estrategia-conteudo</td><td>Planejamento do mês</td><td>Pilares, matriz de ideias, calendário, lista de gravação e teste da quinzena</td></tr>
@@ -191,10 +188,10 @@ td.n { font-family: var(--fonte-numero); font-size: 9pt; }
 <div class="junto">
 <h2>Cliente novo, do fechamento ao kickoff</h2>
 <ol class="passos">
-  <li><span><strong>Junte o que já existe</strong>Anotações da reunião, proposta, perfil do Instagram, site e brandkit. A skill extrai as respostas do material antes de perguntar.</span></li>
+  <li><span><strong>Junte o que já existe</strong>Anotações da reunião, proposta, perfil do Instagram, site, arquivos de logo, manual da marca e peças aprovadas. A skill extrai as respostas do material antes de perguntar.</span></li>
   <li><span><strong>Responda ao que faltar</strong>Oito perguntas essenciais em uma mensagem. As complementares vêm em uma segunda rodada, e só as que ainda não têm resposta.</span></li>
-  <li><span><strong>Receba os quatro blocos</strong>Instruções do projeto para colar no Claude, o briefing do cliente, a lista do que subir no conhecimento do projeto e o plano dos primeiros 30 dias.</span></li>
-  <li><span><strong>Rode a primeira tarefa</strong>Com o projeto criado, o primeiro pedido é o diagnóstico de perfil.</span></li>
+  <li><span><strong>Receba os cinco blocos</strong>Instruções do projeto para colar no Claude, o briefing do cliente, as regras da marca, a lista do que subir no conhecimento do projeto e o plano dos primeiros 30 dias.</span></li>
+  <li><span><strong>Suba e rode a primeira tarefa</strong>Com as instruções coladas e o briefing e o brand kit no conhecimento do projeto, o primeiro pedido é o diagnóstico de perfil.</span></li>
 </ol>
 </div>
 
@@ -226,7 +223,7 @@ td.n { font-family: var(--fonte-numero); font-size: 9pt; }
   <li><span><strong>Os quatro tipos de conteúdo</strong>As definições de Conexão, Objeção, Autoridade e Crescimento e a mistura de partida foram escritas por quem montou o plugin.</span></li>
   <li><span><strong>O formulário de briefing</strong>O modelo foi criado do zero. Se a Orbe já usa um, ele entra no lugar.</span></li>
   <li><span><strong>Normas ainda não conferidas</strong>Biomedicina, imóveis, crédito e Anvisa estão marcados como alerta até a leitura na fonte oficial.</span></li>
-  <li><span><strong>O brandkit da Orbe</strong>Para propostas e documentos internos saírem com a identidade da agência.</span></li>
+  <li><span><strong>Os arquivos de logo da Orbe</strong>As regras da marca da agência já estão no plugin, tiradas do manual. Faltam os nomes dos arquivos de logo para fechar a tabela de qual usar.</span></li>
 </ol>
 </div>
 

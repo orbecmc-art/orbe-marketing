@@ -27,7 +27,9 @@ Leia antes: `../metodo-orbe/SKILL.md` (regras 4 e 5: número sem fonte não exis
 | `metodo-orbe/references/nichos-regulados.md` | Média | 120 dias | Normas de CFM, CFO, CFBM, OAB, Cofeci, Anvisa e políticas de anúncio. Prioridade para os itens marcados [NC] |
 | `criativos-anuncio/SKILL.md` | Média | 90 dias | Specs e limites de texto por posicionamento. O estado da plataforma vem do `meta-ads-orbe` |
 | `novo-cliente/references/instrucoes-modelo.md` | Baixa | sob demanda | Só quando a Orbe mudar o padrão dos projetos |
-| `framework-orbe.md`, `escrita-humana.md`, `psicologia.md`, `design-documentos/*` | Baixa | 365 dias | Só com aprendizado interno ou mudança de método |
+| `brand-kit/references/entregaveis-e-qa.md` | Baixa | 180 dias | Tamanhos de peça por canal, contra `estado-do-mercado.md` |
+| `brand-kit/references/exemplo-brandkit-orbe.md` | Média | sob demanda | Só quando a Orbe revisar a própria identidade |
+| `framework-orbe.md`, `escrita-humana.md`, `psicologia.md`, `design-documentos/*`, demais de `brand-kit/*` | Baixa | 365 dias | Só com aprendizado interno ou mudança de método |
 
 As fontes de cada frente estão em `references/fontes.md`.
 

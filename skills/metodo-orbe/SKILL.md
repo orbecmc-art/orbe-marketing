@@ -3,7 +3,7 @@ name: metodo-orbe
 description: "Método de trabalho da Orbe para qualquer tarefa de marketing de cliente. Use sempre que o pedido for de marketing e não disser qual skill usar, quando precisar decidir por onde começar, quando a tarefa cruzar várias frentes (marca, conteúdo, tráfego, mercado) ou quando outra skill deste plugin mandar ler o método. Contém o Framework Orbe, o padrão de entrega, as regras de escrita sem cara de IA, o estado do mercado e o mapa de qual skill resolve o quê."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Método Orbe
@@ -15,7 +15,7 @@ Esta skill é a base das outras. Ela não produz a peça final: decide o caminho
 ## Antes de qualquer tarefa
 
 1. **Leia o briefing do cliente.** Está no conhecimento do projeto, quase sempre com "briefing" no nome. Se não existir, diga isso em uma linha, siga com o que o projeto tem e proponha rodar `novo-cliente` para criar um. O formato está em `references/briefing-modelo.md`.
-2. **Leia o brandkit, se houver.** Nenhuma peça visual ou de texto sai sem ele quando ele existe.
+2. **Leia o brandkit do cliente.** É o arquivo `brandkit-<cliente>.md` no conhecimento do projeto: cores, tipografia, logo, tom de voz e regras de escrita. Nenhuma peça visual ou de texto sai sem ele. Se não existir, diga isso e proponha rodar `brand-kit` no modo regras antes de produzir.
 3. **Leia o que já foi registrado.** Plano de anúncios, registro de leituras, benchmark do nicho, playbook de atendimento. O que já foi decidido não se rediscute sem motivo novo.
 4. **Cheque se o nicho é regulado.** Saúde, advocacia, crédito, imóveis e suplementos têm regra própria. Ver `references/nichos-regulados.md`.
 
@@ -70,7 +70,8 @@ Toda peça de conteúdo sai com sete blocos: ideia central, headline de capa, ga
 
 | Momento | Skill |
 |---|---|
-| Cliente novo entrou, criar projeto e primeiros passos | `novo-cliente` |
+| Cliente novo entrou, criar projeto, regrar a marca e definir os primeiros passos | `novo-cliente` |
+| Regras da marca do cliente, manual de identidade visual e verbal, análise de logo, refinamento ou rebranding | `brand-kit` |
 | Auditar perfil do Instagram, bio, destaques, link, Google Meu Negócio | `diagnostico-perfil` |
 | Definir pilares, linha editorial, matriz de ideias, calendário, blog em pilar e cluster | `estrategia-conteudo` |
 | Escrever Reels, carrossel, story, legenda, série | `criar-conteudo` |

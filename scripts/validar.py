@@ -141,6 +141,7 @@ def main():
 
     for a in ("skills/design-documentos/assets/documento-base.html", "skills/design-documentos/assets/carrossel-base.html",
               "skills/design-documentos/scripts/html_para_pdf.py", "skills/design-documentos/scripts/conferir_pdf.py",
+              "skills/brand-kit/assets/manual-base.html", "skills/brand-kit/scripts/inventario_marca.py", "skills/brand-kit/scripts/check_svg.py",
               "LICENCAS-TERCEIROS.md"):
         if not (RAIZ / a).is_file():
             erros.append(f"falta {a}")

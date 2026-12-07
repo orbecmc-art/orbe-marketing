@@ -38,7 +38,7 @@ Trilha: <agenda local | e-commerce | lead de alto valor | autoridade>
 | # | O que | Skill |
 |---|---|---|
 | 1 | Reunião de kickoff e pedido de acessos | (pauta abaixo) |
-| 2 | Completar o briefing com o que saiu do kickoff | `novo-cliente` |
+| 2 | Completar o briefing e o brand kit (regras da marca) com o que saiu do kickoff e com os arquivos recebidos | `novo-cliente` + `brand-kit` |
 | 3 | Diagnóstico da vitrine: perfil, bio, destaques, link, fixados, Perfil da Empresa no Google | `diagnostico-perfil` |
 | 4 | Registrar a linha de base: os números de hoje da métrica combinada | `diagnostico-perfil` |
 | 5 | Conferência de conformidade, se o nicho for regulado | `metodo-orbe` (`nichos-regulados.md`) |
@@ -117,7 +117,8 @@ Leve as perguntas marcadas como `[FALTA]` distribuídas nos itens acima. Grave o
 - Google: gerente no Perfil da Empresa, leitura no Search Console e no Analytics.
 - Site ou loja: usuário próprio da Orbe com o menor nível que permita o trabalho.
 - WhatsApp Business: só o que for necessário para ver o roteiro e as etiquetas.
-- Brandkit, fotos, vídeos brutos e autorizações de imagem em pasta compartilhada.
+- Marca: manual ou brandbook, logos em SVG ou PDF vetorial e em PNG transparente, arquivos de fonte com licença. Tudo em pasta compartilhada.
+- Fotos, vídeos brutos e autorizações de imagem na mesma pasta.
 
 Senha de cliente não circula em conversa nem em arquivo do projeto.
 

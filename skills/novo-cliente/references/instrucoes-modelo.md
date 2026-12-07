@@ -7,7 +7,7 @@ O texto abaixo é o padrão que a Orbe usa nos projetos de cliente no claude.ai,
 Duas mudanças em relação ao texto original, as duas pequenas:
 
 1. A numeração das seções foi corrigida para 1, 2, 3 (no original pula do 2 para o 4).
-2. Entrou um bloco opcional de plugin e um bloco opcional de nicho regulado. Sem eles, o texto fica idêntico ao padrão atual.
+2. Entraram três blocos opcionais: de plugin, de brand kit e de nicho regulado. Sem eles, o texto fica idêntico ao padrão atual.
 
 ## Variáveis
 
@@ -113,6 +113,16 @@ FERRAMENTAS DA ORBE:
 - Use as skills do plugin orbe-marketing: comece por metodo-orbe quando não souber qual usar.
 - Meta Ads é com o plugin meta-ads-orbe. Vídeo é com o plugin orbe-video.
 - PDF, proposta, relatório e apresentação seguem a skill design-documentos.
+```
+
+### Bloco de brand kit (sempre que o projeto tiver o arquivo de brandkit)
+
+```text
+MARCA:
+- Antes de criar qualquer peça, texto ou documento, leia o arquivo de brandkit deste projeto.
+- Use só as cores, as fontes e os arquivos de logo que estão nele, cada cor no papel indicado.
+- Escreva no tom de voz e com as regras de escrita do brandkit. Confira a lista do que a marca não diz.
+- Se a peça pedir algo que o brandkit não cobre, avise e pergunte. Não invente cor, fonte, versão de logo nem slogan.
 ```
 
 ### Bloco de nicho regulado
@@ -228,5 +238,6 @@ Profissional, executivo, direto, focado em resultado tangível.
 - O pronome combina com o tipo de cliente?
 - A abrangência está entre parênteses e fala a sede?
 - Cliente regulado tem o bloco do conselho certo?
+- O bloco de brand kit entrou, já que o projeto recebe o `brandkit-<cliente>.md`?
 - Não sobrou nenhum `<...>` no texto?
 - Nenhum dado sensível do cliente entrou nas instruções?

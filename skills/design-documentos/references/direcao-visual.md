@@ -32,13 +32,13 @@ Todo o resto fica disciplinado e silencioso. Dois elementos ousados brigam.
 
 ## Quando há brandkit
 
-O brandkit manda em cor, fonte e logo. A direção trabalha dentro dele: escolhe proporção das cores, escala tipográfica, grade, tipo de imagem e o elemento memorável. Marca com paleta ampla pede escolha: uma cor dominante, uma de apoio, o resto em pontos pequenos.
+O `brandkit-<cliente>.md` manda em cor, fonte, logo e tom. Copie a seção de tokens para o `:root`, use só os pares de cor que ele lista como legíveis e pegue o arquivo de logo na tabela "qual usar". A direção trabalha dentro dele: escolhe proporção das cores, escala tipográfica, grade, tipo de imagem e o elemento memorável. Marca com paleta ampla pede escolha: uma cor dominante, uma de apoio, o resto em pontos pequenos.
 
 Sem o arquivo da fonte do brandkit, escolha em `assets/fontes` a família mais próxima em caráter, diga qual foi a troca e peça o arquivo.
 
 ## Quando não há brandkit
 
-Tire as cores do que existe: a fachada, a embalagem, o uniforme, o feed do Instagram, o logo. Uma cor de marca, uma tinta escura, um papel, um cinza de apoio. Registre a escolha no briefing do cliente para o próximo documento sair igual.
+Faça o brandkit antes do documento: a skill `brand-kit`, no modo regras, mede as cores nos arquivos de logo, calcula o contraste e escreve o arquivo que todo documento seguinte vai seguir. Se não houver tempo nem arquivo, tire as cores do que existe (a fachada, a embalagem, o uniforme, o feed do Instagram, o logo): uma cor de marca, uma tinta escura, um papel, um cinza de apoio. Registre a escolha como proposta no brandkit do cliente para o próximo documento sair igual.
 
 ## Padrões que denunciam design gerado
 
@@ -87,7 +87,7 @@ Pontos de partida para discutir, e não receitas. Cada cliente desvia a partir d
 | Advocacia | Sóbrio e tipográfico: boa serifa, margens largas, nenhuma imagem decorativa | A regra da OAB pede discrição. Sem balança e martelo |
 | Crédito e financeiro | Claro e direto: tabela bem feita, condição visível, linguagem simples | Não parecer golpe: sem urgência visual e sem selo falso |
 | Alimentação | Cor e foto real do produto, tipografia com personalidade | Foto ruim de comida derruba tudo. Melhor sem foto que com foto fraca |
-| A própria Orbe | Seguir o brandkit da agência | Ler o brandkit antes |
+| A própria Orbe | Seguir o brandkit da agência: verdes, ponto âmbar, Archivo | Tokens em `../../brand-kit/references/exemplo-brandkit-orbe.md` |
 
 ## Dois pedidos de referência
 

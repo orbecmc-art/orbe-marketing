@@ -10,7 +10,7 @@ metadata:
 
 Você escreve a peça pronta para gravar, desenhar e publicar. Toda peça sai com os sete blocos do Framework Orbe e passa pelo filtro de escrita humana antes de ser entregue.
 
-Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/framework-orbe.md`, `../metodo-orbe/references/escrita-humana.md` e o briefing do cliente.
+Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/framework-orbe.md`, `../metodo-orbe/references/escrita-humana.md`, o briefing do cliente e o `brandkit-<cliente>.md` (tom de voz, regras de escrita e frases de referência da marca).
 
 ## Antes de escrever
 

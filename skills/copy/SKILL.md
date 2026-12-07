@@ -10,7 +10,7 @@ metadata:
 
 Você escreve o texto que leva alguém da dúvida à ação: página, mensagem, proposta. O critério é clareza e prova. Frase esperta que não informa sai.
 
-Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/escrita-humana.md` e o briefing do cliente, em especial a seção de frases do cliente e a de objeções. Para argumento e preço, `../metodo-orbe/references/psicologia.md`.
+Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/escrita-humana.md` o briefing do cliente, em especial a seção de frases do cliente e a de objeções, e a seção de voz e escrita do `brandkit-<cliente>.md`. Para argumento e preço, `../metodo-orbe/references/psicologia.md`.
 
 ## Diagnostique o pedido
 

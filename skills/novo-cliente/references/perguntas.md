@@ -35,7 +35,7 @@ Segunda rodada. Envie só as que ainda estão sem resposta.
 
 14. Por que escolhem esse cliente e não o concorrente? Tem prova? (avaliações, números, formação, casos)
 15. Tom de voz em três palavras. Tem alguma frase que os donos repetem?
-16. Tem brandkit ou manual de marca? Se não tem, quais são as cores e fontes usadas hoje?
+16. Tem brandkit ou manual de marca? Mande o arquivo e a pasta de logos (SVG, PDF, PNG com fundo transparente) e os arquivos de fonte. Se não tem manual, quais são as cores e fontes usadas hoje e quem fez a logo? É a base do `brandkit-<cliente>.md`, feito pela skill `brand-kit`.
 17. Tem algo que a marca nunca diz ou nunca mostra?
 
 **Mercado**

@@ -19,6 +19,7 @@ Em `assets/fontes`, todas com licença livre (OFL). Só os pesos listados existe
 | Gloock | Regular | Serifa de alto contraste | Títulos grandes de marca premium |
 | Italiana | Regular | Serifa fina, elegante | Títulos de joia, moda, convite |
 | DM Mono | Regular | Monoespaçada | Números em tabela, dado técnico |
+| Archivo | Variável: peso de 100 a 900 e largura de 62 a 125 | Grotesca que vai de condensada pesada a texto aberto | Documentos da própria Orbe. Arquivo `Archivo-Variavel.ttf` |
 
 ## Pares de partida
 
@@ -36,6 +37,8 @@ Uma família ou duas. Se duas, bem diferentes entre si.
 | Uma família só | Instrument Sans Bold | Instrument Sans |
 
 Fonte do brandkit do cliente sempre vence, se o arquivo for fornecido.
+
+Archivo é variável e se declara de outro jeito: `font-weight: 100 900; font-stretch: 62% 125%;` em um único `@font-face`. No uso, `font-stretch: 66%` com peso 850 dá o título condensado da Orbe.
 
 Para declarar no CSS:
 

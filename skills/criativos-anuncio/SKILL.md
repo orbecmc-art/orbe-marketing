@@ -10,7 +10,7 @@ metadata:
 
 Você produz o que o anúncio diz e mostra: ângulo, conceito, gancho, texto e direção visual. O objetivo é diversidade de ângulos ancorada em material real do cliente. Trinta variações da mesma frase são um criativo só.
 
-Leia antes: `../metodo-orbe/SKILL.md`, o briefing, e `../criar-conteudo/references/ganchos.md`. Com o plugin `meta-ads-orbe` instalado, leia também o `criativo-copy.md` de lá para as taxas de acerto por formato e gancho, e o arquivo de nicho quando for saúde. Conflito entre os dois: sobre plataforma e número, vale o `meta-ads-orbe`.
+Leia antes: `../metodo-orbe/SKILL.md`, o briefing, o `brandkit-<cliente>.md` (cores, logo e o que a marca não mostra nem diz) e `../criar-conteudo/references/ganchos.md`. Com o plugin `meta-ads-orbe` instalado, leia também o `criativo-copy.md` de lá para as taxas de acerto por formato e gancho, e o arquivo de nicho quando for saúde. Conflito entre os dois: sobre plataforma e número, vale o `meta-ads-orbe`.
 
 ## Entradas
 

@@ -1,11 +1,12 @@
-# Orbe Marketing · Plugin (v1.0.0)
+# Orbe Marketing · Plugin (v1.1.0)
 
-O jeito de a Orbe fazer marketing, em um plugin só. Doze skills que seguem o mesmo método (Framework Orbe), leem o mesmo briefing do cliente e entregam no mesmo padrão. Cada skill serve a um momento do trabalho.
+O jeito de a Orbe fazer marketing, em um plugin só. Treze skills que seguem o mesmo método (Framework Orbe), leem o mesmo briefing e o mesmo brandkit do cliente e entregam no mesmo padrão. Cada skill serve a um momento do trabalho.
 
 | Skill | Quando usar | Comando |
 |---|---|---|
 | `metodo-orbe` | Base de tudo. Decide por onde começar e qual skill resolve. Guarda o Framework Orbe, as regras de escrita, o estado do mercado e os nichos regulados | `/metodo-orbe` |
-| `novo-cliente` | Cliente entrou. Faz as perguntas e devolve as instruções do projeto no padrão da Orbe, o briefing e os primeiros 30 dias | `/novo-cliente` |
+| `novo-cliente` | Cliente entrou. Faz as perguntas e devolve as instruções do projeto no padrão da Orbe, o briefing, o brand kit com as regras da marca e os primeiros 30 dias | `/novo-cliente` |
+| `brand-kit` | Regrar a marca do cliente: cores com contraste medido, tipografia, logo, tom de voz e escrita. Modo regras (um arquivo para o projeto) e kit completo (manual em PDF, modelos, SVG e PNG), com análise de logo e decisão sobre refinamento ou rebranding | `/brand-kit` |
 | `diagnostico-perfil` | Auditar a vitrine: Instagram, link, Perfil da Empresa no Google. Registra a linha de base | `/diagnostico-perfil` |
 | `estrategia-conteudo` | Pilares, mistura dos quatro tipos, matriz de ideias, calendário, lista de gravação, blog em pilar e cluster | `/estrategia-conteudo` |
 | `criar-conteudo` | Roteiro de Reels, carrossel, stories, legenda, série. Sempre nos sete blocos | `/criar-conteudo` |
@@ -22,13 +23,13 @@ Trabalha junto com os outros plugins da casa: `meta-ads-orbe` (plataforma, dados
 ## Como o trabalho flui
 
 ```
-novo-cliente → diagnostico-perfil → inteligencia-mercado → estrategia-conteudo
+novo-cliente (instruções + briefing + brand-kit) → diagnostico-perfil → inteligencia-mercado → estrategia-conteudo
       → criar-conteudo · copy · criativos-anuncio · seo · cro
       → design-documentos (relatório, proposta, apresentação)
 atualizar-marketing mantém tudo em dia, todo mês
 ```
 
-Todas as skills leem o `briefing-<cliente>.md` do projeto, que a `novo-cliente` cria.
+Todas as skills leem o `briefing-<cliente>.md` e o `brandkit-<cliente>.md` do projeto. Os dois saem da `novo-cliente`, que chama a `brand-kit` para regrar a marca antes de qualquer peça.
 
 ## Instalação
 
@@ -39,13 +40,13 @@ Todas as skills leem o `briefing-<cliente>.md` do projeto, que a `novo-cliente` 
 
 **Pelo zip.** `bash scripts/empacotar.sh` gera `dist/orbe-marketing-vX.Y.Z.zip`. No Claude Desktop ou no Cowork, envie o zip em Plugins. Para instalar uma skill só, envie a pasta dela em Customize > Skills. As skills dependem de `metodo-orbe`; instale as duas juntas.
 
-**Requisitos da skill de design:** Google Chrome ou Chromium e poppler (`brew install poppler` no Mac). Sem eles, a skill ainda faz a direção e o HTML, e avisa que não gerou o PDF.
+**Requisitos das skills de design e de brand kit:** Google Chrome ou Chromium e poppler (`brew install poppler` no Mac) para gerar PDF e PNG. O inventário de logos usa o Pillow (`pip3 install Pillow`) para medir PNG e JPG; SVG é lido sem ele. Sem essas ferramentas, as skills ainda fazem a direção, o arquivo de regras e o HTML, e avisam o que não foi gerado.
 
 ## Estrutura
 
 ```
 .claude-plugin/        plugin.json e marketplace.json
-skills/<skill>/        SKILL.md, references/, e em design-documentos também assets/ e scripts/
+skills/<skill>/        SKILL.md, references/, e em design-documentos e brand-kit também assets/ e scripts/
 scripts/validar.py     confere frontmatter, cabeçalhos, caminhos citados e referências órfãs
 scripts/empacotar.sh   valida e gera o zip em dist/
 LICENCAS-TERCEIROS.md  de onde veio cada método e as licenças
@@ -75,10 +76,12 @@ Pontos que a versão 1.0 assumiu e que a direção precisa confirmar. Estão lis
 2. O texto de uma linha de cada agente no molde interno (Modelo 3), em `skills/novo-cliente/references/instrucoes-modelo.md`.
 3. Os itens de nicho regulado marcados [NC], em `skills/metodo-orbe/references/nichos-regulados.md`.
 4. O formulário de briefing: o modelo em `skills/metodo-orbe/references/briefing-modelo.md` foi criado do zero. Se a Orbe já tem um, ele substitui.
-5. O brandkit da própria Orbe, para os documentos internos e as propostas.
+5. O brandkit da própria Orbe entrou na 1.1 como `skills/brand-kit/references/exemplo-brandkit-orbe.md`, tirado do manual de 28 páginas. Falta listar os arquivos de logo (nomes e pasta) e confirmar o que a marca não tem.
+6. Os termos de uso do material da mentoria Agência de Valor, citado em `LICENCAS-TERCEIROS.md`. Nenhum texto ou código de lá foi copiado; se a Orbe preferir, a menção sai.
 
 Verificado em 07/12/2026. Documento vivo.
 
 ## Changelog
 
+- **1.1.0 (07/12/2026):** skill `brand-kit`, trazida da skill "Brandkit Completo" da Orbe, com modo regras da marca (`brandkit-<cliente>.md`), referência de voz e escrita, roteiro do manual página a página, modelo de manual em 16:9, inventário de logos com cores e contraste e verificador de SVG. `novo-cliente` passa a entregar cinco blocos, com o brand kit, e as instruções do projeto ganham o bloco de marca. `design-documentos` lê os tokens do brandkit. Entrou a fonte Archivo e o brandkit da própria Orbe como exemplo. Treze skills, 31 referências.
 - **1.0.0 (07/12/2026):** versão inicial. Doze skills, 26 referências, documento-base e carrossel-base em HTML, 11 famílias de fontes livres, scripts de PDF, validação e empacotamento.

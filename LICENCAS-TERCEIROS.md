@@ -53,7 +53,17 @@ Em `skills/design-documentos/assets/fontes/`, copiadas de `canvas-design/canvas-
 
 Big Shoulders, Bricolage Grotesque, Crimson Pro, DM Mono, Gloock, Instrument Sans, Italiana, Lora, Outfit, Work Sans e Young Serif.
 
+Archivo (variável, `Archivo-Variavel.ttf`) veio de [google/fonts](https://github.com/google/fonts/tree/main/ofl/archivo), © 2020 The Archivo Project Authors, também sob OFL 1.1, com a licença em `Archivo-OFL.txt`.
+
 A OFL permite usar, embutir em documentos e redistribuir as fontes junto com software, desde que não sejam vendidas sozinhas e que a licença acompanhe os arquivos.
+
+## Material da própria Orbe
+
+A skill `brand-kit` vem da skill "Brandkit Completo", criada pela Orbe em 09/2026 para o ChatGPT (`Brandkit_Completo.zip`, no Drive da agência). O texto da skill, o contrato de entrega (`brand-kit/references/entregaveis-e-qa.md`) e o verificador `brand-kit/scripts/check_svg.py` são material próprio, adaptado ao caminho de produção deste plugin. O roteiro do manual e o exemplo de arquivo de regras foram tirados do brandkit da Orbe e da revisão do brandkit da Orbe Ligare. A apresentação de referência em PPTX (21 MB) não foi incluída no repositório; no lugar dela entrou uma folha de contato em baixa resolução.
+
+## Material estudado, sem cópia
+
+Mentoria Agência de Valor (Programa ACES): as skills `av-design-system` e `av-brand-engine`, recebidas pela Orbe como aluna. Não trazem licença aberta, então nada foi copiado: nem texto, nem código, nem modelo. Ficaram as ideias de método, reescritas do zero em `brand-kit/references/regras-da-marca.md` e `brand-kit/scripts/inventario_marca.py`: um arquivo de marca curto que outras skills leem, o índice de arquivos de logo com a tabela "qual usar", a declaração do que a marca não tem, a classificação de logo clara ou escura para escolher o fundo e a conferência de contraste (fórmula pública da WCAG 2). O conteúdo de gestão de agência da mentoria (`av-value-engine`, `aces-library`, arquivos de operação) ficou de fora por decisão da Orbe.
 
 ## Páginas consultadas, sem conteúdo incorporado
 

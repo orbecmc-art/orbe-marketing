@@ -47,7 +47,7 @@ Atualizado em: <DD/MM/AAAA> · Responsável na Orbe: <nome>
 - Provas disponíveis: <avaliações, números, casos, prêmios, formação>
 - Tom de voz: <três palavras e um exemplo de frase que soa como a marca>
 - O que a marca nunca diz ou faz:
-- Brandkit: <arquivo ou "não tem">
+- Brandkit: <`brandkit-<cliente>.md`, feito pela skill `brand-kit`, e o manual original se existir>
 
 ## 5. Concorrência
 - Três concorrentes diretos (nome, @, cidade):
