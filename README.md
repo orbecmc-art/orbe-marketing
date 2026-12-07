@@ -39,12 +39,13 @@ Todas as skills leem o `briefing-<cliente>.md` e o `brandkit-<cliente>.md` do pr
 
 ## Instalação
 
-O passo a passo para mandar à equipe, com os três caminhos (organização, zip e Claude Code), está em `docs/instalacao-equipe.md`. O resumo:
+O passo a passo para mandar à equipe, com os três caminhos (link no app Claude, Claude Code e zip), está em `docs/instalacao-equipe.md`. O resumo:
 
-**Pelo repositório (recomendado).** Este repositório é também um marketplace (`.claude-plugin/marketplace.json`, nome `orbe`).
+**Pelo repositório (recomendado).** O repositório é público e é também um marketplace (`.claude-plugin/marketplace.json`, nome `orbe`). Ninguém precisa de conta no GitHub para instalar.
 
-- Claude Code: `/plugin marketplace add orbecmc-art/orbe-marketing` e depois `/plugin install orbe-marketing@orbe`. Para atualizar: `/plugin marketplace update orbe`. Repositório privado exige que cada pessoa tenha conta no GitHub com acesso de leitura e credencial do Git guardada (`gh auth login` e `gh auth setup-git`). Sem chave SSH do GitHub, use `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`. A atualização automática se liga em `/plugin`, em Marketplaces.
-- Claude.ai e Cowork da organização: um Owner vai em Configurações da organização > Plugins e skills > Adicionar > Sincronizar do GitHub e escolhe este repositório. A equipe não precisa de acesso ao repositório. Em acesso padrão, escolha instalado por padrão. Com sincronização automática ligada, a versão nova na `main` chega à equipe; se não chegar, o Owner clica em Re-sync na aba Marketplaces. Existe nos planos Team e Enterprise.
+- App Claude (Cowork) e claude.ai: Customize > Plugins > Add marketplace, com `orbecmc-art/orbe-marketing`, e depois Install. Ligue Sync automatically no marketplace para receber as versões novas.
+- Claude Code: `/plugin marketplace add orbecmc-art/orbe-marketing` e depois `/plugin install orbe-marketing@orbe`. Para atualizar: `/plugin marketplace update orbe`. A atualização automática se liga em `/plugin`, em Marketplaces. Em computador sem chave SSH do GitHub, use `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`.
+- A sincronização pela organização (Organization settings > Plugins & skills > Sync from GitHub) só aceita repositório privado ou interno. Com o repositório público, ela não está disponível.
 
 **Pelo zip.** `bash scripts/empacotar.sh` gera `dist/orbe-marketing-vX.Y.Z.zip`. No Claude Desktop ou no Cowork, envie o zip em Customize > Plugins. O plugin fica na conta da pessoa e vale também no chat e no Claude Code; não instale pelo zip e pelo repositório na mesma conta, para não duplicar. Para instalar uma skill só, envie a pasta dela em Customize > Skills. As skills dependem de `metodo-orbe`; instale as duas juntas.
 
