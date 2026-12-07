@@ -57,7 +57,7 @@ Dado da conta do cliente vence qualquer linha deste arquivo. Se o Insights do pe
 ## WhatsApp
 
 - [S] O WhatsApp passou a ter anúncios no Status, canais promovidos e assinatura de canal. No Brasil, pagamento por Pix dentro da conversa, com Pix Automático. A cobrança da API passou a ser por mensagem entregue. Fonte: Meio & Mensagem com Buzzmonitor (14/11/2025).
-- [C] O funil padrão da carteira continua sendo anúncio ou conteúdo, depois WhatsApp, depois agendamento ou venda. O gargalo quase sempre está no atendimento. Tempo da primeira resposta e roteiro de qualificação valem mais que criativo novo. Ver a skill `copy`, arquivo `references/whatsapp.md`.
+- [C] O funil padrão da carteira continua sendo anúncio ou conteúdo, depois WhatsApp, depois agendamento ou venda. O gargalo quase sempre está no atendimento. Tempo da primeira resposta e roteiro de qualificação valem mais que criativo novo. Ver `../../copy/references/whatsapp.md`.
 
 ## TikTok
 

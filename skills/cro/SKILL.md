@@ -72,7 +72,7 @@ Campos demais, etapa a mais, janela que cobre o conteúdo, banner de cookies gig
 
 ## Velocidade e técnica
 
-Se puder medir (PageSpeed Insights ou ferramenta equivalente), registre o resultado no celular: carregamento do maior elemento, estabilidade visual e resposta à interação. Imagem pesada é a causa mais comum. Problema técnico mais fundo vai para a skill `seo`, arquivo `references/auditoria-tecnica.md`.
+Se puder medir (PageSpeed Insights ou ferramenta equivalente), registre o resultado no celular: carregamento do maior elemento, estabilidade visual e resposta à interação. Imagem pesada é a causa mais comum. Problema técnico mais fundo vai para a skill `seo`, em `../seo/references/auditoria-tecnica.md`.
 
 ## Entrega
 

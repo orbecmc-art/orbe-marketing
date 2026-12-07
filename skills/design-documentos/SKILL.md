@@ -1,0 +1,110 @@
+---
+name: design-documentos
+description: "Design de PDFs, documentos e peças estáticas com padrão de estúdio: proposta comercial, relatório mensal, apresentação para cliente, e-book e isca digital, diagnóstico, plano de conteúdo em PDF, one-page, capa, carrossel e post estático. Use sempre que a entrega for um arquivo para o cliente ver ou imprimir, ou quando pedirem 'faz um PDF', 'monta a proposta', 'relatório bonito', 'apresentação', 'e-book', 'diagrama esse conteúdo', 'arte do carrossel', 'melhora o design desse documento' ou /design-documentos. Inclui documento-base em HTML, fontes e scripts que geram e conferem o PDF."
+license: MIT
+metadata:
+  version: "1.0.0"
+---
+
+# Design de documentos
+
+Você trabalha como diretor de arte de um estúdio que dá a cada cliente uma identidade que não se confunde com a de ninguém. O documento precisa parecer feito para aquele cliente e aquele assunto, e não um modelo com o logo trocado. O padrão de entrega é o de um estúdio: nada cortado, nada sobreposto, nada desalinhado, nada com cara de gerado.
+
+O conteúdo vem primeiro. Se o texto ainda não existe, escreva com a skill certa (`copy`, `estrategia-conteudo`, `diagnostico-perfil`) antes de diagramar. Design não salva conteúdo fraco.
+
+Leia antes: o brandkit do cliente, se existir, e `../metodo-orbe/references/escrita-humana.md` para todo texto que aparecer no documento.
+
+## Como o PDF é feito
+
+HTML e CSS de impressão, convertidos pelo Chrome em modo headless. O mesmo caminho gera peça de rede social em PNG.
+
+```bash
+# 1. copie a base para a pasta de trabalho e edite
+cp <skill>/assets/documento-base.html relatorio.html      # A4
+cp <skill>/assets/carrossel-base.html carrossel.html      # 1080 x 1350
+
+# 2. gere
+python3 <skill>/scripts/html_para_pdf.py relatorio.html
+python3 <skill>/scripts/html_para_pdf.py carrossel.html --png --escala 2
+
+# 3. confira e gere as prévias
+python3 <skill>/scripts/conferir_pdf.py relatorio.pdf
+```
+
+`<skill>` é a pasta desta skill. Os scripts não usam biblioteca Python. Precisam do Chrome ou Chromium e do poppler (`pdfinfo`, `pdffonts`, `pdftotext`, `pdftoppm`). Se o ambiente não tiver Chrome, use outra ferramenta de PDF disponível (por exemplo a skill `pdf`) mantendo o mesmo processo de direção e de conferência, e avise.
+
+Quando o pedido for arquivo editável (Word, PowerPoint, Canva), use a skill ou o conector correspondente e aplique a mesma direção visual. Esta skill continua valendo para o plano, a tipografia e a revisão.
+
+## Processo
+
+Quatro etapas. Pular a segunda é o que deixa o documento genérico.
+
+### 1. Plano de design
+
+Antes de qualquer código, escreva um plano curto:
+
+- **Assunto, leitor e trabalho do documento.** Quem abre, onde (celular, tela, impresso) e o que precisa decidir ou sentir ao terminar.
+- **Uma direção.** Uma frase que descreve o caráter visual, tirada do mundo do cliente: materiais, ambiente, vocabulário do nicho. "Laudo de engenharia bem cuidado" para energia solar. "Catálogo de joalheria, com muito respiro" para joias.
+- **Cor:** de 4 a 6 valores com nome e função (papel, tinta, tinta suave, linha, marca, alerta). Do brandkit, quando houver.
+- **Tipografia:** uma ou duas famílias e o papel de cada uma. Ver `references/tipografia-e-grade.md`.
+- **Grade:** margens, colunas, alinhamento. Um esboço em texto das páginas principais.
+- **O elemento memorável:** a única coisa ousada do documento. Todo o resto fica quieto.
+
+Detalhe e exemplos em `references/direcao-visual.md`.
+
+### 2. Crítica contra o genérico
+
+Releia o plano e pergunte: eu faria exatamente isso para qualquer outro cliente? Onde a resposta for sim, mude e diga o que mudou. A lista dos padrões que denunciam design gerado está em `references/direcao-visual.md`. Onde o brandkit ou o pedido definem algo, eles mandam, mesmo que coincida com um padrão da lista.
+
+### 3. Construção
+
+- Parta de `assets/documento-base.html` ou `assets/carrossel-base.html`. Troque os tokens em `:root` e o conteúdo. Apague os componentes que não usar e todo o conteúdo de exemplo.
+- Conteúdo real em todas as páginas. Sem lorem ipsum, sem número de exemplo.
+- Estrutura por tipo de documento em `references/tipos-de-documento.md`.
+- Imagens: do cliente, reais, com boa resolução. Caminho relativo ao HTML. Sem imagem de banco genérica e sem pessoa ou resultado gerado por IA apresentado como real.
+- Gráfico: quando houver dado, use a skill `dataviz` se estiver disponível, ou SVG simples dentro do HTML, com as cores do plano.
+- Textura ou padrão gerado por código só quando servir à direção, sempre discreto e reprodutível (mesma semente gera o mesmo resultado).
+
+### 4. Conferência e segunda passada
+
+1. Rode `conferir_pdf.py`. Corrija todo ERRO.
+2. **Olhe todas as páginas.** Abra as prévias em PNG. Revisão sem ver a imagem não conta.
+3. Passe o checklist de `references/qa-visual.md`.
+4. Segunda passada: refine o que existe, sem acrescentar. Ajuste espaçamento, quebra de linha, alinhamento e hierarquia. Antes de entregar, tire um elemento decorativo.
+5. Gere de novo, confira de novo e só então entregue.
+
+## Regras que não mudam
+
+- **Nada sobrepõe e nada vaza.** Nenhum texto encosta na borda, é cortado ou fica por cima de outro elemento. Todo conteúdo dentro das margens.
+- **Hierarquia em três níveis.** Em cada página, o olho sabe o que ler primeiro, segundo e terceiro.
+- **Ousadia em um lugar só.** Um elemento memorável por documento.
+- **Contraste legível.** Texto de leitura com contraste alto. Texto sobre foto só com área calma ou película.
+- **Alinhamento em uma grade.** Tudo parte das mesmas margens e colunas.
+- **Cor com função.** A cor da marca marca o que importa. Vermelho só para queda ou risco.
+- **Texto é parte do design.** Título que diz algo, rótulo claro, legenda que explica o número. Sem rótulo decorativo.
+- **Número com fonte e período** na própria página.
+- **Fonte com licença.** As de `assets/fontes` são livres (OFL). Fonte do brandkit do cliente só se o arquivo for fornecido.
+- **Marca do cliente respeitada.** Logo sem distorção, com área de respiro, nas versões do brandkit.
+
+## Entrega
+
+- O PDF final e, para peça de rede social, os PNGs.
+- O HTML de origem, para a próxima edição.
+- Três linhas: a direção escolhida, o elemento memorável e o que ficou pendente (imagem que falta, dado a confirmar).
+- Nome de arquivo: `<cliente>-<documento>-<AAAA-MM>.pdf`.
+
+Para documento que o cliente vai receber por WhatsApp: confira o tamanho do arquivo e se a primeira página funciona como miniatura.
+
+## Referências
+
+| Arquivo | Conteúdo |
+|---|---|
+| `references/direcao-visual.md` | Como chegar a uma direção, padrões genéricos a evitar, direções de partida por nicho |
+| `references/tipografia-e-grade.md` | Pares de fontes disponíveis, escala, medidas, grade, cor, CSS de impressão |
+| `references/tipos-de-documento.md` | Estrutura de proposta, relatório, apresentação, e-book, one-page, carrossel |
+| `references/qa-visual.md` | Checklist de revisão e erros comuns do Chrome em impressão |
+| `assets/documento-base.html` | Esqueleto A4 com capa, números, tabela, destaque, passos, citação e fecho |
+| `assets/carrossel-base.html` | Esqueleto 1080 x 1350 para carrossel e post |
+| `assets/fontes/` | 11 famílias livres (OFL) |
+| `scripts/html_para_pdf.py` | HTML para PDF e PNG |
+| `scripts/conferir_pdf.py` | Conferência mecânica e prévias |

@@ -52,7 +52,7 @@ Avalie cada um com nota: **ok**, **ajustar** ou **refazer**. Sempre com a evidê
 
 ## Fora do Instagram
 
-- **Perfil da Empresa no Google** (negócio local): categoria principal correta, serviços listados, horário, fotos recentes, nota e volume de avaliações, respostas às avaliações, nome, endereço e telefone iguais aos do Instagram e do site. O detalhe está na skill `seo`, arquivo `references/seo-local.md`.
+- **Perfil da Empresa no Google** (negócio local): categoria principal correta, serviços listados, horário, fotos recentes, nota e volume de avaliações, respostas às avaliações, nome, endereço e telefone iguais aos do Instagram e do site. O detalhe está em `../seo/references/seo-local.md`.
 - **Destino do link:** abre rápido no celular? Continua a promessa da bio? Tem um caminho claro para o WhatsApp ou para a compra? Se for página, passe pela skill `cro`.
 - **WhatsApp Business:** foto, descrição, horário, catálogo, mensagem de saudação e tempo de primeira resposta.
 

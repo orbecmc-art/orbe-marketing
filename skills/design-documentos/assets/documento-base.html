@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Relatório de 30 dias | Cliente Exemplo</title>
+<!--
+  DOCUMENTO-BASE · orbe-marketing · skill design-documentos
+  Esqueleto de documento A4 para virar PDF com scripts/html_para_pdf.py.
+  1. Troque os tokens em :root pelo brandkit do cliente (cores e fontes).
+  2. Troque o conteúdo. Apague os componentes que não usar.
+  3. __FONTES__ é trocado pelo script pelo caminho de assets/fontes.
+  O conteúdo abaixo é de exemplo e fictício. Nunca entregue com ele.
+-->
+<style>
+/* ---------- Fontes (OFL, em assets/fontes) ---------- */
+@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "DM Mono"; src: url("__FONTES__/DMMono-Regular.ttf"); font-weight: 400; }
+
+/* ---------- Tokens: troque pelo brandkit ---------- */
+:root {
+  --papel: #FFFFFF;
+  --tinta: #15202B;        /* texto */
+  --tinta-suave: #55606E;  /* texto de apoio */
+  --linha: #D5DBE3;        /* fios e bordas */
+  --fundo-suave: #F1F4F7;  /* blocos de apoio */
+  --marca: #0B5D5E;        /* a cor da marca */
+  --sobre-marca: #FFFFFF;  /* texto sobre a cor da marca */
+  --alerta: #B42318;       /* só para queda ou risco */
+
+  --fonte-titulo: "Bricolage Grotesque", sans-serif;
+  --fonte-texto: "Instrument Sans", sans-serif;
+  --fonte-numero: "DM Mono", monospace;
+
+  /* escala tipográfica (razão 1,25 a partir de 10,5pt) */
+  --t-nota: 8.5pt;
+  --t-texto: 10.5pt;
+  --t-abertura: 13pt;
+  --t-h3: 13pt;
+  --t-h2: 20pt;
+  --t-h1: 32pt;
+  --t-capa: 54pt;
+
+  --rodape: "Cliente Exemplo";  /* aparece no pé das páginas */
+}
+
+/* ---------- Página ---------- */
+@page {
+  size: A4;
+  margin: 22mm 20mm 24mm 20mm;
+  @bottom-left  { content: var(--rodape); font-family: "Instrument Sans", sans-serif; font-size: 8pt; color: #55606E; }
+  @bottom-right { content: counter(page); font-family: "DM Mono", monospace; font-size: 8pt; color: #55606E; }
+}
+@page capa { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0; background: var(--papel); color: var(--tinta);
+  font-family: var(--fonte-texto); font-size: var(--t-texto); line-height: 1.5;
+  font-kerning: normal; text-rendering: geometricPrecision;
+}
+
+/* ---------- Texto ---------- */
+h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: 700; line-height: 1.12; margin: 0; break-after: avoid; text-wrap: balance; }
+h1 { font-size: var(--t-h1); letter-spacing: -0.02em; margin-bottom: 6mm; }
+h2 { font-size: var(--t-h2); letter-spacing: -0.01em; margin: 11mm 0 4mm; }
+h3 { font-size: var(--t-h3); margin: 7mm 0 2mm; }
+p  { margin: 0 0 3.2mm; max-width: 150mm; orphans: 3; widows: 3; text-wrap: pretty; }
+.abertura { font-size: var(--t-abertura); line-height: 1.4; max-width: 140mm; margin-bottom: 7mm; }
+.nota { font-size: var(--t-nota); color: var(--tinta-suave); }
+strong { font-weight: 700; }
+ul, ol { margin: 0 0 4mm; padding-left: 5mm; max-width: 150mm; }
+li { margin-bottom: 1.5mm; }
+a { color: inherit; text-decoration-color: var(--marca); text-underline-offset: 2px; }
+
+.secao { break-before: page; }
+h1.secao, h2.secao { margin-top: 0; }  /* a margem do topo já é a da página */
+.inteiro { white-space: nowrap; }       /* nome que não pode partir na quebra de linha */
+.junto { break-inside: avoid; }
+
+/* ---------- Capa ---------- */
+.capa {
+  page: capa; height: 297mm; width: 210mm; padding: 20mm;
+  background: var(--marca); color: var(--sobre-marca);
+  display: flex; flex-direction: column; justify-content: space-between;
+  break-after: page;
+}
+.capa .de { font-size: 11pt; }
+.capa h1 { font-size: var(--t-capa); line-height: 0.98; letter-spacing: -0.03em; margin: 0 0 8mm; max-width: 165mm; }
+.capa .sub { font-size: 14pt; line-height: 1.35; max-width: 120mm; margin: 0; }
+.capa .pe { display: flex; justify-content: space-between; align-items: flex-end; font-size: 9.5pt; border-top: 1px solid currentColor; padding-top: 5mm; }
+
+/* ---------- Números ---------- */
+.numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 6mm 0 8mm; border-top: 2px solid var(--tinta); break-inside: avoid; }
+.numero { padding: 5mm 5mm 5mm 0; border-bottom: 1px solid var(--linha); }
+.numero + .numero { padding-left: 5mm; border-left: 1px solid var(--linha); }
+.numero .valor { font-family: var(--fonte-titulo); font-weight: 700; font-size: 30pt; line-height: 1; letter-spacing: -0.02em; }
+.numero .rotulo { margin-top: 2mm; font-size: 9.5pt; }
+.numero .base { margin-top: 1mm; font-size: var(--t-nota); color: var(--tinta-suave); }
+.sobe { color: var(--marca); }
+.cai  { color: var(--alerta); }
+
+/* ---------- Tabela ---------- */
+table { width: 100%; border-collapse: collapse; margin: 4mm 0 7mm; font-size: 9.5pt; break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { text-align: left; font-weight: 700; padding: 2.5mm 3mm 2.5mm 0; border-bottom: 2px solid var(--tinta); vertical-align: bottom; }
+td { padding: 2.5mm 3mm 2.5mm 0; border-bottom: 1px solid var(--linha); vertical-align: top; }
+td.n, th.n { text-align: right; padding-right: 0; white-space: nowrap; }
+td.n { font-family: var(--fonte-numero); font-size: 9pt; }
+
+/* ---------- Destaque, citação, passos ---------- */
+.destaque { background: var(--fundo-suave); border-left: 3px solid var(--marca); padding: 5mm 6mm; margin: 5mm 0 7mm; max-width: 150mm; break-inside: avoid; }
+.destaque p:last-child { margin-bottom: 0; }
+.citacao { margin: 8mm 0; padding: 0; max-width: 140mm; break-inside: avoid; }
+.citacao p { font-family: var(--fonte-titulo); font-size: 18pt; line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 3mm; }
+.citacao .quem { font-family: var(--fonte-texto); font-size: 9.5pt; color: var(--tinta-suave); }
+.passos { list-style: none; padding: 0; margin: 5mm 0 7mm; counter-reset: passo; max-width: none; }
+.passos li { counter-increment: passo; display: grid; grid-template-columns: 12mm 1fr; gap: 0 4mm; padding: 4mm 0; border-top: 1px solid var(--linha); margin: 0; break-inside: avoid; }
+.passos li::before { content: counter(passo); font-family: var(--fonte-titulo); font-weight: 700; font-size: 20pt; line-height: 1; color: var(--marca); }
+.passos li strong { display: block; margin-bottom: 1mm; }
+.passos li span { display: block; grid-column: 2; }
+
+/* ---------- Colunas ---------- */
+.colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin: 4mm 0 6mm; }
+.colunas p { max-width: none; }
+
+/* ---------- Fecho ---------- */
+.fecho { break-before: page; padding-top: 60mm; }
+.fecho h2 { font-size: 28pt; margin-top: 0; max-width: 150mm; }
+.contato { margin-top: 12mm; padding-top: 5mm; border-top: 2px solid var(--tinta); display: flex; justify-content: space-between; font-size: 9.5pt; }
+</style>
+</head>
+<body>
+
+<section class="capa">
+  <div class="de">Orbe Assessoria</div>
+  <div>
+    <h1>Relatório de 30 dias</h1>
+    <p class="sub">O que foi feito no primeiro mês com a Cliente Exemplo, o que os números mostram e o plano para o segundo mês.</p>
+  </div>
+  <div class="pe"><span>Cliente Exemplo, Goiânia</span><span>Janeiro de 2027</span></div>
+</section>
+
+<h1>O mês em uma página</h1>
+<p class="abertura">A vitrine foi refeita na primeira semana e a linha editorial entrou no ar na terceira. As conversas no WhatsApp subiram, e o gargalo agora está no tempo de primeira resposta.</p>
+
+<div class="numeros">
+  <div class="numero"><div class="valor">38</div><div class="rotulo">conversas por semana</div><div class="base sobe">eram 21 no início do mês</div></div>
+  <div class="numero"><div class="valor">4,2%</div><div class="rotulo">das visitas ao perfil tocam no link</div><div class="base sobe">eram 1,9%</div></div>
+  <div class="numero"><div class="valor">47 min</div><div class="rotulo">até a primeira resposta</div><div class="base cai">meta: até 10 min</div></div>
+</div>
+<p class="nota">Fonte: Insights do Instagram e etiquetas do WhatsApp Business, de 05/01 a 01/02/2027. Dados de exemplo.</p>
+
+<h2>O que foi feito</h2>
+<table>
+  <thead><tr><th>Entrega</th><th>Situação</th><th class="n">Data</th></tr></thead>
+  <tbody>
+    <tr><td>Diagnóstico de perfil e linha de base</td><td>Concluído e aprovado</td><td class="n">08/01</td></tr>
+    <tr><td>Bio, destaques e fixados novos</td><td>No ar</td><td class="n">12/01</td></tr>
+    <tr><td>Linha editorial e calendário de fevereiro</td><td>Aprovado</td><td class="n">19/01</td></tr>
+    <tr><td>Roteiro de atendimento no WhatsApp</td><td>Em teste com a recepção</td><td class="n">26/01</td></tr>
+  </tbody>
+</table>
+
+<div class="destaque">
+  <p><strong>O que muda no segundo mês.</strong> Antes de aumentar a verba de anúncio, vamos reduzir o tempo de primeira resposta. Cada conversa que espera 47 minutos custa o mesmo que uma respondida em 10 e fecha menos.</p>
+</div>
+
+<div class="junto">
+<h2>Próximos passos</h2>
+<ol class="passos">
+  <li><span><strong>Resposta em até 10 minutos</strong>Mensagem de saudação fora do horário e escala de atendimento no horário comercial.</span></li>
+  <li><span><strong>Primeiro teste de gancho</strong>Dois Reels com a mesma ideia e aberturas diferentes, medidos por envio a cada mil contas alcançadas.</span></li>
+  <li><span><strong>Rotina de avaliações no Google</strong>Pedido com link direto ao fim de cada atendimento.</span></li>
+</ol>
+</div>
+
+<figure class="citacao">
+  <p>“Agora a pessoa já chega sabendo o que a gente faz e quanto custa a avaliação.”</p>
+  <figcaption class="quem">Recepção da Cliente Exemplo, em 28/01. Frase de exemplo.</figcaption>
+</figure>
+
+<section class="fecho">
+  <h2>Reunião de alinhamento na primeira semana de fevereiro.</h2>
+  <p class="abertura">Levamos o calendário do mês, os dois roteiros do teste e a escala de atendimento para aprovação.</p>
+  <div class="contato"><span>Orbe Assessoria, Goiânia</span><span>contato da Orbe aqui</span></div>
+</section>
+
+</body>
+</html>

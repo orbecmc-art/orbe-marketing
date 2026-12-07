@@ -1,0 +1,84 @@
+# Orbe Marketing · Plugin (v1.0.0)
+
+O jeito de a Orbe fazer marketing, em um plugin só. Doze skills que seguem o mesmo método (Framework Orbe), leem o mesmo briefing do cliente e entregam no mesmo padrão. Cada skill serve a um momento do trabalho.
+
+| Skill | Quando usar | Comando |
+|---|---|---|
+| `metodo-orbe` | Base de tudo. Decide por onde começar e qual skill resolve. Guarda o Framework Orbe, as regras de escrita, o estado do mercado e os nichos regulados | `/metodo-orbe` |
+| `novo-cliente` | Cliente entrou. Faz as perguntas e devolve as instruções do projeto no padrão da Orbe, o briefing e os primeiros 30 dias | `/novo-cliente` |
+| `diagnostico-perfil` | Auditar a vitrine: Instagram, link, Perfil da Empresa no Google. Registra a linha de base | `/diagnostico-perfil` |
+| `estrategia-conteudo` | Pilares, mistura dos quatro tipos, matriz de ideias, calendário, lista de gravação, blog em pilar e cluster | `/estrategia-conteudo` |
+| `criar-conteudo` | Roteiro de Reels, carrossel, stories, legenda, série. Sempre nos sete blocos | `/criar-conteudo` |
+| `copy` | Página, landing page, proposta, e-mail, roteiro de WhatsApp, revisão de texto | `/copy` |
+| `criativos-anuncio` | Ângulos, conceitos, ganchos, textos e plano de teste de anúncio | `/criativos-anuncio` |
+| `seo` | SEO local, busca por IA, auditoria técnica, páginas de serviço | `/seo` |
+| `cro` | Página, formulário ou funil que não converte | `/cro` |
+| `inteligencia-mercado` | Concorrentes, benchmark de anúncios, voz do cliente, demanda de busca de um cliente | `/inteligencia-mercado` |
+| `design-documentos` | PDF, proposta, relatório, apresentação, e-book, carrossel. Com base em HTML, fontes e scripts | `/design-documentos` |
+| `atualizar-marketing` | Pesquisa de mercado e autoatualização do plugin, com diff para aprovação | `/atualizar-marketing` |
+
+Trabalha junto com os outros plugins da casa: `meta-ads-orbe` (plataforma, dados e execução de Meta Ads) e `orbe-video` (edição e motion). Este plugin cuida da estratégia, da mensagem e do documento.
+
+## Como o trabalho flui
+
+```
+novo-cliente → diagnostico-perfil → inteligencia-mercado → estrategia-conteudo
+      → criar-conteudo · copy · criativos-anuncio · seo · cro
+      → design-documentos (relatório, proposta, apresentação)
+atualizar-marketing mantém tudo em dia, todo mês
+```
+
+Todas as skills leem o `briefing-<cliente>.md` do projeto, que a `novo-cliente` cria.
+
+## Instalação
+
+**Pelo repositório (recomendado).** Este repositório é também um marketplace (`.claude-plugin/marketplace.json`, nome `orbe`).
+
+- Claude Code: `/plugin marketplace add orbecmc-art/orbe-marketing` e depois `/plugin install orbe-marketing@orbe`. Para atualizar: `/plugin marketplace update orbe`. Repositório privado exige acesso de leitura e credencial do Git configurada (`gh auth login` e `gh auth setup-git`).
+- Claude.ai e Cowork da organização: um Owner vai em Configurações da organização > Plugins e skills > Adicionar > Sincronizar do GitHub e escolhe este repositório. Com sincronização automática ligada, todo push na `main` atualiza a equipe.
+
+**Pelo zip.** `bash scripts/empacotar.sh` gera `dist/orbe-marketing-vX.Y.Z.zip`. No Claude Desktop ou no Cowork, envie o zip em Plugins. Para instalar uma skill só, envie a pasta dela em Customize > Skills. As skills dependem de `metodo-orbe`; instale as duas juntas.
+
+**Requisitos da skill de design:** Google Chrome ou Chromium e poppler (`brew install poppler` no Mac). Sem eles, a skill ainda faz a direção e o HTML, e avisa que não gerou o PDF.
+
+## Estrutura
+
+```
+.claude-plugin/        plugin.json e marketplace.json
+skills/<skill>/        SKILL.md, references/, e em design-documentos também assets/ e scripts/
+scripts/validar.py     confere frontmatter, cabeçalhos, caminhos citados e referências órfãs
+scripts/empacotar.sh   valida e gera o zip em dist/
+LICENCAS-TERCEIROS.md  de onde veio cada método e as licenças
+licencas/              texto integral da Apache 2.0
+```
+
+Convenções:
+
+- Toda referência começa com `> Verificado em DD/MM/AAAA · vX.Y · volatilidade: baixa|média|alta` e termina com atribuição ou changelog quando couber.
+- Fato de mercado leva marca de origem: [P] primária, [S] secundária, [C] leitura da casa, [NC] não conferido.
+- O que falta de informação vira `[FALTA: ...]`. O que foi assumido vira `[SUPOSIÇÃO: ...]`. Nada é inventado.
+- Texto para cliente ou público segue `metodo-orbe/references/escrita-humana.md` e passa pela skill `humanizer`.
+
+## Manutenção
+
+Pedir "atualiza o plugin de marketing" ou `/atualizar-marketing` aciona a rotina. Ela pesquisa as fontes, compara com o que está escrito, propõe o diff e só aplica o que for aprovado. Cadência sugerida: mensal para o que venceu, trimestral para nichos regulados e SEO.
+
+Fluxo no repositório: cada rodada aprovada vira um commit, com a versão nova em `.claude-plugin/plugin.json` e uma tag `vX.Y.Z`. Sem trocar a versão, o Claude Code não entrega a atualização. Se uma rodada trouxer erro, `git revert` desfaz só ela.
+
+Antes de publicar: `python3 scripts/validar.py`.
+
+## O que ainda depende da Orbe
+
+Pontos que a versão 1.0 assumiu e que a direção precisa confirmar. Estão listados também em `skills/atualizar-marketing/references/registro-de-rodadas.md`.
+
+1. As definições de trabalho dos quatro tipos de conteúdo e a mistura de partida, em `skills/metodo-orbe/references/framework-orbe.md`.
+2. O texto de uma linha de cada agente no molde interno (Modelo 3), em `skills/novo-cliente/references/instrucoes-modelo.md`.
+3. Os itens de nicho regulado marcados [NC], em `skills/metodo-orbe/references/nichos-regulados.md`.
+4. O formulário de briefing: o modelo em `skills/metodo-orbe/references/briefing-modelo.md` foi criado do zero. Se a Orbe já tem um, ele substitui.
+5. O brandkit da própria Orbe, para os documentos internos e as propostas.
+
+Verificado em 07/12/2026. Documento vivo.
+
+## Changelog
+
+- **1.0.0 (07/12/2026):** versão inicial. Doze skills, 26 referências, documento-base e carrossel-base em HTML, 11 famílias de fontes livres, scripts de PDF, validação e empacotamento.

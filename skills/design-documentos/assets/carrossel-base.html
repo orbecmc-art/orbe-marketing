@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel | Cliente Exemplo</title>
+<!--
+  CARROSSEL-BASE · orbe-marketing · skill design-documentos
+  Cada <section class="slide"> vira uma página de 1080 x 1350 px (4:5).
+  Gere com: python3 scripts/html_para_pdf.py carrossel.html --png --escala 2
+  Troque os tokens pelo brandkit do cliente. Conteúdo de exemplo e fictício.
+  Para 9:16 (stories), troque 1350 por 1920 em @page e em .slide.
+-->
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("__FONTES__/BricolageGrotesque-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Instrument Sans"; src: url("__FONTES__/InstrumentSans-Bold.ttf"); font-weight: 700; }
+
+:root {
+  --fundo: #F4F6F5;
+  --tinta: #15202B;
+  --tinta-suave: #55606E;
+  --marca: #0B5D5E;
+  --sobre-marca: #FFFFFF;
+  --fonte-titulo: "Bricolage Grotesque", sans-serif;
+  --fonte-texto: "Instrument Sans", sans-serif;
+  --margem: 88px;           /* área segura lateral e superior */
+  --margem-inferior: 120px; /* a interface cobre a base da peça */
+}
+@page { size: 1080px 1350px; margin: 0; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: var(--fonte-texto); color: var(--tinta); }
+
+.slide {
+  width: 1080px; height: 1350px; overflow: hidden; position: relative;
+  padding: var(--margem) var(--margem) var(--margem-inferior);
+  background: var(--fundo);
+  display: flex; flex-direction: column; justify-content: space-between;
+  break-after: page;
+}
+.slide:last-child { break-after: auto; }
+h1, h2 { font-family: var(--fonte-titulo); font-weight: 700; margin: 0; letter-spacing: -0.03em; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+
+/* capa: lida em miniatura, até 8 palavras */
+.capa { background: var(--marca); color: var(--sobre-marca); }
+.capa h1 { font-size: 132px; line-height: 0.95; }
+.capa .apoio { font-size: 38px; line-height: 1.3; max-width: 760px; }
+
+/* slide interno: uma ideia, título de até 8 palavras, apoio de até 30 */
+.passo { font-family: var(--fonte-titulo); font-weight: 700; font-size: 220px; line-height: 0.8; color: var(--marca); letter-spacing: -0.04em; }
+.slide h2 { font-size: 84px; line-height: 1.02; margin-bottom: 36px; }
+.slide .texto { font-size: 40px; line-height: 1.35; max-width: 820px; }
+
+/* fecho: uma ação */
+.fecho h2 { font-size: 104px; }
+.fecho .acao { font-size: 40px; font-weight: 700; padding-top: 36px; border-top: 4px solid var(--tinta); }
+
+.pe { display: flex; justify-content: space-between; font-size: 26px; }
+.capa .pe { opacity: 0.85; }
+.slide:not(.capa) .pe { color: var(--tinta-suave); }
+</style>
+</head>
+<body>
+
+<section class="slide capa">
+  <p class="pe"><span>@clienteexemplo</span><span>arraste</span></p>
+  <h1>3 perguntas antes de fechar a obra</h1>
+  <p class="apoio">O que perguntar ao construtor para comparar orçamentos de verdade.</p>
+</section>
+
+<section class="slide">
+  <div class="passo">1</div>
+  <div>
+    <h2>O que está fora do valor?</h2>
+    <p class="texto">Fundação, ligação de água e luz e taxas de prefeitura costumam ficar de fora. Peça a lista por escrito.</p>
+  </div>
+  <p class="pe"><span>@clienteexemplo</span><span>1 de 3</span></p>
+</section>
+
+<section class="slide fecho">
+  <p class="pe"><span>@clienteexemplo</span><span></span></p>
+  <h2>Salve para a reunião com o construtor.</h2>
+  <p class="acao">Quer comparar o seu orçamento? Chame no WhatsApp.</p>
+</section>
+
+</body>
+</html>
