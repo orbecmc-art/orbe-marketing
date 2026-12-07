@@ -39,12 +39,14 @@ Todas as skills leem o `briefing-<cliente>.md` e o `brandkit-<cliente>.md` do pr
 
 ## Instalação
 
+O passo a passo para mandar à equipe, com os três caminhos (organização, zip e Claude Code), está em `docs/instalacao-equipe.md`. O resumo:
+
 **Pelo repositório (recomendado).** Este repositório é também um marketplace (`.claude-plugin/marketplace.json`, nome `orbe`).
 
-- Claude Code: `/plugin marketplace add orbecmc-art/orbe-marketing` e depois `/plugin install orbe-marketing@orbe`. Para atualizar: `/plugin marketplace update orbe`. Repositório privado exige acesso de leitura e credencial do Git configurada (`gh auth login` e `gh auth setup-git`).
-- Claude.ai e Cowork da organização: um Owner vai em Configurações da organização > Plugins e skills > Adicionar > Sincronizar do GitHub e escolhe este repositório. Com sincronização automática ligada, todo push na `main` atualiza a equipe.
+- Claude Code: `/plugin marketplace add orbecmc-art/orbe-marketing` e depois `/plugin install orbe-marketing@orbe`. Para atualizar: `/plugin marketplace update orbe`. Repositório privado exige que cada pessoa tenha conta no GitHub com acesso de leitura e credencial do Git guardada (`gh auth login` e `gh auth setup-git`). Sem chave SSH do GitHub, use `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`. A atualização automática se liga em `/plugin`, em Marketplaces.
+- Claude.ai e Cowork da organização: um Owner vai em Configurações da organização > Plugins e skills > Adicionar > Sincronizar do GitHub e escolhe este repositório. A equipe não precisa de acesso ao repositório. Em acesso padrão, escolha instalado por padrão. Com sincronização automática ligada, a versão nova na `main` chega à equipe; se não chegar, o Owner clica em Re-sync na aba Marketplaces. Existe nos planos Team e Enterprise.
 
-**Pelo zip.** `bash scripts/empacotar.sh` gera `dist/orbe-marketing-vX.Y.Z.zip`. No Claude Desktop ou no Cowork, envie o zip em Plugins. Para instalar uma skill só, envie a pasta dela em Customize > Skills. As skills dependem de `metodo-orbe`; instale as duas juntas.
+**Pelo zip.** `bash scripts/empacotar.sh` gera `dist/orbe-marketing-vX.Y.Z.zip`. No Claude Desktop ou no Cowork, envie o zip em Customize > Plugins. O plugin fica na conta da pessoa e vale também no chat e no Claude Code; não instale pelo zip e pelo repositório na mesma conta, para não duplicar. Para instalar uma skill só, envie a pasta dela em Customize > Skills. As skills dependem de `metodo-orbe`; instale as duas juntas.
 
 **Requisitos da skill sem-cara-de-ia:** para copiar uma página do ar e para o vídeo de antes e depois, Node com Playwright (`npm install -D playwright` e `npx playwright install chromium`); o vídeo pede também o ffmpeg. A auditoria, a direção e as nove passadas não dependem disso.
 
