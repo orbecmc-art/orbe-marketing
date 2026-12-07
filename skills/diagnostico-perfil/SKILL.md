@@ -3,7 +3,7 @@ name: diagnostico-perfil
 description: "Diagnóstico e otimização da vitrine do cliente, o Pilar 1 do Framework Orbe. Use quando pedirem para auditar ou analisar um perfil do Instagram, revisar bio, nome, foto, destaques, fixados, link da bio ou feed, avaliar o Perfil da Empresa no Google, registrar a linha de base de um cliente novo ou entender por que o perfil recebe visita e não converte. Também atende 'analisa esse perfil', 'o que melhorar no Instagram', 'auditoria de perfil' e /diagnostico-perfil."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Diagnóstico de perfil
@@ -11,6 +11,8 @@ metadata:
 Antes de produzir conteúdo, arrume o que o visitante vê quando chega. Conteúdo bom jogado em vitrine ruim perde o cliente na porta. Este é o Pilar 1 do Framework Orbe e a primeira tarefa de todo cliente novo.
 
 Leia antes: `../metodo-orbe/SKILL.md` e o briefing do cliente. Para o estado atual das plataformas, `../metodo-orbe/references/estado-do-mercado.md`.
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## O que você precisa
 

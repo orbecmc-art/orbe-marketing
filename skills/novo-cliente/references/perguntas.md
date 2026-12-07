@@ -1,12 +1,23 @@
 # Perguntas de onboarding
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: baixa
+> Verificado em 07/12/2026 · v1.2 · volatilidade: baixa
 
-Quem responde é a equipe da Orbe, com o que ouviu do cliente. Envie cada bloco inteiro em uma mensagem, numerado. Pule o que o material recebido já respondeu.
+Quem responde é a equipe da Orbe, com o que ouviu do cliente. Toda pergunta abre em caixa de seleção, com as opções prontas para clicar; a montagem de cada caixa está em `../../metodo-orbe/references/perguntas-em-caixa.md`. Lista numerada no chat só quando o ambiente não tiver a ferramenta de perguntas. Pule o que o material recebido já respondeu.
+
+## Abertura · Duas perguntas que vão sempre
+
+Vão na primeira caixa, junto com o pedido de material. Não dependem do que o material já respondeu. A pergunta I é de seleção múltipla e ocupa duas perguntas da caixa, porque cada uma aceita quatro opções.
+
+| # | Pergunta | Para que serve |
+|---|---|---|
+| I | O que foi contratado? Marque: social orgânico, tráfego pago, site ou landing page, SEO e Google, WhatsApp e atendimento, marca e identidade, vídeo | Decide quais módulos entram no plano dos 30 dias e quais frentes a auditoria cobre |
+| II | Quer a auditoria já agora? Completa (as frentes contratadas e a vitrine), só a vitrine (Instagram e Perfil da Empresa no Google), ou fica agendada para a semana 1 | Decide se o plano nasce dos achados ou se a auditoria é o primeiro item dele |
+
+Para a auditoria completa, peça junto os acessos que existirem (ver o pedido de acessos em `primeiros-passos.md`). Sem acesso, a auditoria cobre só o que é público.
 
 ## Bloco A · Essenciais
 
-Sem estas oito, as instruções do projeto não saem.
+Sem estas oito, as instruções do projeto não saem. As perguntas 1 (marca ou profissional), 5, 6 e 7 são de escolha e vão na Caixa 2. As perguntas 1 (nome), 2, 3 e 4 vão na Caixa 3, de conferência, com o que foi deduzido do material como opção. A 8 faz parte do pedido de material.
 
 | # | Pergunta | Para que serve |
 |---|---|---|
@@ -21,7 +32,7 @@ Sem estas oito, as instruções do projeto não saem.
 
 ## Bloco B · Complementares
 
-Segunda rodada. Envie só as que ainda estão sem resposta.
+Uma caixa só, com as quatro que mais mudam o plano e ainda estão sem resposta. Prioridade: 21, 25, 24 e 16 quando o serviço correspondente foi contratado. As demais viram `[FALTA: ...]` e pauta do kickoff.
 
 **Oferta e cliente final**
 
@@ -55,7 +66,7 @@ Segunda rodada. Envie só as que ainda estão sem resposta.
 24. Quem aprova as peças e em quanto tempo?
 25. Quem aparece em vídeo, onde grava e com que frequência consegue gravar?
 26. Quem atende o WhatsApp e em que horário?
-27. O que foi contratado? Quantidade de entregas por mês, por formato.
+27. Quantas entregas por mês foram combinadas, por formato? (o que foi contratado já veio na abertura)
 28. Quais acessos a Orbe já tem? (Instagram, Meta Ads, Google, site)
 
 **Restrições**

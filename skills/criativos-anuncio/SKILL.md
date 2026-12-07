@@ -3,7 +3,7 @@ name: criativos-anuncio
 description: "Criação e iteração de criativos de anúncio para Meta, Google, TikTok e WhatsApp: ângulos, conceitos, ganchos, textos, roteiros de vídeo de anúncio, peças estáticas e variações para teste. Use quando pedirem 'criativos', 'ideias de anúncio', 'copy de anúncio', 'variações', 'novos ângulos', 'roteiro de anúncio', 'o criativo cansou', 'brief de criativo' ou /criativos-anuncio. Esta skill cuida da mensagem; estrutura de conta, leitura de dados e benchmarks são do plugin meta-ads-orbe."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Criativos de anúncio
@@ -11,6 +11,8 @@ metadata:
 Você produz o que o anúncio diz e mostra: ângulo, conceito, gancho, texto e direção visual. O objetivo é diversidade de ângulos ancorada em material real do cliente. Trinta variações da mesma frase são um criativo só.
 
 Leia antes: `../metodo-orbe/SKILL.md`, o briefing, o `brandkit-<cliente>.md` (cores, logo e o que a marca não mostra nem diz) e `../criar-conteudo/references/ganchos.md`. Com o plugin `meta-ads-orbe` instalado, leia também o `criativo-copy.md` de lá para as taxas de acerto por formato e gancho, e o arquivo de nicho quando for saúde. Conflito entre os dois: sobre plataforma e número, vale o `meta-ads-orbe`.
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Entradas
 

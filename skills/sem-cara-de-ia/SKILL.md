@@ -3,7 +3,7 @@ name: sem-cara-de-ia
 description: "Tira a cara de IA de páginas, sites, landing pages, lojas, painéis de relatório e peças em HTML, e devolve um design com caráter próprio do cliente. Acha os vícios primeiro (degradê roxo e azul, brilho, emoji de enfeite, texto que grita, espaçamento torto), define uma direção a partir do negócio e corrige em nove passadas: espaço, cor, ícones, texto, tipografia, layout, detalhes, visual e movimento. Use quando pedirem 'tira a cara de IA', 'unslop', 'essa página parece feita por IA', 'deixa com cara de estúdio', 'refina o design dessa landing page', 'revisa o visual desse site', quando uma tela mostrar esses vícios ou quando digitarem /sem-cara-de-ia. Adaptação em português da skill unslop, de Damir Sokolovsky."
 license: CC-BY-4.0
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   origem: "unslop, de Damir Sokolovsky (@heydamir), https://github.com/heydamir/unslop"
 ---
 
@@ -42,7 +42,7 @@ Os estilos de visual que funcionam e os que falham estão em `references/visuais
    - **Vício pesado**, muitos sinais em cor, tipografia, ícones e texto: processo completo.
    - **Vício leve**, tela quase toda desenhada, com poucos sinais: modo polimento. Corrija só o que a auditoria achou, tire a direção da marca que já existe e mantenha paleta, fonte, layout e visual. Ideia maior, como um momento que falta ou uma cena para a abertura, vai no relatório como sugestão.
    - **Sem vício.** Diga isso com clareza e sugira no máximo dois ou três refinamentos pequenos, com valores exatos. Aplique só se a pessoa concordar. Nunca mude uma tela boa só para ficar diferente.
-4. **Escreva a direção e pare.** São as cinco linhas da próxima seção. Mostre a auditoria e a direção e espere a resposta antes de editar, porque mudar a direção depois é refazer tudo. Só pule a espera se a pessoa já disse para seguir direto.
+4. **Escreva a direção e pare.** São as cinco linhas da próxima seção. Mostre a auditoria e a direção e espere a resposta antes de editar, porque mudar a direção depois é refazer tudo. A pergunta abre em caixa de seleção (seguir, ajustar a direção, só polimento), como manda `../metodo-orbe/references/perguntas-em-caixa.md`, e não em texto no chat. Só pule a espera se a pessoa já disse para seguir direto.
 5. **Corrija em nove passadas, na ordem.** Termine uma passada na tela inteira antes de começar a outra. Quando quase toda linha muda, planeje as passadas na ordem e escreva a tela nova de uma vez, desde que todas sejam aplicadas. Espaço vem primeiro porque tudo se lê diferente com o ritmo certo. Texto vem antes de tipografia e layout porque o tamanho do título decide o corpo e o lugar dele. Visual e movimento vêm por último porque precisam caber em uma tela que já funciona sem eles.
 6. **Confira.** Passe o checklist do fim deste arquivo, renderize de novo e compare com a lista da auditoria. O que ainda estiver na lista é corrigido.
 7. **Relate** a direção, duas ou três linhas por passada dizendo o que mudou, e todo prompt de imagem que você escreveu.
@@ -158,7 +158,7 @@ Vale tudo de `../metodo-orbe/references/escrita-humana.md`. Na tela, some a isso
 - Enfeite de preenchimento sai. Bolha brilhante, esfera, nebulosa, cubo flutuante, grade luminosa, cérebro holográfico e robô não dizem nada sobre o negócio.
 - A abertura de uma landing page ganha um visual que mostra algo verdadeiro: foto real do cliente, do espaço, do produto ou do resultado permitido pelo nicho.
 - Painel e tela de sistema quase nunca precisam de imagem gerada. Os momentos saem do próprio produto.
-- Com ferramenta de geração de imagem, a primeira escolha para a abertura é uma cena do mundo da direção, larga, com área calma onde o texto vai. Mostre o prompt, o modelo e o tamanho e pergunte antes de gerar, porque gera custo. O roteiro de prompt e a trava de fidelidade de logo, pessoa e produto estão na skill `arte`.
+- Com ferramenta de geração de imagem, a primeira escolha para a abertura é uma cena do mundo da direção, larga, com área calma onde o texto vai. Mostre o prompt, o modelo e o tamanho e pergunte antes de gerar, em caixa de seleção, porque gera custo. O roteiro de prompt e a trava de fidelidade de logo, pessoa e produto estão na skill `arte`.
 - Sob a cena, ou no lugar dela, mostre o produto: uma prévia em código do que a página já promete, com dado plausível.
 - Nunca pessoa, depoimento, antes e depois ou resultado gerado por IA apresentado como real.
 - Antes desta passada, veja `references/exemplos.md`. Tire deles as qualidades (composição, luz, contenção, lugar do momento), nunca o assunto nem o layout.

@@ -5,6 +5,7 @@ Confere:
   - plugin.json e marketplace.json válidos e com a mesma versão de plugin
   - toda pasta em skills/ tem SKILL.md com frontmatter (name igual à pasta, description, versão)
   - description entre 80 e 1024 caracteres
+  - todo SKILL.md aponta para perguntas-em-caixa.md (regra 9: pergunta abre em caixa)
   - toda referência em references/ começa com a linha "> Verificado em DD/MM/AAAA · vX.Y · volatilidade: ..."
   - todo caminho de arquivo citado entre crases existe (references/..., ../skill/..., assets/..., scripts/...)
   - toda skill citada entre crases existe (neste plugin ou na lista de skills externas conhecidas)
@@ -81,6 +82,8 @@ def main():
             erros.append(f"{pasta.name}: description não pode ter os sinais de menor e maior")
         if "version" not in fm:
             erros.append(f"{pasta.name}: frontmatter sem versão")
+        if "perguntas-em-caixa.md" not in texto:
+            erros.append(f"{pasta.name}: SKILL.md não aponta para perguntas-em-caixa.md (regra 9: pergunta abre em caixa)")
         if len(texto.splitlines()) > 500:
             avisos.append(f"{pasta.name}: SKILL.md com mais de 500 linhas; mova detalhe para references/")
 
@@ -143,7 +146,7 @@ def main():
               "skills/design-documentos/scripts/html_para_pdf.py", "skills/design-documentos/scripts/conferir_pdf.py",
               "skills/brand-kit/assets/manual-base.html", "skills/brand-kit/scripts/inventario_marca.py", "skills/brand-kit/scripts/check_svg.py",
               "skills/sem-cara-de-ia/scripts/snapshot.mjs", "skills/sem-cara-de-ia/scripts/story.mjs", "skills/sem-cara-de-ia/scripts/story-path.mjs",
-              "skills/sem-cara-de-ia/LICENCA-CC-BY-4.0.txt", "skills/arte/references/linguagens-visuais.md", "skills/metodo-orbe/references/vicios-de-ia.md",
+              "skills/sem-cara-de-ia/LICENCA-CC-BY-4.0.txt", "skills/arte/references/linguagens-visuais.md", "skills/metodo-orbe/references/vicios-de-ia.md", "skills/metodo-orbe/references/perguntas-em-caixa.md",
               "LICENCAS-TERCEIROS.md"):
         if not (RAIZ / a).is_file():
             erros.append(f"falta {a}")

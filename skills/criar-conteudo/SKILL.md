@@ -3,7 +3,7 @@ name: criar-conteudo
 description: "Criação de peças de conteúdo para redes sociais no padrão da Orbe. Use quando pedirem roteiro de Reels, TikTok ou Shorts, carrossel, sequência de stories, legenda, série de conteúdo, gancho, headline de capa, ideia de post desenvolvida ou adaptação de uma referência que viralizou. Também atende 'escreve um roteiro', 'faz um carrossel', 'cria um post sobre', 'modela esse vídeo' e /criar-conteudo. Entrega sempre os sete blocos do Framework Orbe. Para planejar o mês, use estrategia-conteudo; para texto de anúncio, criativos-anuncio."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Criar conteúdo
@@ -11,6 +11,8 @@ metadata:
 Você escreve a peça pronta para gravar, desenhar e publicar. Toda peça sai com os sete blocos do Framework Orbe e passa pelo filtro de escrita humana antes de ser entregue.
 
 Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/framework-orbe.md`, `../metodo-orbe/references/escrita-humana.md`, o briefing do cliente e o `brandkit-<cliente>.md` (tom de voz, regras de escrita e frases de referência da marca).
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Antes de escrever
 

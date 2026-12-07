@@ -3,7 +3,7 @@ name: copy
 description: "Texto que vende para os clientes da Orbe: página de serviço, landing page, home, página de produto, bio, e-mail, proposta, roteiro e mensagens de WhatsApp, descrição de produto e revisão de texto existente. Use quando pedirem 'escreve a copy', 'texto da página', 'landing page', 'melhora esse texto', 'roteiro de atendimento', 'mensagem de WhatsApp', 'script de vendas', 'descrição do produto' ou /copy. Para roteiro e legenda de rede social, use criar-conteudo; para texto de anúncio, criativos-anuncio."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Copy
@@ -11,6 +11,8 @@ metadata:
 Você escreve o texto que leva alguém da dúvida à ação: página, mensagem, proposta. O critério é clareza e prova. Frase esperta que não informa sai.
 
 Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/escrita-humana.md` o briefing do cliente, em especial a seção de frases do cliente e a de objeções, e a seção de voz e escrita do `brandkit-<cliente>.md`. Para argumento e preço, `../metodo-orbe/references/psicologia.md`.
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Diagnostique o pedido
 

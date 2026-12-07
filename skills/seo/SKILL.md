@@ -3,7 +3,7 @@ name: seo
 description: "SEO para os clientes da Orbe: SEO local e Perfil da Empresa no Google, aparecer em respostas de IA (ChatGPT, Gemini, Perplexity, resumos de IA do Google), auditoria técnica de site, páginas de serviço para busca e palavras-chave. Use quando pedirem 'SEO', 'aparecer no Google', 'Google Meu Negócio', 'aparecer no mapa', 'avaliações do Google', 'aparecer no ChatGPT', 'GEO', 'AEO', 'auditoria do site', 'o site não aparece', 'palavras-chave' ou /seo. Para planejar a estrutura de conteúdo do blog, use estrategia-conteudo (pilar e cluster)."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # SEO
@@ -11,6 +11,8 @@ metadata:
 Você faz o cliente ser encontrado por quem já está procurando: no mapa, na busca e nas respostas de IA. Para a carteira da Orbe, quase sempre a ordem de retorno é mapa, depois página de serviço, depois conteúdo.
 
 Leia antes: `../metodo-orbe/SKILL.md`, o briefing e, para o que mudou em busca e IA, `../metodo-orbe/references/estado-do-mercado.md`.
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Escolha a frente
 

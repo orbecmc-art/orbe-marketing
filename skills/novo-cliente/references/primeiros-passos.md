@@ -1,8 +1,14 @@
 # Primeiros passos com o cliente
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: baixa
+> Verificado em 07/12/2026 · v1.1 · volatilidade: baixa
 
-Plano dos primeiros 30 dias. A espinha é a mesma para todo cliente; a trilha muda a ênfase conforme o objetivo dominante. Adapte prazos ao que foi contratado e marque o que depende do cliente.
+Plano dos primeiros 30 dias. Ele é montado em três camadas, nesta ordem:
+
+1. **Fundação comum.** O que todo cliente precisa, seja qual for o contrato.
+2. **Módulos dos serviços contratados.** Só entram os módulos do que foi contratado (a primeira pergunta de abertura).
+3. **Trilha do objetivo dominante.** Ajusta a ênfase dentro dos módulos e define a métrica.
+
+Se a auditoria de entrada foi feita, cada achado de prioridade alta vira um item da semana 1 ou 2, no módulo da frente dele, e o item de auditoria sai do plano. Se não foi feita, a auditoria é o primeiro trabalho da semana 1. Adapte prazos ao que foi contratado e marque o que depende do cliente.
 
 ## Formato de entrega
 
@@ -11,11 +17,13 @@ Plano dos primeiros 30 dias. A espinha é a mesma para todo cliente; a trilha mu
 
 Objetivo de 90 dias: <objetivo com número>
 Como vamos medir: <métrica> · Linha de base: <número e data, ou [FALTA]>
+Serviços contratados: <lista>
 Trilha: <agenda local | e-commerce | lead de alto valor | autoridade>
+Auditoria de entrada: <feita em DD/MM | agendada para a semana 1>
 
 ## Semana 1 · Fundação
-| # | O que | Quem | Skill | Prazo |
-|---|---|---|---|---|
+| # | O que | Frente | Quem | Skill | Prazo |
+|---|---|---|---|---|---|
 
 ## Semana 2 · Estratégia
 ...
@@ -27,41 +35,100 @@ Trilha: <agenda local | e-commerce | lead de alto valor | autoridade>
 1. ...
 ## Perguntas em aberto
 - ...
+## Fora do escopo, vale conversar
+- <só se a leitura mostrou algo grave em frente não contratada>
 ## Marco de 30 dias
 <o que estará pronto e qual número vamos olhar>
 ```
 
-## Espinha comum
+## Fundação comum
 
-### Semana 1 · Fundação
+Entra em todo plano, na semana 1.
 
 | # | O que | Skill |
 |---|---|---|
 | 1 | Reunião de kickoff e pedido de acessos | (pauta abaixo) |
 | 2 | Completar o briefing e o brand kit (regras da marca) com o que saiu do kickoff e com os arquivos recebidos | `novo-cliente` + `brand-kit` |
-| 3 | Diagnóstico da vitrine: perfil, bio, destaques, link, fixados, Perfil da Empresa no Google | `diagnostico-perfil` |
+| 3 | Auditoria da vitrine e das frentes contratadas. Se já foi feita na entrada, este item vira "aplicar as correções de prioridade alta" | `diagnostico-perfil` e a skill de cada frente |
 | 4 | Registrar a linha de base: os números de hoje da métrica combinada | `diagnostico-perfil` |
 | 5 | Conferência de conformidade, se o nicho for regulado | `metodo-orbe` (`nichos-regulados.md`) |
 
-### Semana 2 · Estratégia
+No fim do mês, todo plano fecha com o relatório de 30 dias em PDF: o que foi feito, números contra a linha de base e os próximos 30 dias (`design-documentos`).
 
-| # | O que | Skill |
+## Módulos por serviço contratado
+
+Inclua só os contratados. Cada módulo traz o que cabe em cada período.
+
+### Social orgânico
+
+| Período | O que | Skill |
 |---|---|---|
-| 6 | Mapa de concorrentes e referências, com engenharia reversa do que funciona no nicho | `inteligencia-mercado` |
-| 7 | Linha editorial: pilares, mistura dos quatro tipos de conteúdo, formatos e frequência | `estrategia-conteudo` |
-| 8 | Correções da vitrine aprovadas e aplicadas | `diagnostico-perfil` + `copy` |
-| 9 | Roteiro de atendimento no WhatsApp revisado | `copy` |
+| Semana 1 | Correções da vitrine: nome, bio, link, destaques, fixados | `diagnostico-perfil` + `copy` |
+| Semana 2 | Mapa de concorrentes e referências, com engenharia reversa do que funciona no nicho | `inteligencia-mercado` |
+| Semana 2 | Linha editorial: pilares, mistura dos quatro tipos de conteúdo, formatos e frequência | `estrategia-conteudo` |
+| Semanas 3 e 4 | Calendário do primeiro mês e lista de gravação | `estrategia-conteudo` |
+| Semanas 3 e 4 | Primeiro lote de peças com os sete blocos, com a arte de cada uma | `criar-conteudo` + `arte` |
+| Semanas 3 e 4 | Primeiro teste com hipótese escrita (gancho ou formato) | `criar-conteudo` |
 
-### Semanas 3 e 4 · Primeira produção e primeiros testes
+### Tráfego pago
 
-| # | O que | Skill |
+| Período | O que | Skill |
 |---|---|---|
-| 10 | Calendário do primeiro mês e lista de gravação | `estrategia-conteudo` |
-| 11 | Primeiro lote de peças com os sete blocos | `criar-conteudo` |
-| 12 | Primeiro teste com hipótese escrita (gancho ou formato) | `criar-conteudo` |
-| 13 | Relatório de 30 dias em PDF: o que foi feito, números contra a linha de base, próximos 30 dias | `design-documentos` |
+| Semana 1 | Acessos, conferência de rastreamento (Pixel e API de Conversões) e leitura da conta e do histórico | `meta-ads-orbe` |
+| Semana 2 | Benchmark de anúncios do nicho e definição de dois ou três ângulos | `inteligencia-mercado` + `criativos-anuncio` |
+| Semana 2 | Plano de campanha: objetivo, público, verba, o que é resultado e como o cliente devolve a qualidade do lead | `meta-ads-orbe` |
+| Semanas 3 e 4 | Primeiro lote de criativos, com conceito, texto e arte | `criativos-anuncio` + `arte` |
+| Semanas 3 e 4 | Campanha no ar e primeira leitura registrada, com o que muda | `meta-ads-orbe` |
+
+### Site ou landing page
+
+| Período | O que | Skill |
+|---|---|---|
+| Semana 1 | Análise da página que mais recebe visita: clareza, CTA, caminho até o WhatsApp, leitura no celular | `cro` |
+| Semana 2 | Texto novo da página principal ou da landing page da oferta | `copy` |
+| Semana 2 | Revisão visual: tirar a cara de IA e pôr a página dentro do brandkit | `sem-cara-de-ia` |
+| Semanas 3 e 4 | Página publicada por quem cuida do site e medição ligada (toque no WhatsApp, envio de formulário) | `cro` |
+| Semanas 3 e 4 | Primeiro teste de título ou de CTA, se houver volume | `cro` |
+
+### SEO e Google
+
+| Período | O que | Skill |
+|---|---|---|
+| Semana 1 | Perfil da Empresa no Google completo: categoria, serviços, fotos, horário, rotina de pedido de avaliação | `seo` (`seo-local.md`) |
+| Semana 2 | Auditoria técnica básica e mapa de páginas de serviço que faltam | `seo` (`auditoria-tecnica.md`) |
+| Semanas 3 e 4 | Primeiras páginas de serviço, escritas para busca e para resposta de IA | `seo` + `copy` |
+| Semanas 3 e 4 | Search Console conferido e linha de base de buscas registrada | `seo` |
+
+### WhatsApp e atendimento
+
+| Período | O que | Skill |
+|---|---|---|
+| Semana 1 | Medir o tempo de primeira resposta e ler dez conversas reais, com autorização | `copy` (`whatsapp.md`) |
+| Semana 2 | Roteiro de atendimento: primeira resposta, qualificação, objeções e fechamento | `copy` |
+| Semanas 3 e 4 | Roteiro em uso, etiquetas combinadas e retorno semanal do que virou venda | `copy` |
+
+### Marca e identidade
+
+| Período | O que | Skill |
+|---|---|---|
+| Semana 1 | Inventário dos arquivos de logo, cores medidas e diagnóstico: manter, refinar ou rebranding | `brand-kit` |
+| Semana 2 | Decisão do cliente e direção aprovada | `brand-kit` |
+| Semanas 3 e 4 | Kit completo: manual em PDF, modelos e pacote de arquivos | `brand-kit` + `design-documentos` |
+
+### Vídeo
+
+| Período | O que | Skill |
+|---|---|---|
+| Semana 2 | Lista de planos para o cliente gravar e data de gravação | `orbe-video` |
+| Semanas 3 e 4 | Primeiro lote editado, com legenda e capa | `orbe-video` + `arte` |
+
+## Fora do escopo
+
+Frente não contratada não entra no plano. Quando a leitura ou a auditoria mostrar algo grave em uma delas (página que não abre no celular, anúncio rodando sem rastreamento, Perfil da Empresa com endereço errado), registre em "Fora do escopo, vale conversar", em até três linhas, para o comercial levar ao cliente. Não prometa a entrega.
 
 ## Trilhas
+
+A trilha não acrescenta serviço. Ela diz onde pôr o peso dentro dos módulos contratados e qual número olhar. Quando a trilha citar uma frente que não foi contratada, o item vai para "Fora do escopo, vale conversar".
 
 ### Agenda de serviço local
 
@@ -124,4 +191,4 @@ Senha de cliente não circula em conversa nem em arquivo do projeto.
 
 ## Marco de 30 dias
 
-O cliente precisa enxergar três coisas: a vitrine arrumada, a estratégia escrita e o primeiro número comparado com a linha de base. Se o número ainda não mexeu, o relatório diz o que foi aprendido e o que muda no segundo mês.
+O cliente precisa enxergar três coisas: o que foi corrigido em cada frente contratada, a estratégia escrita e o primeiro número comparado com a linha de base. Se o número ainda não mexeu, o relatório diz o que foi aprendido e o que muda no segundo mês.

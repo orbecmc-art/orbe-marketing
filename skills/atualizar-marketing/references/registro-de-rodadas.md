@@ -13,6 +13,16 @@ Uma entrada por rodada, a mais nova em cima. Formato fixo:
 - Ficou aberto: <o que não deu para conferir>
 ```
 
+## 07/12/2026 · v1.3.0 do plugin
+
+- Escopo: como as skills perguntam e como a entrada de cliente monta o plano. Limites da ferramenta de perguntas conferidos na documentação da Anthropic (1 a 4 perguntas por caixa, 2 a 4 opções, cabeçalho de 12 caracteres, seleção múltipla, campo "Outro").
+- Mudou: `perguntas-em-caixa.md` entrou no método com a regra 9 e as caixas fixas de cada skill, e todas as skills passaram a apontar para ele. `novo-cliente` abre sempre com a caixa do que foi contratado e da auditoria, roda a auditoria de entrada quando pedida e monta o plano dos 30 dias em três camadas: fundação comum, módulos dos serviços contratados e trilha do objetivo. `perguntas.md` e `primeiros-passos.md` foram reescritos para isso. `arte`, `brand-kit` e `sem-cara-de-ia` trocaram a pergunta em mensagem pela caixa.
+- Forma de trabalhar: paramos de perguntar em texto no chat. Toda pergunta e toda aprovação abrem em caixa de seleção; texto só quando o ambiente não tiver a ferramenta. Quem ativa a entrada de cliente decide na primeira caixa se a auditoria já roda. O plano dos 30 dias só traz o que foi contratado; o resto aparece como "fora do escopo, vale conversar".
+- Conferido sem mudança: trilhas por objetivo, pauta de kickoff e pedido de acessos.
+- Ficou aberto:
+  - Testar as caixas em uma entrada real de cliente e ajustar rótulos e opções que a equipe estranhar.
+  - Conferir se o chat dos projetos de cliente no claude.ai já oferece a ferramenta de perguntas; hoje a skill cai para a lista numerada com letras quando não acha a caixa.
+
 ## 07/12/2026 · v1.2.0 do plugin
 
 - Escopo: vícios de IA no design. Estudo da skill unslop, de Damir Sokolovsky (github.com/heydamir/unslop, CC BY 4.0), e da skill /arte do plugin "orbe-arte" da Orbe, baixada do ChatGPT.

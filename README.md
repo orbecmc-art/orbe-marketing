@@ -1,11 +1,11 @@
-# Orbe Marketing · Plugin (v1.2.0)
+# Orbe Marketing · Plugin (v1.3.0)
 
 O jeito de a Orbe fazer marketing, em um plugin só. Quinze skills que seguem o mesmo método (Framework Orbe), leem o mesmo briefing e o mesmo brandkit do cliente e entregam no mesmo padrão. Cada skill serve a um momento do trabalho.
 
 | Skill | Quando usar | Comando |
 |---|---|---|
 | `metodo-orbe` | Base de tudo. Decide por onde começar e qual skill resolve. Guarda o Framework Orbe, as regras de escrita, o estado do mercado e os nichos regulados | `/metodo-orbe` |
-| `novo-cliente` | Cliente entrou. Faz as perguntas e devolve as instruções do projeto no padrão da Orbe, o briefing, o brand kit com as regras da marca e os primeiros 30 dias | `/novo-cliente` |
+| `novo-cliente` | Cliente entrou. Abre com a caixa do que foi contratado e da auditoria (agora, só a vitrine ou na semana 1) e devolve as instruções do projeto no padrão da Orbe, o briefing, o brand kit com as regras da marca e os primeiros 30 dias, montados pelos serviços contratados | `/novo-cliente` |
 | `brand-kit` | Regrar a marca do cliente: cores com contraste medido, tipografia, logo, tom de voz e escrita. Modo regras (um arquivo para o projeto) e kit completo (manual em PDF, modelos, SVG e PNG), com análise de logo e decisão sobre refinamento ou rebranding | `/brand-kit` |
 | `diagnostico-perfil` | Auditar a vitrine: Instagram, link, Perfil da Empresa no Google. Registra a linha de base | `/diagnostico-perfil` |
 | `estrategia-conteudo` | Pilares, mistura dos quatro tipos, matriz de ideias, calendário, lista de gravação, blog em pilar e cluster | `/estrategia-conteudo` |
@@ -32,6 +32,8 @@ atualizar-marketing mantém tudo em dia, todo mês
 ```
 
 Todas as skills leem o `briefing-<cliente>.md` e o `brandkit-<cliente>.md` do projeto. Os dois saem da `novo-cliente`, que chama a `brand-kit` para regrar a marca antes de qualquer peça.
+
+**Pergunta abre em caixa.** É a regra 9 do método. Nenhuma skill pergunta em texto solto no chat: toda pergunta e toda aprovação abrem em caixa de seleção, com opções para clicar e o campo "Outro" para resposta livre. As caixas de cada skill estão em `skills/metodo-orbe/references/perguntas-em-caixa.md`. Lista numerada no chat só quando o ambiente não tiver a ferramenta de perguntas.
 
 **Nada sai com cara de IA.** É a regra 6 do método. A porta de entrada é `skills/metodo-orbe/references/vicios-de-ia.md`, com os sinais de três frentes: texto (escrita humana e humanizer), peça e imagem (`arte`) e tela e página (`sem-cara-de-ia`).
 
@@ -66,6 +68,7 @@ Convenções:
 - O que falta de informação vira `[FALTA: ...]`. O que foi assumido vira `[SUPOSIÇÃO: ...]`. Nada é inventado.
 - Texto para cliente ou público segue `metodo-orbe/references/escrita-humana.md` e passa pela skill `humanizer`.
 - Peça visual passa pela frente dela em `metodo-orbe/references/vicios-de-ia.md`, pelo teste do molde e pelo teste do corte.
+- Todo SKILL.md aponta para `metodo-orbe/references/perguntas-em-caixa.md`. O validador reprova a skill que não apontar.
 
 ## Manutenção
 
@@ -89,10 +92,13 @@ Pontos que a versão 1.0 assumiu e que a direção precisa confirmar. Estão lis
 7. Os hooks do plugin orbe-arte, que lembram de usar a /arte em todo pedido de arte, não vieram na 1.2. Se a Orbe quiser o lembrete automático dentro deste plugin, eles entram na próxima versão.
 8. As skills `arte` e `sem-cara-de-ia` ainda não rodaram em peça e página reais de cliente. Os vícios que escaparem na primeira revisão entram em `vicios-de-ia.md`.
 
+9. As caixas de pergunta da 1.3 ainda não rodaram em uma entrada real de cliente. Rótulo ou opção que a equipe estranhar se ajusta em `skills/metodo-orbe/references/perguntas-em-caixa.md`.
+
 Verificado em 07/12/2026. Documento vivo.
 
 ## Changelog
 
+- **1.3.0 (07/12/2026):** perguntas em caixa de seleção em todas as skills (regra 9 do método e `perguntas-em-caixa.md`, com as caixas fixas de cada skill; o validador cobra o apontamento). `novo-cliente` abre sempre com a caixa do que foi contratado e da auditoria, roda a auditoria de entrada quando pedida e monta o plano dos 30 dias em três camadas: fundação comum, módulos por serviço contratado e trilha do objetivo. Quinze skills, 39 referências.
 - **1.2.0 (07/12/2026):** frente contra os vícios de IA no design. Skill `sem-cara-de-ia`, adaptação em português da unslop, de Damir Sokolovsky (CC BY 4.0), com sinais, valores, visuais, exemplos, vídeo de antes e depois e os scripts originais. Skill `arte`, a /arte do plugin orbe-arte da Orbe, com as linguagens visuais validadas. `vicios-de-ia.md` no método, com os sinais de texto, peça e tela, o teste do molde e o teste do corte. Regra 6 do método passa a ser "nada com cara de IA". Design, conteúdo, anúncio, página, copy e brand kit apontam para as skills novas. Quinze skills, 38 referências.
 - **1.1.0 (07/12/2026):** skill `brand-kit`, trazida da skill "Brandkit Completo" da Orbe, com modo regras da marca (`brandkit-<cliente>.md`), referência de voz e escrita, roteiro do manual página a página, modelo de manual em 16:9, inventário de logos com cores e contraste e verificador de SVG. `novo-cliente` passa a entregar cinco blocos, com o brand kit, e as instruções do projeto ganham o bloco de marca. `design-documentos` lê os tokens do brandkit. Entrou a fonte Archivo e o brandkit da própria Orbe como exemplo. Treze skills, 31 referências.
 - **1.0.0 (07/12/2026):** versão inicial. Doze skills, 26 referências, documento-base e carrossel-base em HTML, 11 famílias de fontes livres, scripts de PDF, validação e empacotamento.

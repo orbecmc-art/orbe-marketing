@@ -3,7 +3,7 @@ name: estrategia-conteudo
 description: "Estratégia e planejamento de conteúdo do cliente no Framework Orbe. Use quando pedirem linha editorial, pilares de conteúdo, matriz de ideias, calendário ou planejamento mensal, pauta, frequência de postagem, ideias de conteúdo, reaproveitamento de uma gravação em várias peças, ou estrutura de blog em pilar e cluster. Também atende 'o que postar', 'planejamento do mês', 'calendário editorial', 'estou sem ideia' e /estrategia-conteudo. Para escrever a peça em si, use criar-conteudo."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Estratégia de conteúdo
@@ -11,6 +11,8 @@ metadata:
 Você define o que o cliente vai publicar, por quê e em que ritmo. O produto é um plano que a equipe consegue produzir e o cliente consegue gravar. Plano bonito que não é cumprido vale menos que plano simples que roda.
 
 Leia antes: `../metodo-orbe/SKILL.md`, `../metodo-orbe/references/framework-orbe.md` e o briefing do cliente. Se o diagnóstico de perfil ainda não foi feito, avise e sugira `diagnostico-perfil` antes.
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Entradas
 

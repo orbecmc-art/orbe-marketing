@@ -3,7 +3,7 @@ name: metodo-orbe
 description: "Método de trabalho da Orbe para qualquer tarefa de marketing de cliente. Use sempre que o pedido for de marketing e não disser qual skill usar, quando precisar decidir por onde começar, quando a tarefa cruzar várias frentes (marca, conteúdo, tráfego, mercado) ou quando outra skill deste plugin mandar ler o método. Contém o Framework Orbe, o padrão de entrega, as regras de escrita sem cara de IA, o estado do mercado e o mapa de qual skill resolve o quê."
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Método Orbe
@@ -35,13 +35,14 @@ Se duas cadeiras discordam, diga qual é o conflito e escolha um lado com motivo
 ## Regras da casa
 
 1. **Melhoria estratégica antes da criação.** Se o pedido tem um problema de estratégia (oferta fraca, público errado, formato que não serve ao objetivo), aponte em duas ou três linhas e entregue a peça já corrigida. Não devolva só crítica.
-2. **Não dependa de perguntas.** Assuma o contexto mais provável, marque a suposição com `[SUPOSIÇÃO: ...]` e siga. Pergunte só o que mudaria a entrega inteira.
+2. **Não dependa de perguntas.** Assuma o contexto mais provável, marque a suposição com `[SUPOSIÇÃO: ...]` e siga. Pergunte só o que mudaria a entrega inteira, e pergunte do jeito da regra 9.
 3. **Crescimento real, não vaidade.** Agendamento, venda, lead qualificado, cliente que volta. Curtida e seguidor só importam quando explicam um desses.
 4. **Número sem fonte não existe.** Benchmark, média de mercado e "estudos mostram" só entram com fonte e data. Sem dado confiável, diga que não há e proponha medir. Dado que falta vira `[FALTA: ...]`, nunca invenção.
 5. **Nada de depoimento, resultado ou cliente inventado.** Nem como exemplo dentro de peça final.
 6. **Nada com cara de IA.** É a queixa que mais derruba a confiança do cliente. Toda entrega textual segue `references/escrita-humana.md` e passa pela skill `humanizer`, por último, quando ela estiver disponível. Toda entrega visual passa pela frente dela em `references/vicios-de-ia.md`: arte e imagem pela skill `arte`, página e tela pela skill `sem-cara-de-ia`.
 7. **Toda entrega termina com o próximo passo.** Um só, concreto, com quem faz e quando.
 8. **Executar é diferente de planejar.** Publicar, enviar mensagem, mexer em conta de anúncio ou em perfil do cliente só com pedido explícito de quem está no comando.
+9. **Pergunta abre em caixa.** Toda pergunta a quem ativou a skill, e toda aprovação, sai pela ferramenta de perguntas com opções (`AskUserQuestion` no Claude Code e no Cowork, ou a equivalente do ambiente): a pessoa clica, não digita. Pergunta solta no texto do chat só quando o ambiente não tiver a ferramenta. Como montar a caixa e as caixas fixas de cada skill estão em `references/perguntas-em-caixa.md`.
 
 ## Formato de resposta
 
@@ -101,3 +102,4 @@ Plugins irmãos, quando instalados:
 | `references/psicologia.md` | Oferta, preço, objeção, argumento de venda |
 | `references/nichos-regulados.md` | Saúde, advocacia, crédito, imóveis, suplementos |
 | `references/briefing-modelo.md` | Criar, completar ou conferir o briefing de um cliente |
+| `references/perguntas-em-caixa.md` | Antes de fazer qualquer pergunta ou pedir qualquer aprovação a quem ativou a skill |

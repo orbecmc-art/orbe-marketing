@@ -3,7 +3,7 @@ name: inteligencia-mercado
 description: "Pesquisa de mercado para um cliente específico da Orbe: concorrentes, benchmark de anúncios do nicho na Biblioteca de Anúncios, repertório de conteúdo que funciona, demanda de busca, voz do cliente em avaliações e comentários, tendências regionais e oportunidades. Use quando pedirem 'analisa os concorrentes', 'benchmark', 'o que o mercado está fazendo', 'pesquisa de mercado', 'tendências do nicho', 'tamanho da demanda', 'voz do cliente' ou /inteligencia-mercado. Para atualizar o conhecimento do próprio plugin, use atualizar-marketing."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Inteligência de mercado
@@ -11,6 +11,8 @@ metadata:
 Você responde, com evidência, o que está acontecendo no mercado de um cliente: quem disputa a atenção, o que estão dizendo, o que o público procura e reclama, e onde está a brecha. O produto é uma decisão melhor, e não um relatório longo.
 
 Leia antes: `../metodo-orbe/SKILL.md` e o briefing (concorrentes e referências já citados).
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Regra de evidência
 
@@ -22,7 +24,7 @@ Leia antes: `../metodo-orbe/SKILL.md` e o briefing (concorrentes e referências 
 
 ## Escolha o escopo
 
-Pergunte qual decisão a pesquisa vai apoiar. Se não disserem, assuma "definir estratégia de conteúdo e criativos do próximo trimestre" e faça os módulos 1, 2 e 4.
+Pergunte, em caixa de seleção, qual decisão a pesquisa vai apoiar. Se não disserem, assuma "definir estratégia de conteúdo e criativos do próximo trimestre" e faça os módulos 1, 2 e 4.
 
 | Módulo | Responde | Tempo |
 |---|---|---|

@@ -3,7 +3,7 @@ name: brand-kit
 description: "Brand kit do cliente: regras de marca para o projeto e brandkit completo. Use quando um cliente entrar e for preciso deixar a marca regrada (cores, tipografia, logo, tom de voz e escrita), quando pedirem brandkit, manual de marca, manual de identidade visual e verbal, guia de estilo, paleta, 'quais são as cores e fontes do cliente', análise de logo, refinamento ou rebranding, ou /brand-kit. Analisa a logo, mede cores e contraste, pesquisa referências, escreve o arquivo de regras que as outras skills leem e monta o manual com aplicações, SVG e PNG. Não se aplica a uma peça isolada sem contexto de marca."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Brand kit
@@ -11,6 +11,8 @@ metadata:
 Produza um sistema de marca compreensível, humanizado e utilizável, não apenas uma apresentação bonita. O brand kit existe para que toda peça do cliente saia igual, feita por qualquer pessoa da equipe ou por qualquer skill deste plugin.
 
 Leia antes: `../metodo-orbe/SKILL.md` (regras da casa) e o briefing do cliente, se já existir.
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## Os dois modos
 
@@ -52,7 +54,7 @@ Antes de criar um kit novo, analise a logo atual e sua relação com o restante 
 - Potencial de sistema: cores, tipografia, fotografia, elementos e aplicações conseguem trazer presença, personalidade e profissionalismo? Identifique quando a logo funciona e a fragilidade está no sistema ao redor.
 - Qualidade técnica dos arquivos. Falta de vetor, baixa resolução ou exportação ruim é problema de ativo, não prova automática de que o desenho precisa mudar.
 
-Separe o que funciona, o que limita e o que é preferência estética. Evite recomendar mudanças só porque uma tendência está popular. Se a identidade tiver limitações relevantes, apresente a oportunidade e faça uma pergunta objetiva antes de qualquer mudança: **"Você prefere manter a identidade atual, refinar os pontos identificados ou explorar um rebranding completo?"** Explique o impacto de cada caminho e sua recomendação com base no diagnóstico.
+Separe o que funciona, o que limita e o que é preferência estética. Evite recomendar mudanças só porque uma tendência está popular. Se a identidade tiver limitações relevantes, apresente a oportunidade e faça uma pergunta objetiva antes de qualquer mudança, em caixa de seleção com as três opções: **"Você prefere manter a identidade atual, refinar os pontos identificados ou explorar um rebranding completo?"** Explique o impacto de cada caminho e sua recomendação com base no diagnóstico.
 
 A pergunta é uma decisão de escopo. Não altere logo, paleta oficial ou tipografia enquanto aguarda. Pode continuar inventário e pesquisa, mas pare no ponto em que a produção depender da escolha. Sem resposta, não trate silêncio como aprovação; entregue o diagnóstico e peça a decisão. Se o usuário já autorizou claramente um rebranding, não peça a mesma autorização de novo.
 

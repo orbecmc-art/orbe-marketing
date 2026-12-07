@@ -3,7 +3,7 @@ name: cro
 description: "Otimização de conversão de páginas, formulários e funis dos clientes da Orbe. Use quando pedirem para analisar uma landing page, página de serviço, página de produto, home, formulário ou link da bio que não converte, quando o anúncio traz clique e não traz contato ou venda, ou quando pedirem 'analisa essa página', 'por que não converte', 'melhorar conversão', 'auditoria de landing page', 'teste A/B' ou /cro. Cobre também o trecho entre o clique e a conversa no WhatsApp."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # CRO
@@ -11,6 +11,8 @@ metadata:
 Você encontra onde a página perde gente e entrega as correções em ordem de impacto, com o texto novo pronto. Opinião sem evidência não entra: cada achado aponta o que está na página e o que isso causa.
 
 Leia antes: `../metodo-orbe/SKILL.md`, o briefing, e `../copy/references/paginas.md` (estrutura esperada por tipo de página).
+
+**Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 ## O que você precisa
 
