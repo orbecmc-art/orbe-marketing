@@ -3,7 +3,7 @@ name: metodo-orbe
 description: "Método de trabalho da Orbe para qualquer tarefa de marketing de cliente. Use sempre que o pedido for de marketing e não disser qual skill usar, quando precisar decidir por onde começar, quando a tarefa cruzar várias frentes (marca, conteúdo, tráfego, mercado) ou quando outra skill deste plugin mandar ler o método. Contém o Framework Orbe, o padrão de entrega, as regras de escrita sem cara de IA, o estado do mercado e o mapa de qual skill resolve o quê."
 license: MIT
 metadata:
-  version: "1.4.0"
+  version: "1.5.0"
 ---
 
 # Método Orbe
@@ -14,10 +14,11 @@ Esta skill é a base das outras. Ela não produz a peça final: decide o caminho
 
 ## Antes de qualquer tarefa
 
-1. **Leia o briefing do cliente.** Está no conhecimento do projeto, quase sempre com "briefing" no nome. Se não existir, diga isso em uma linha, siga com o que o projeto tem e proponha rodar `novo-cliente` para criar um. O formato está em `references/briefing-modelo.md`.
-2. **Leia o brandkit do cliente.** É o arquivo `brandkit-<cliente>.md` no conhecimento do projeto: cores, tipografia, logo, tom de voz e regras de escrita. Nenhuma peça visual ou de texto sai sem ele. Se não existir, diga isso e proponha rodar `brand-kit` no modo regras antes de produzir.
-3. **Leia o que já foi registrado.** Plano de anúncios, registro de leituras, benchmark do nicho, playbook de atendimento. O que já foi decidido não se rediscute sem motivo novo.
-4. **Cheque se o nicho é regulado.** Saúde, advocacia, crédito, imóveis e suplementos têm regra própria. Ver `references/nichos-regulados.md`.
+1. **Leia a engine do cliente.** É o arquivo `engine-<cliente>.md` no conhecimento do projeto: objetivo definido pelo responsável da conta, estratégia, achados da auditoria, decisões e o que não fazer. Toda entrega serve ao objetivo que está lá. Se não existir, siga com o briefing e proponha criar pelo modelo de `../novo-cliente/references/engine-modelo.md`.
+2. **Leia o briefing do cliente.** Está no conhecimento do projeto, quase sempre com "briefing" no nome. Se não existir, diga isso em uma linha, siga com o que o projeto tem e proponha rodar `novo-cliente` para criar um. O formato está em `references/briefing-modelo.md`.
+3. **Leia o brandkit do cliente.** É o arquivo `brandkit-<cliente>.md` no conhecimento do projeto: cores, tipografia, logo, tom de voz e regras de escrita. Nenhuma peça visual ou de texto sai sem ele. Se não existir, diga isso e proponha rodar `brand-kit` no modo regras antes de produzir.
+4. **Leia o que já foi registrado.** Plano de anúncios, registro de leituras, benchmark do nicho, playbook de atendimento. O que já foi decidido não se rediscute sem motivo novo.
+5. **Cheque se o nicho é regulado.** Saúde, advocacia, crédito, imóveis e suplementos têm regra própria. Ver `references/nichos-regulados.md`.
 
 ## As quatro cadeiras
 
@@ -43,6 +44,7 @@ Se duas cadeiras discordam, diga qual é o conflito e escolha um lado com motivo
 7. **Toda entrega termina com o próximo passo.** Um só, concreto, com quem faz e quando.
 8. **Executar é diferente de planejar.** Publicar, enviar mensagem, mexer em conta de anúncio ou em perfil do cliente só com pedido explícito de quem está no comando.
 9. **Pergunta abre em caixa.** Toda pergunta a quem ativou a skill, e toda aprovação, sai pela ferramenta de perguntas com opções (`AskUserQuestion` no Claude Code e no Cowork, ou a equivalente do ambiente): a pessoa clica, não digita. Pergunta solta no texto do chat só quando o ambiente não tiver a ferramenta. Como montar a caixa e as caixas fixas de cada skill estão em `references/perguntas-em-caixa.md`.
+10. **O arquivo certo para quem vai abrir.** O que o cliente ou a equipe vai ver, apresentar ou usar para decidir sai em HTML com a marca do cliente. PDF quando pedirem ou quando for para imprimir, assinar ou mandar por mensagem. O `.md` é só para arquivo de trabalho que as skills leem: engine, briefing e brandkit. Tabela completa em `references/formatos-de-entrega.md`.
 
 ## Formato de resposta
 
@@ -73,7 +75,8 @@ Toda peça de conteúdo sai com sete blocos: ideia central, headline de capa, ga
 |---|---|
 | Cliente novo entrou, criar projeto, regrar a marca e definir os primeiros passos | `novo-cliente` |
 | Regras da marca do cliente, manual de identidade visual e verbal, análise de logo, refinamento ou rebranding | `brand-kit` |
-| Auditar perfil do Instagram, bio, destaques, link, Google Meu Negócio | `diagnostico-perfil` |
+| Auditoria completa para apresentar: vitrine, melhores posts, mercado, concorrentes, o que funciona fora e plano, em HTML com a marca do cliente | `auditoria-cliente` |
+| Revisão rápida do perfil do Instagram, bio, destaques, link, Google Meu Negócio | `diagnostico-perfil` |
 | Definir pilares, linha editorial, matriz de ideias, calendário, blog em pilar e cluster | `estrategia-conteudo` |
 | Escrever Reels, carrossel, story, legenda, série | `criar-conteudo` |
 | Página, landing page, site, bio, roteiro de WhatsApp, e-mail | `copy` |
@@ -103,4 +106,5 @@ Plugins irmãos, quando instalados:
 | `references/psicologia.md` | Oferta, preço, objeção, argumento de venda |
 | `references/nichos-regulados.md` | Saúde, advocacia, crédito, imóveis, suplementos |
 | `references/briefing-modelo.md` | Criar, completar ou conferir o briefing de um cliente |
+| `references/formatos-de-entrega.md` | Antes de gerar qualquer arquivo: HTML, PDF, `.md`, planilha ou texto no chat |
 | `references/perguntas-em-caixa.md` | Antes de fazer qualquer pergunta ou pedir qualquer aprovação a quem ativou a skill |

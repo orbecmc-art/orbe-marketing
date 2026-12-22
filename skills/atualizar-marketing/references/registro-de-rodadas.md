@@ -1,6 +1,6 @@
 # Registro de rodadas
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: alta (cresce a cada rodada)
+> Verificado em 22/12/2026 · v1.0 · volatilidade: alta (cresce a cada rodada)
 
 Uma entrada por rodada, a mais nova em cima. Formato fixo:
 
@@ -12,6 +12,17 @@ Uma entrada por rodada, a mais nova em cima. Formato fixo:
 - Conferido sem mudança: <arquivos>
 - Ficou aberto: <o que não deu para conferir>
 ```
+
+## 22/12/2026 · v1.5.0 do plugin
+
+- Escopo: entrada de cliente. A auditoria saía rasa e em `.md`. A comparação foi feita com uma auditoria antiga da Orbe, em HTML, que o cliente entendia e que convencia.
+- Mudou: entrou a skill `auditoria-cliente`, com três referências, exemplo fictício, página com gráficos e script que confere a profundidade antes de montar. Entraram `formatos-de-entrega.md` no método, `engine-modelo.md` na `novo-cliente`, e a página-base e o `arquivo_unico.py` na `design-documentos`. O `inventario_marca.py` passou a ler logo com fundo, PDF e AI, sugere as cores principais e gera a prancha de confirmação.
+- Forma de trabalhar: cliente não recebe `.md`. A auditoria de entrada não tem versão resumida. Recorde de visualização só vira referência depois de descontar o anúncio. Cor principal vale depois de confirmada. O objetivo da conta é definido por uma pessoa e fica na engine.
+- Conferido sem mudança: trilhas por objetivo, pauta de kickoff, os cinco pilares e as regras de nicho regulado.
+- Ficou aberto:
+  - Rodar a entrada completa em um cliente novo, da caixa da logo até a engine, e ajustar o que a equipe estranhar.
+  - O piso de profundidade (12 publicações, 5 concorrentes, 5 peças de fora) foi escolhido pela Orbe em um teste real. Rever depois de três auditorias.
+  - A leitura do Instagram muda quando a plataforma muda. Se o roteiro de coleta quebrar, atualizar `roteiro-da-coleta.md`.
 
 ## 07/12/2026 · v1.4.0 do plugin
 

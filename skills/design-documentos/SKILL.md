@@ -1,9 +1,9 @@
 ---
 name: design-documentos
-description: "Design de PDFs, documentos e peças estáticas com padrão de estúdio: proposta comercial, relatório mensal, apresentação para cliente, e-book e isca digital, diagnóstico, plano de conteúdo em PDF, one-page, capa, carrossel e post estático. Use sempre que a entrega for um arquivo para o cliente ver ou imprimir, ou quando pedirem 'faz um PDF', 'monta a proposta', 'relatório bonito', 'apresentação', 'e-book', 'diagrama esse conteúdo', 'arte do carrossel', 'melhora o design desse documento' ou /design-documentos. Inclui documento-base em HTML, fontes e scripts que geram e conferem o PDF."
+description: "Design de páginas em HTML, PDFs, documentos e peças estáticas com padrão de estúdio: plano, estratégia e calendário para apresentar na tela, proposta comercial, relatório mensal, apresentação para cliente, e-book e isca digital, diagnóstico, plano de conteúdo em PDF, one-page, capa, carrossel e post estático. Use sempre que a entrega for um arquivo para o cliente ver ou imprimir, ou quando pedirem 'faz um PDF', 'monta a proposta', 'relatório bonito', 'apresentação', 'e-book', 'diagrama esse conteúdo', 'arte do carrossel', 'melhora o design desse documento' ou /design-documentos. Inclui documento-base em HTML, fontes e scripts que geram e conferem o PDF."
 license: MIT
 metadata:
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # Design de documentos
@@ -17,6 +17,26 @@ Leia antes: o `brandkit-<cliente>.md` do projeto e `../metodo-orbe/references/es
 **Pergunta abre em caixa.** O que esta skill precisar perguntar ou pedir para aprovar sai pela ferramenta de perguntas com opções, e não em texto no chat. Regra e caixas desta skill em `../metodo-orbe/references/perguntas-em-caixa.md`.
 
 Para post estático de uma tela só (imagem de fundo, texto e logo), use a skill `montar-arte`, que trabalha por ficha de camadas e também entrega PSD. Esta skill segue para documento, carrossel e peça de várias páginas.
+
+## Tela ou papel
+
+Decida antes de abrir a base. A regra completa está em `../metodo-orbe/references/formatos-de-entrega.md`.
+
+| O material vai ser | Formato | Base |
+|---|---|---|
+| Apresentado na reunião, aberto no computador ou no celular: plano, estratégia, calendário, pesquisa, relatório | HTML em um arquivo só. É o padrão | `assets/pagina-base.html` |
+| Impresso, assinado, arquivado ou enviado por mensagem: proposta, e-book, one-page | PDF | `assets/documento-base.html` |
+| Auditoria do cliente | HTML pela skill `auditoria-cliente`, que tem página e gráficos próprios | |
+
+## Como a página é feita
+
+```bash
+cp <skill>/assets/pagina-base.html plano-cliente-editavel.html
+# troque tokens, logo e conteúdo; depois junte tudo em um arquivo
+python3 <skill>/scripts/arquivo_unico.py plano-cliente-editavel.html -o plano-cliente.html
+```
+
+O arquivo final abre com dois cliques, sem internet. Confira em 1280 px e em 390 px. Se pedirem PDF do mesmo material, passe a página pelo `html_para_pdf.py` e olhe as quebras.
 
 ## Como o PDF é feito
 
@@ -93,10 +113,10 @@ Releia o plano e pergunte: eu faria exatamente isso para qualquer outro cliente?
 
 ## Entrega
 
-- O PDF final e, para peça de rede social, os PNGs.
+- O HTML em arquivo único para o que se apresenta na tela, o PDF para o que se imprime ou envia e, para peça de rede social, os PNGs.
 - O HTML de origem, para a próxima edição.
 - Três linhas: a direção escolhida, o elemento memorável e o que ficou pendente (imagem que falta, dado a confirmar).
-- Nome de arquivo: `<cliente>-<documento>-<AAAA-MM>.pdf`.
+- Nome de arquivo: `<documento>-<cliente>-<AAAA-MM>.html` ou `.pdf`.
 
 Para documento que o cliente vai receber por WhatsApp: confira o tamanho do arquivo e se a primeira página funciona como miniatura.
 
@@ -108,8 +128,10 @@ Para documento que o cliente vai receber por WhatsApp: confira o tamanho do arqu
 | `references/tipografia-e-grade.md` | Pares de fontes disponíveis, escala, medidas, grade, cor, CSS de impressão |
 | `references/tipos-de-documento.md` | Estrutura de proposta, relatório, apresentação, e-book, one-page, carrossel |
 | `references/qa-visual.md` | Checklist de revisão e erros comuns do Chrome em impressão |
+| `assets/pagina-base.html` | Página de tela, para computador e celular, com capa, números, etapas, barras, tabela e decisão |
 | `assets/documento-base.html` | Esqueleto A4 com capa, números, tabela, destaque, passos, citação e fecho |
 | `assets/carrossel-base.html` | Esqueleto 1080 x 1350 para carrossel e post |
 | `assets/fontes/` | 12 famílias livres (OFL) |
+| `scripts/arquivo_unico.py` | Junta fontes, imagens e estilo em um HTML só |
 | `scripts/html_para_pdf.py` | HTML para PDF e PNG |
 | `scripts/conferir_pdf.py` | Conferência mecânica e prévias |

@@ -1,6 +1,6 @@
 # Perguntas em caixa
 
-> Verificado em 07/12/2026 · v1.1 · volatilidade: média
+> Verificado em 22/12/2026 · v1.2 · volatilidade: média
 
 Regra da casa número 9. Vale para todas as skills deste plugin.
 
@@ -70,7 +70,7 @@ O cabeçalho já está dentro dos 12 caracteres. "(vários)" indica seleção m�
 |---|---|---|
 | Contratado | O que foi contratado? (vários) | Social orgânico · Tráfego pago · Site ou landing page · SEO e Google |
 | Mais frentes | Mais alguma frente no contrato? (vários) | WhatsApp e atendimento · Marca e identidade · Vídeo · Nenhuma dessas |
-| Auditoria | Quer a auditoria já agora? | Completa: as frentes contratadas e a vitrine · Só a vitrine: Instagram e Perfil da Empresa no Google · Agendar para a semana 1 |
+| Auditoria | Quer a auditoria já agora? | Completa: vitrine, conteúdo, mercado, concorrentes e as frentes contratadas · Só a vitrine: Instagram e Perfil da Empresa no Google · Agendar para a semana 1 |
 
 **Caixa 2, essenciais de escolha.**
 
@@ -84,6 +84,28 @@ O cabeçalho já está dentro dos 12 caracteres. "(vários)" indica seleção m�
 **Caixa 3, conferência.** O que você deduziu do material, para confirmar ou corrigir em "Outro": nome do cliente, o que vende e carro-chefe, sede e abrangência, em que quer ser a maior referência. Número da meta e registro no conselho entram aqui quando faltarem.
 
 **Caixa 4, complementares.** No máximo uma caixa, com as quatro perguntas do Bloco B que mais mudam o plano e ainda estão sem resposta. O resto vira `[FALTA: ...]` e pergunta para o kickoff.
+
+**Marca.** As caixas "Material" e "Cores" do brand kit, abaixo, entram logo depois da abertura.
+
+**Engine.** Depois da auditoria, para o responsável da conta definir o que rege o trabalho.
+
+| Cabeçalho | Pergunta | Opções |
+|---|---|---|
+| Objetivo | Qual objetivo rege os próximos 90 dias? | Até três propostas tiradas do briefing e da auditoria, cada uma com número, prazo e o motivo na descrição |
+| Métrica | Que número mostra que deu certo? | Os dois ou três que o cliente consegue medir hoje |
+
+Sem resposta, a engine sai com `[FALTA: objetivo]`. Silêncio não define objetivo.
+
+### Auditoria do cliente (`../../auditoria-cliente/SKILL.md`)
+
+| Cabeçalho | Pergunta | Opções |
+|---|---|---|
+| Alcance | O que entra na auditoria? | Completa (recomendado): vitrine, conteúdo, mercado, concorrentes e plano · Só a vitrine · Só o mercado e os concorrentes |
+| Instagram | Como eu olho o Instagram? | Pelo seu navegador (recomendado): abro abas novas, só leio, não curto nem sigo · Vou mandar prints · Só o que for público: foto, destaques e melhores posts ficam sem avaliar |
+| Concorrentes | Com quem comparar? | Os do briefing, pelo nome · Os que eu encontrar na praça, mostro antes de seguir · Vou mandar a lista |
+| Anúncios | Posso ler a conta de anúncios, sem alterar nada? | Pode ler · Não, usar só a Biblioteca de Anúncios |
+
+A última só aparece quando há conector de Meta com a conta do cliente. Ela separa o que o perfil alcança sozinho do que foi comprado.
 
 ### Arte (`../../arte/SKILL.md`)
 
@@ -120,6 +142,22 @@ O que não pode mudar em cada anexo segue a trava de fidelidade: nada muda, salv
 
 ### Brand kit (`../../brand-kit/SKILL.md`)
 
+**Caixa 1, material.** Vai na entrada, com o pedido da logo em uma linha de texto: "Anexe a logo no melhor arquivo que tiver".
+
+| Cabeçalho | Pergunta | Opções |
+|---|---|---|
+| Material | O que mais existe da marca? (vários) | Manual ou brandbook · Pasta no Drive: mando o link · Documentos, apresentações ou peças aprovadas · Só a logo |
+| Fontes | Quais fontes a marca usa? | Tenho os arquivos · Sei o nome · Não sei: identificar pelo material |
+
+**Caixa 2, cores.** Depois da extração, com a prancha já mostrada. Cada opção leva nome comum e HEX.
+
+| Cabeçalho | Pergunta | Opções |
+|---|---|---|
+| Cores | Quais são as cores principais? | O conjunto que o script sugeriu, com a origem (recomendado) · Um segundo conjunto, se a medição deixou dúvida · Vou mandar os códigos |
+| Dominante | Qual cor manda nas peças? | Cada uma das principais, até quatro |
+
+**Caixa 3, escopo.** Quando o pedido não diz.
+
 | Cabeçalho | Pergunta | Opções |
 |---|---|---|
 | Modo | O que você precisa agora? | Regras da marca: o arquivo que as skills leem · Kit completo: manual em PDF e arquivos de logo |
@@ -149,7 +187,8 @@ Só entram na primeira as opções que o computador da pessoa tem. A escolha fic
 
 | Skill | Quando pergunta | Cabeçalho e opções |
 |---|---|---|
-| Diagnóstico de perfil | O pedido não diz o que auditar | "O que olhar" (vários): Instagram · Perfil da Empresa no Google · Link da bio e destino · Tudo |
+| Todas | O material pode ser apresentado e também impresso | "Formato": HTML para apresentar (recomendado) · PDF · Os dois |
+| Diagnóstico de perfil | O pedido não diz o que revisar | "O que olhar" (vários): Instagram · Perfil da Empresa no Google · Link da bio e destino · Tudo |
 | Estratégia de conteúdo | Falta o tamanho do plano | "Horizonte": 30 dias · 90 dias. "Ritmo": o que o contrato diz · o que o cliente consegue gravar hoje |
 | Criar conteúdo | Falta formato ou tipo | "Formato": Reels · Carrossel · Stories · Legenda. "Tipo": Conexão · Objeção · Autoridade · Crescimento |
 | Copy | Falta dizer qual peça | "Peça": Página ou landing page · Bio e perfil · Roteiro de WhatsApp · E-mail |
@@ -157,7 +196,7 @@ Só entram na primeira as opções que o computador da pessoa tem. A escolha fic
 | SEO | Falta a frente | "Frente": Mapa e Perfil da Empresa · Página de serviço · Conteúdo e blog · Resposta de IA |
 | CRO | Falta o que a página deve fazer | "Meta": Chamar no WhatsApp · Agendar · Comprar · Deixar contato |
 | Inteligência de mercado | Falta a decisão que a pesquisa apoia | "Decisão": Conteúdo e criativos do trimestre (recomendado) · Entrar em praça ou nicho novo · Preço e oferta · Responder a um concorrente |
-| Design de documentos | Falta formato ou saída | "Documento": Proposta · Relatório · Apresentação · E-book ou guia. "Saída": PDF · PNG por página · Os dois |
+| Design de documentos | Falta formato ou saída | "Documento": Proposta · Relatório · Apresentação · E-book ou guia. "Saída": HTML para apresentar · PDF para imprimir ou enviar · PNG por página |
 | Atualizar marketing | Antes de aplicar o que a rotina propôs | "Aplicar": Tudo · Só os arquivos que eu marcar · Nada, só o relatório |
 
 Skill que já tem a resposta no pedido não abre caixa. A tabela diz como perguntar quando precisar, e não que toda skill começa perguntando.

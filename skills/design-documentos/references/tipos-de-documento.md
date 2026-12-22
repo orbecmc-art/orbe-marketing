@@ -1,8 +1,10 @@
 # Tipos de documento
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: baixa
+> Verificado em 22/12/2026 · v1.1 · volatilidade: baixa
 
 Estrutura de partida para o que a Orbe mais entrega. A ordem das páginas segue a ordem das perguntas de quem lê. Corte o que não tiver conteúdo real.
+
+"Página" vale para folha de PDF e para seção da página em HTML. Relatório, plano e estratégia saem em HTML por padrão; proposta, e-book e one-page saem em PDF.
 
 ## Proposta comercial
 

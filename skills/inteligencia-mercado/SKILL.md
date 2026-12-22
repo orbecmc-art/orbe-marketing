@@ -3,7 +3,7 @@ name: inteligencia-mercado
 description: "Pesquisa de mercado para um cliente específico da Orbe: concorrentes, benchmark de anúncios do nicho na Biblioteca de Anúncios, repertório de conteúdo que funciona, demanda de busca, voz do cliente em avaliações e comentários, tendências regionais e oportunidades. Use quando pedirem 'analisa os concorrentes', 'benchmark', 'o que o mercado está fazendo', 'pesquisa de mercado', 'tendências do nicho', 'tamanho da demanda', 'voz do cliente' ou /inteligencia-mercado. Para atualizar o conhecimento do próprio plugin, use atualizar-marketing."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Inteligência de mercado
@@ -41,8 +41,10 @@ De 5 a 8 nomes em três grupos: diretos (mesmo serviço, mesma região), indiret
 
 Para cada um, uma linha:
 
-| Nome | @ e site | Posicionamento em uma frase | Oferta e preço visível | Prova que usa | Canais ativos | Ponto forte | Ponto fraco |
-|---|---|---|---|---|---|---|---|
+| Nome | @ e site | Posicionamento em uma frase | Oferta e preço visível | Prova que usa | Canais ativos | O que dá certo, com evidência | O que não dá certo, com evidência | O que trazer |
+|---|---|---|---|---|---|---|---|---|
+
+"Dá certo" é o que tem resultado visível: peça acima da mediana da conta, anúncio no ar há meses, elogio repetido em avaliação. "Não dá certo" é o que rende abaixo do normal dela ou vira reclamação. Sem evidência, é opinião e não entra. Método em `../auditoria-cliente/references/mercado-e-conteudo.md`.
 
 Feche com um mapa de posicionamento em dois eixos que importam no nicho (por exemplo, preço e especialização) e onde o cliente está.
 
@@ -67,7 +69,7 @@ Salve o resultado no conhecimento do projeto como `benchmark-anuncios-<nicho>-<m
 
 ## 3. Repertório de conteúdo
 
-Método completo em `../criar-conteudo/references/engenharia-reversa.md`, seção "Repertório do nicho". Aqui, o resumo: de 5 a 10 contas, as melhores peças de cada uma nos últimos 90 dias em relação à média da própria conta, classificadas por tipo (Conexão, Objeção, Autoridade, Crescimento), movimento de gancho e estrutura. Saída: de 5 a 8 estruturas que funcionam e de 3 a 5 lacunas.
+Método completo em `../criar-conteudo/references/engenharia-reversa.md`, seção "Repertório do nicho". Aqui, o resumo: de 5 a 10 contas, as melhores peças de cada uma nos últimos 90 dias em relação à mediana da própria conta, classificadas por tipo (Conexão, Objeção, Autoridade, Crescimento), movimento de gancho e estrutura. Saída: de 5 a 8 estruturas que funcionam e de 3 a 5 lacunas.
 
 ## 4. Voz do cliente
 
@@ -112,6 +114,8 @@ Tendência é hipótese. Entra no plano como teste.
 
 ## Entrega
 
+Para a equipe e para as skills, no formato abaixo, em `.md`. **Para o cliente ver, em HTML com a marca dele:** pela `auditoria-cliente` com o alcance "só o mercado", que já traz matriz, mapa, gráfico e peças de fora. O que virar decisão entra na `engine-<cliente>.md`.
+
 ```markdown
 # Inteligência de mercado · <CLIENTE> · <data>
 
@@ -133,7 +137,7 @@ Tendência é hipótese. Entra no plano como teste.
 ## Próximo passo
 ```
 
-Só os módulos pedidos. Para versão de apresentação ao cliente, passe o conteúdo para `design-documentos`.
+Só os módulos pedidos.
 
 ## Regras
 

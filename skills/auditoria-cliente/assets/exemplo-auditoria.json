@@ -1,0 +1,1282 @@
+{
+ "demonstracao": true,
+ "escopo": "completa",
+ "cliente": {
+  "nome": "Joalheria Exemplo",
+  "arroba": "@joalheriaexemplo",
+  "segmento": "Joias sob medida em ouro 18k",
+  "cidade": "Goiânia, GO",
+  "data": "dezembro de 2026",
+  "agencia": "Orbe",
+  "objetivo": "12 pedidos de aliança por mês pelo WhatsApp"
+ },
+ "tema": {
+  "papel": "#FBF9F6",
+  "tinta": "#231A1E",
+  "marca": "#5A1F33",
+  "escuro": "#2A1019",
+  "sobre_escuro": "#F7EFEA",
+  "destaque": "#B0566F",
+  "fonte_titulo": "Lora",
+  "fonte_texto": "Instrument Sans",
+  "raio": 4,
+  "peso_titulo": 400,
+  "capa": "escura"
+ },
+ "capa": {
+  "tese": "O trabalho é de ateliê. O perfil parece revenda.",
+  "realce": "O perfil parece revenda.",
+  "abertura": "A Joalheria Exemplo faz aliança sob medida, com desenho próprio e oficina na mesma casa. Quem chega ao Instagram vê foto de catálogo, preço escondido e nenhum sinal da oficina. **O que diferencia a marca não aparece onde o cliente decide.**",
+  "numeros": [
+   {
+    "valor": "8,4 mil",
+    "rotulo": "seguidores"
+   },
+   {
+    "valor": "4 vezes",
+    "rotulo": "mais visualizações quando a oficina aparece"
+   },
+   {
+    "valor": "1 em 14",
+    "rotulo": "publicações que respondem dúvida de compra"
+   },
+   {
+    "valor": "3 toques",
+    "rotulo": "da bio até a conversa"
+   }
+  ]
+ },
+ "resumo": {
+  "titulo": "A oficina vende. Só falta mostrar.",
+  "texto": "O público certo já segue a marca, e o conteúdo de bancada prova que ele quer ver a peça nascer. O perfil ainda não explica como encomendar nem quanto custa começar.",
+  "fortes": [
+   {
+    "titulo": "Bastidor de oficina puxa o alcance",
+    "texto": "As seis peças gravadas na bancada têm mediana de 16 mil visualizações. As de catálogo não chegam a 4 mil."
+   },
+   {
+    "titulo": "Prova real guardada nos comentários",
+    "texto": "Casais contam a história do anel nos comentários. É depoimento espontâneo que hoje não é usado."
+   },
+   {
+    "titulo": "Desenho próprio",
+    "texto": "Dos cinco concorrentes da cidade, só um também desenha. Os outros revendem."
+   }
+  ],
+  "travas": [
+   {
+    "titulo": "A bio não diz que é sob medida",
+    "texto": "\"Joias que eternizam momentos\" serve a qualquer joalheria. Quem busca aliança personalizada não descobre que chegou ao lugar certo."
+   },
+   {
+    "titulo": "Ninguém sabe por quanto começa",
+    "texto": "Preço é a pergunta mais repetida nos comentários, e a resposta é \"chama no direct\"."
+   },
+   {
+    "titulo": "O caminho até o WhatsApp tem três toques",
+    "texto": "Bio, página de links com sete botões e só depois a conversa."
+   }
+  ],
+  "uma_coisa": "Fixar um vídeo da aliança sendo feita, com prazo e preço de partida, e levar direto ao WhatsApp."
+ },
+ "conta": {
+  "titulo": "Base pequena e atenta",
+  "texto": "A conta é a quarta em tamanho na cidade e a segunda em comentários por publicação. O problema está no que o visitante encontra, e não na falta de público.",
+  "numeros": [
+   {
+    "valor": "8,4 mil",
+    "rotulo": "seguidores"
+   },
+   {
+    "valor": "612",
+    "rotulo": "seguindo"
+   },
+   {
+    "valor": "1.120",
+    "rotulo": "publicações"
+   },
+   {
+    "valor": "3 por semana",
+    "rotulo": "ritmo dos últimos 60 dias"
+   }
+  ],
+  "comparativo": {
+   "titulo": "Seguidores, cliente e concorrentes da cidade",
+   "unidade": "seguidores",
+   "itens": [
+    {
+     "nome": "Concorrente A",
+     "valor": 31200
+    },
+    {
+     "nome": "Concorrente B",
+     "valor": 18900
+    },
+    {
+     "nome": "Concorrente C",
+     "valor": 11300
+    },
+    {
+     "nome": "Joalheria Exemplo",
+     "valor": 8400,
+     "cliente": true
+    },
+    {
+     "nome": "Concorrente D",
+     "valor": 6100
+    },
+    {
+     "nome": "Concorrente E",
+     "valor": 2700
+    }
+   ],
+   "leitura": "O líder tem quase quatro vezes mais seguidores e revende marca de terceiro. Tamanho de base não explica quem tem oficina."
+  },
+  "linha_de_base": [
+   {
+    "metrica": "Visitas ao perfil em 30 dias",
+    "hoje": "4.180",
+    "fonte": "Insights, print enviado pelo cliente"
+   },
+   {
+    "metrica": "Toques no link em 30 dias",
+    "hoje": "96",
+    "fonte": "Insights"
+   },
+   {
+    "metrica": "Conversas no WhatsApp por semana",
+    "hoje": "14",
+    "fonte": "Contagem do atendimento"
+   },
+   {
+    "metrica": "Pedidos de aliança por mês",
+    "hoje": "5",
+    "fonte": "Cliente"
+   }
+  ]
+ },
+ "vitrine": {
+  "titulo": "De cada cem visitas, duas tocam no link",
+  "texto": "Um desconhecido abre o perfil e precisa entender em cinco segundos o que é, para quem, onde, por que confiar e o que fazer. Hoje ele entende que é joia e que é bonito.",
+  "hoje": {
+   "arroba": "joalheriaexemplo",
+   "nome": "Joalheria Exemplo",
+   "foto": {
+    "texto": "Joalheria Exemplo desde 1998",
+    "fundo": "#EFE7E2",
+    "cor": "#5A1F33"
+   },
+   "numeros": {
+    "publicacoes": "1.120",
+    "seguidores": "8,4 mil",
+    "seguindo": "612"
+   },
+   "bio": [
+    "Joias que eternizam momentos",
+    "Alianças, anéis e presentes",
+    "Goiânia, GO"
+   ],
+   "link": "linktr.ee/exemplo",
+   "botoes": [
+    "Seguir",
+    "Mensagem"
+   ],
+   "destaques": [
+    {
+     "nome": "Clientes",
+     "capa": {
+      "fundo": "#D8C3B4",
+      "texto": " "
+     }
+    },
+    {
+     "nome": "Promo 2024",
+     "capa": {
+      "fundo": "#B9A08F",
+      "texto": " "
+     }
+    },
+    {
+     "nome": "Peças",
+     "capa": {
+      "fundo": "#E3D5CA",
+      "texto": " "
+     }
+    },
+    {
+     "nome": "Eventos",
+     "capa": {
+      "fundo": "#C9B3A3",
+      "texto": " "
+     }
+    }
+   ],
+   "fixados": [
+    {
+     "titulo": "Feliz Dia das Mães",
+     "papel": "data que passou"
+    },
+    {
+     "titulo": "Colar ponto de luz",
+     "papel": "foto de catálogo"
+    },
+    {
+     "titulo": "Sorteio encerrado",
+     "papel": "vencido"
+    }
+   ]
+  },
+  "perfil_ideal": {
+   "arroba": "joalheriaexemplo",
+   "nome": "Aliança sob medida em Goiânia | Joalheria Exemplo",
+   "foto": {
+    "texto": "JE",
+    "fundo": "#5A1F33",
+    "cor": "#F7EFEA"
+   },
+   "numeros": {
+    "publicacoes": "1.120",
+    "seguidores": "8,4 mil",
+    "seguindo": "612"
+   },
+   "bio": [
+    "Alianças em ouro 18k, feitas na nossa oficina",
+    "Prontas em 20 dias, a partir de R$ 1.900",
+    "Setor Marista | envio para o Brasil"
+   ],
+   "link": "WhatsApp com mensagem pronta",
+   "botoes": [
+    "Seguir",
+    "WhatsApp",
+    "Como chegar"
+   ],
+   "destaques": [
+    {
+     "nome": "Como fazer",
+     "capa": {
+      "simbolo": "conversa"
+     }
+    },
+    {
+     "nome": "Preços",
+     "capa": {
+      "simbolo": "preco"
+     }
+    },
+    {
+     "nome": "Oficina",
+     "capa": {
+      "simbolo": "camera"
+     }
+    },
+    {
+     "nome": "Prazo",
+     "capa": {
+      "simbolo": "relogio"
+     }
+    },
+    {
+     "nome": "Casais",
+     "capa": {
+      "simbolo": "pessoa"
+     }
+    }
+   ],
+   "fixados": [
+    {
+     "titulo": "Sua aliança nasce nesta bancada",
+     "papel": "apresenta"
+    },
+    {
+     "titulo": "O anel que virou dois",
+     "papel": "prova"
+    },
+    {
+     "titulo": "Quanto custa uma aliança",
+     "papel": "tira a objeção"
+    }
+   ]
+  },
+  "itens": [
+   {
+    "id": "usuario",
+    "ponto": "Nome de usuário",
+    "status": "positivo",
+    "hoje": "@joalheriaexemplo. Curto, sem número e igual ao nome da fachada.",
+    "mercado": "Quatro dos cinco concorrentes usam o nome da loja puro. O Concorrente D usa dois sublinhados e não aparece quando se digita o nome.",
+    "ideal": "Manter."
+   },
+   {
+    "id": "nome",
+    "ponto": "Campo nome",
+    "status": "refazer",
+    "hoje": "\"Joalheria Exemplo\", repetindo o @.",
+    "mercado": "Os dois primeiros resultados da busca por \"aliança Goiânia\" têm \"aliança\" no campo nome.",
+    "ideal": "**Aliança sob medida em Goiânia | Joalheria Exemplo**. Cabe em 64 caracteres e traz produto e cidade.",
+    "por_que": "O campo nome é texto de busca. Quem procura pelo produto só encontra quem escreveu o produto ali."
+   },
+   {
+    "id": "foto",
+    "ponto": "Foto de perfil",
+    "status": "refazer",
+    "hoje": "Logo completa, com nome e \"desde 1998\". No tamanho de story vira um borrão claro.",
+    "mercado": "As duas referências nacionais usam só o monograma, em cor cheia. Nenhum concorrente da cidade faz isso.",
+    "ideal": "Monograma JE claro sobre o vinho da marca, ocupando metade do círculo. O arquivo sai da logo oficial."
+   },
+   {
+    "id": "bio",
+    "ponto": "Bio",
+    "status": "refazer",
+    "hoje": "\"Joias que eternizam momentos\", lista de produtos e cidade. Falta dizer que é sob medida, o prazo e o preço de partida.",
+    "mercado": "O Concorrente B abre com o prazo. A Referência 1 abre com a oficina e o preço inicial. São as duas bios que respondem algo.",
+    "ideal": "**Alianças em ouro 18k, feitas na nossa oficina. Prontas em 20 dias, a partir de R$ 1.900. Setor Marista | envio para o Brasil.** [SUPOSIÇÃO: prazo e preço a confirmar com o cliente]",
+    "por_que": "Preço e prazo filtram quem chama. A equipe responde menos curioso e mais casal com data marcada."
+   },
+   {
+    "id": "link",
+    "ponto": "Link e botões",
+    "status": "ajustar",
+    "hoje": "Página de links com sete opções. O WhatsApp é a quinta.",
+    "mercado": "Três concorrentes levam direto ao WhatsApp.",
+    "ideal": "WhatsApp direto, com a mensagem \"Quero fazer uma aliança. A data é...\". O resto vai para os destaques."
+   },
+   {
+    "id": "destaques",
+    "ponto": "Destaques e capas",
+    "status": "refazer",
+    "hoje": "Quatro destaques com capa tirada de foto, um deles de promoção de 2024.",
+    "mercado": "A Referência 2 organiza os destaques na ordem da compra: como fazer, preço, prazo, entrega. Na cidade ninguém tem destaque de preço.",
+    "ideal": "Cinco destaques na ordem da decisão: Como fazer, Preços, Oficina, Prazo e Casais. Capa com um símbolo de linha claro sobre o vinho, todos com o mesmo traço."
+   },
+   {
+    "id": "fixados",
+    "ponto": "Fixados",
+    "status": "refazer",
+    "hoje": "Dia das Mães, foto de catálogo e sorteio encerrado.",
+    "mercado": "O Concorrente A fixa a loja nova. As duas referências fixam processo, prova e preço.",
+    "ideal": "Um apresenta (a bancada), um prova (a história de um casal com autorização) e um tira a objeção (quanto custa)."
+   },
+   {
+    "id": "feed",
+    "ponto": "Primeira dobra do feed",
+    "status": "ajustar",
+    "hoje": "Sete das nove capas são foto de catálogo em fundo branco. Nenhuma mostra gente.",
+    "mercado": "O Concorrente C alterna mão, bancada e peça. É o feed que se reconhece sem ler o nome.",
+    "ideal": "A cada nove capas: três de oficina, três de gente usando, duas de dúvida respondida e uma de peça."
+   }
+  ]
+ },
+ "conteudo": {
+  "titulo": "Quando a bancada aparece, o alcance multiplica por quatro",
+  "texto": "Amostra de 14 Reels dos últimos 90 dias, separados pelo que aparece na tela.",
+  "metrica": "visualizações",
+  "publicacoes": [
+   {
+    "titulo": "Ouro derretendo para virar aliança",
+    "grupo": "Oficina",
+    "tipo": "Crescimento",
+    "formato": "Reels",
+    "valor": 59800,
+    "por_que": "processo raro, começa com fogo na tela",
+    "link": "https://example.com/post-01",
+    "data": "2026-11",
+    "pago": 18600
+   },
+   {
+    "titulo": "Cravando 32 pedras à mão",
+    "grupo": "Oficina",
+    "tipo": "Autoridade",
+    "formato": "Reels",
+    "valor": 24800,
+    "por_que": "detalhe técnico em close",
+    "link": "https://example.com/post-02",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "O anel da avó vira dois",
+    "grupo": "Oficina",
+    "tipo": "Conexão",
+    "formato": "Reels",
+    "valor": 19600,
+    "por_que": "história com transformação",
+    "link": "https://example.com/post-03",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Gravação por dentro da aliança",
+    "grupo": "Oficina",
+    "tipo": "Autoridade",
+    "formato": "Reels",
+    "valor": 12700,
+    "por_que": "segredo que só o casal vê",
+    "link": "https://example.com/post-04",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Erro que quase perdeu a peça",
+    "grupo": "Oficina",
+    "tipo": "Conexão",
+    "formato": "Reels",
+    "valor": 9400,
+    "por_que": "o ourives conta um erro",
+    "link": "https://example.com/post-05",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Do desenho à peça pronta",
+    "grupo": "Oficina",
+    "tipo": "Autoridade",
+    "formato": "Reels",
+    "valor": 6900,
+    "por_que": "antes e depois do desenho",
+    "link": "https://example.com/post-06",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Coleção Primavera, vitrine",
+    "grupo": "Catálogo",
+    "tipo": "Crescimento",
+    "formato": "Reels",
+    "valor": 15500,
+    "por_que": "música em alta, sem história",
+    "link": "https://example.com/post-07",
+    "data": "2026-11",
+    "pago": 9300
+   },
+   {
+    "titulo": "Colar ponto de luz",
+    "grupo": "Catálogo",
+    "tipo": "Crescimento",
+    "formato": "Reels",
+    "valor": 5100,
+    "por_que": "foto animada",
+    "link": "https://example.com/post-08",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Brincos da semana",
+    "grupo": "Catálogo",
+    "tipo": "Crescimento",
+    "formato": "Reels",
+    "valor": 4300,
+    "por_que": "sem gancho",
+    "link": "https://example.com/post-09",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Aliança ou anel solitário?",
+    "grupo": "Falando à câmera",
+    "tipo": "Objeção",
+    "formato": "Reels",
+    "valor": 3900,
+    "por_que": "dúvida real, abertura lenta",
+    "link": "https://example.com/post-10",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Presente até 500 reais",
+    "grupo": "Catálogo",
+    "tipo": "Crescimento",
+    "formato": "Reels",
+    "valor": 3400,
+    "por_que": "lista útil sem preço na tela",
+    "link": "https://example.com/post-11",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Pulseira riviera",
+    "grupo": "Catálogo",
+    "tipo": "Crescimento",
+    "formato": "Reels",
+    "valor": 2600,
+    "por_que": "sem gancho",
+    "link": "https://example.com/post-12",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Feliz Dia da Primavera",
+    "grupo": "Catálogo",
+    "tipo": "Conexão",
+    "formato": "Reels",
+    "valor": 1300,
+    "por_que": "data sem ligação com a marca",
+    "link": "https://example.com/post-13",
+    "data": "2026-11"
+   },
+   {
+    "titulo": "Nossa equipe deseja boa semana",
+    "grupo": "Falando à câmera",
+    "tipo": "Conexão",
+    "formato": "Reels",
+    "valor": 900,
+    "por_que": "sem assunto",
+    "link": "https://example.com/post-14",
+    "data": "2026-11"
+   }
+  ],
+  "leitura": "O público segue a joalheria pelo que acontece na oficina. As peças de catálogo, quase metade da amostra, somam menos visualizações que o vídeo do ouro derretendo.",
+  "destaques": [
+   {
+    "titulo": "Ouro derretendo para virar aliança",
+    "resultado": "41,2 mil visualizações sem contar o anúncio, a melhor da amostra",
+    "texto": "Abre com o maçarico já aceso e só explica no quinto segundo. Os comentários perguntam preço 17 vezes.",
+    "licao": "Repetir a abertura no meio da ação e responder o preço na legenda.",
+    "link": "https://example.com/post-01"
+   },
+   {
+    "titulo": "Aliança ou anel solitário?",
+    "resultado": "3,9 mil visualizações, com 38 salvamentos",
+    "texto": "A dúvida é boa e gera salvamento. O vídeo perde gente porque começa com \"oi, pessoal\" e um plano parado.",
+    "licao": "Gravar a mesma dúvida na bancada, com as duas peças na mão desde o primeiro segundo.",
+    "link": "https://example.com/post-10"
+   }
+  ],
+  "mistura": {
+   "recomendada": {
+    "Conexão": 25,
+    "Objeção": 35,
+    "Autoridade": 25,
+    "Crescimento": 15
+   },
+   "notas": {
+    "Conexão": "Trocar data comemorativa por história de casal.",
+    "Objeção": "Preço, prazo, tamanho do dedo, garantia. É a maior lacuna.",
+    "Autoridade": "A oficina já faz isso bem.",
+    "Crescimento": "Menos catálogo com música em alta."
+   },
+   "leitura": "A marca tem audiência e vende pouco pelo Instagram. Nessa situação, o Framework Orbe põe mais peso em Objeção."
+  },
+  "leitura_pago": "Dois vídeos tiveram verba. Descontado o anúncio, a ordem dos melhores não muda, e a oficina continua na frente."
+ },
+ "mercado": {
+  "titulo": "Na cidade, só duas joalherias fazem a própria peça",
+  "texto": "São cinco concorrentes em Goiânia e duas referências de fora. A leitura cruza perfil, site, anúncios e avaliações.",
+  "negocio": {
+   "como_decide": "Aliança é compra com data. O casal começa a olhar de três a seis meses antes, compara de três a cinco lojas e decide depois de ver peça parecida, preço de partida e prazo. A visita à loja acontece no fim.",
+   "espera": [
+    "Foto real de aliança em mão de gente",
+    "Preço de partida e forma de parcelar",
+    "Prazo, com folga antes da data",
+    "Como medir o dedo de quem mora longe",
+    "Garantia, ajuste e certificado do ouro"
+   ]
+  },
+  "matriz": {
+   "criterios": [
+    "Campo nome com produto e cidade",
+    "Foto de perfil legível em miniatura",
+    "Bio com prazo ou preço",
+    "WhatsApp em um toque",
+    "Destaque de preço",
+    "Fixados que vendem",
+    "Mostra a oficina",
+    "Responde dúvida em conteúdo"
+   ],
+   "linhas": [
+    {
+     "nome": "Joalheria Exemplo",
+     "cliente": true,
+     "valores": [
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "sim",
+      "parcial"
+     ]
+    },
+    {
+     "nome": "Conc. A",
+     "valores": [
+      "sim",
+      "parcial",
+      "nao",
+      "sim",
+      "nao",
+      "nao",
+      "nao",
+      "nao"
+     ]
+    },
+    {
+     "nome": "Conc. B",
+     "valores": [
+      "sim",
+      "sim",
+      "sim",
+      "sim",
+      "nao",
+      "parcial",
+      "nao",
+      "parcial"
+     ]
+    },
+    {
+     "nome": "Conc. C",
+     "valores": [
+      "nao",
+      "sim",
+      "nao",
+      "sim",
+      "nao",
+      "parcial",
+      "sim",
+      "nao"
+     ]
+    },
+    {
+     "nome": "Conc. D",
+     "valores": [
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao"
+     ]
+    },
+    {
+     "nome": "Conc. E",
+     "valores": [
+      "nao",
+      "parcial",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "nao",
+      "?"
+     ]
+    },
+    {
+     "nome": "Ref. 1",
+     "valores": [
+      "sim",
+      "sim",
+      "sim",
+      "sim",
+      "sim",
+      "sim",
+      "sim",
+      "sim"
+     ]
+    },
+    {
+     "nome": "Ref. 2",
+     "valores": [
+      "parcial",
+      "sim",
+      "parcial",
+      "sim",
+      "sim",
+      "sim",
+      "parcial",
+      "sim"
+     ]
+    }
+   ],
+   "leitura": "Destaque de preço está vago na cidade inteira. A oficina, que o cliente já mostra, só é disputada pelo Concorrente C."
+  },
+  "mapa": {
+   "eixo_x": [
+    "Revende",
+    "Faz a peça"
+   ],
+   "eixo_y": [
+    "Preço de entrada",
+    "Preço alto"
+   ],
+   "pontos": [
+    {
+     "nome": "Joalheria Exemplo",
+     "x": 86,
+     "y": 58,
+     "cliente": true
+    },
+    {
+     "nome": "Concorrente A",
+     "x": 12,
+     "y": 74
+    },
+    {
+     "nome": "Concorrente B",
+     "x": 28,
+     "y": 44
+    },
+    {
+     "nome": "Concorrente C",
+     "x": 72,
+     "y": 80
+    },
+    {
+     "nome": "Concorrente D",
+     "x": 16,
+     "y": 22
+    },
+    {
+     "nome": "Concorrente E",
+     "x": 34,
+     "y": 16
+    },
+    {
+     "nome": "Referência 1",
+     "x": 92,
+     "y": 66
+    },
+    {
+     "nome": "Referência 2",
+     "x": 60,
+     "y": 52
+    }
+   ],
+   "leitura": "Faixa média de preço com oficina própria tem um dono só, e ele ainda não conta isso."
+  },
+  "titulo_concorrentes": "O que dá certo e o que não dá certo em cada um",
+  "concorrentes": [
+   {
+    "nome": "Concorrente A",
+    "grupo": "direto",
+    "arroba": "@concorrentea",
+    "seguidores": "31,2 mil seguidores",
+    "preco": "a partir de R$ 890 em revenda",
+    "posicionamento": "Loja grande de shopping que revende três marcas.",
+    "acertos": [
+     {
+      "texto": "Aparece primeiro na busca por aliança na cidade.",
+      "evidencia": "Campo nome: \"Aliança em Goiânia\", busca de 01/12/2026"
+     },
+     {
+      "texto": "Leva ao WhatsApp em um toque.",
+      "evidencia": "Link da bio aberto em 01/12/2026"
+     }
+    ],
+    "erros": [
+     {
+      "texto": "Não responde preço em público, e o cliente reclama.",
+      "evidencia": "6 avaliações do Google citam falta de preço"
+     },
+     {
+      "texto": "Posta catálogo com áudio em alta e fica abaixo do próprio normal.",
+      "evidencia": "8 das 10 últimas peças abaixo de 2 mil visualizações"
+     }
+    ],
+    "trazer": "O campo nome com produto e cidade.",
+    "link": "https://example.com/concorrente-a"
+   },
+   {
+    "nome": "Concorrente B",
+    "grupo": "direto",
+    "arroba": "@concorrenteb",
+    "seguidores": "18,9 mil seguidores",
+    "preco": "a partir de R$ 1.200",
+    "posicionamento": "Aliança pronta com entrega rápida.",
+    "acertos": [
+     {
+      "texto": "Vende o prazo em todo lugar: bio, fixado e anúncio.",
+      "evidencia": "Anúncio \"pronta em 10 dias\" no ar há 7 meses"
+     },
+     {
+      "texto": "Bio objetiva, com prazo e parcelamento.",
+      "evidencia": "Bio lida em 01/12/2026"
+     }
+    ],
+    "erros": [
+     {
+      "texto": "Todas as peças parecem iguais.",
+      "evidencia": "Nove capas do feed com o mesmo fundo e ângulo"
+     }
+    ],
+    "trazer": "Tratar prazo como argumento principal, e não como detalhe da conversa.",
+    "link": "https://example.com/concorrente-b"
+   },
+   {
+    "nome": "Concorrente C",
+    "grupo": "direto",
+    "arroba": "@concorrentec",
+    "seguidores": "11,3 mil seguidores",
+    "preco": "a partir de R$ 3.500",
+    "posicionamento": "Ateliê autoral, mais caro, com peça de assinatura.",
+    "acertos": [
+     {
+      "texto": "Feed com mão, bancada e peça, reconhecível sem o nome.",
+      "evidencia": "Nove primeiras capas"
+     },
+     {
+      "texto": "A ourives aparece e assina a peça.",
+      "evidencia": "4 dos 10 últimos vídeos"
+     }
+    ],
+    "erros": [
+     {
+      "texto": "Não explica como encomendar.",
+      "evidencia": "Nenhum destaque ou fixado sobre processo"
+     },
+     {
+      "texto": "Some por semanas.",
+      "evidencia": "19 dias sem publicar em novembro"
+     }
+    ],
+    "trazer": "Rosto e nome de quem faz a peça.",
+    "link": "https://example.com/concorrente-c"
+   },
+   {
+    "nome": "Concorrente D",
+    "grupo": "direto",
+    "arroba": "@concorrented",
+    "seguidores": "6,1 mil seguidores",
+    "preco": "não informa",
+    "posicionamento": "Loja de bairro com conserto e relojoaria.",
+    "acertos": [
+     {
+      "texto": "Mostra conserto de joia antiga, que gera comentário.",
+      "evidencia": "Vídeo de restauro com 4 vezes a mediana da conta"
+     },
+     {
+      "texto": "Atende no sábado e avisa toda semana.",
+      "evidencia": "Stories salvos"
+     }
+    ],
+    "erros": [
+     {
+      "texto": "O nome de usuário não é encontrado na busca.",
+      "evidencia": "Dois sublinhados no @"
+     }
+    ],
+    "trazer": "O restauro como porta de entrada para a peça nova.",
+    "link": "https://example.com/concorrente-d"
+   },
+   {
+    "nome": "Concorrente E",
+    "grupo": "indireto",
+    "arroba": "@concorrentee",
+    "seguidores": "2,7 mil seguidores",
+    "preco": "a partir de R$ 180 em prata",
+    "posicionamento": "Semijoia e prata para presente.",
+    "acertos": [
+     {
+      "texto": "Lista de presente por faixa de preço.",
+      "evidencia": "Carrossel com 210 salvamentos"
+     },
+     {
+      "texto": "Responde comentário no mesmo dia.",
+      "evidencia": "Últimas 10 publicações"
+     }
+    ],
+    "erros": [
+     {
+      "texto": "Mistura promoção e peça fina no mesmo feed.",
+      "evidencia": "Nove primeiras capas"
+     }
+    ],
+    "trazer": "Organizar por faixa de preço no fim do ano.",
+    "link": "https://example.com/concorrente-e"
+   },
+   {
+    "nome": "Referência 1",
+    "grupo": "referencia",
+    "arroba": "@referencia1",
+    "seguidores": "212 mil seguidores",
+    "preco": "a partir de R$ 2.400",
+    "posicionamento": "Ateliê de São Paulo que vende aliança para o Brasil todo.",
+    "acertos": [
+     {
+      "texto": "Destaques na ordem da compra, com preço e prazo.",
+      "evidencia": "Seis destaques lidos em 02/12/2026"
+     },
+     {
+      "texto": "Manda medidor de dedo pelo correio.",
+      "evidencia": "Fixado 2, com 1,9 milhão de visualizações"
+     }
+    ],
+    "erros": [
+     {
+      "texto": "O atendimento demora e isso aparece nos comentários.",
+      "evidencia": "11 comentários na última peça"
+     }
+    ],
+    "trazer": "O kit de medida, que resolve a venda à distância.",
+    "link": "https://example.com/referencia-1"
+   },
+   {
+    "nome": "Referência 2",
+    "grupo": "referencia",
+    "arroba": "@referencia2",
+    "seguidores": "98 mil seguidores",
+    "preco": "a partir de R$ 1.700",
+    "posicionamento": "Marca do Sul que ensina a escolher aliança.",
+    "acertos": [
+     {
+      "texto": "Carrossel de comparação é salvo e enviado.",
+      "evidencia": "Três das cinco melhores peças do ano"
+     },
+     {
+      "texto": "Garantia escrita no perfil.",
+      "evidencia": "Destaque \"Garantia\""
+     }
+    ],
+    "erros": [
+     {
+      "texto": "Pouca gente nas fotos.",
+      "evidencia": "Nove primeiras capas só com peça"
+     }
+    ],
+    "trazer": "A comparação lado a lado, feita na bancada.",
+    "link": "https://example.com/referencia-2"
+   }
+  ]
+ },
+ "de_fora": {
+  "titulo": "Cinco peças que passaram muito do normal de outros perfis",
+  "texto": "O critério é o desvio dentro do próprio perfil: quantas vezes a peça passou da mediana da conta que publicou. Aproveitamos a estrutura. O assunto, a fala e a imagem são do cliente.",
+  "pecas": [
+   {
+    "titulo": "Testei a aliança que comprei na internet",
+    "conta": "Referência 1",
+    "resultado": "1,2 milhão de visualizações, 9 vezes a mediana da conta",
+    "formato": "Reels de 48 segundos",
+    "por_que_funciona": "Começa com o risco (\"comprei como 18k\") e segura o resultado até o fim. Quem está para comprar envia para o par.",
+    "versao_do_cliente": "O ourives testa três peças compradas pela equipe. A do ateliê entra por último, com o mesmo teste.",
+    "link": "https://example.com/fora-1"
+   },
+   {
+    "titulo": "Meça o dedo do jeito certo",
+    "conta": "Referência 2",
+    "resultado": "14 mil salvamentos, 6 vezes a mediana da conta",
+    "formato": "Carrossel de 7 telas",
+    "por_que_funciona": "Resolve um problema prático e tem uma surpresa logo na capa.",
+    "versao_do_cliente": "Mesma estrutura, com a régua de papel da oficina e a foto do medidor que vai pelo correio.",
+    "link": "https://example.com/fora-2"
+   },
+   {
+    "titulo": "Restauro do broche da bisavó",
+    "conta": "Concorrente D",
+    "resultado": "4 vezes a mediana da conta",
+    "formato": "Reels de 35 segundos",
+    "por_que_funciona": "Transformação visível com história de família em uma frase.",
+    "versao_do_cliente": "O anel da avó que virou duas alianças, com o casal contando na voz deles.",
+    "link": "https://example.com/fora-3"
+   },
+   {
+    "titulo": "Três anéis, três preços",
+    "conta": "Ateliê de outra cidade",
+    "resultado": "5 vezes a mediana da conta",
+    "formato": "Reels de 28 segundos",
+    "por_que_funciona": "Põe preço na tela no primeiro segundo e explica a diferença com a peça na mão.",
+    "versao_do_cliente": "4, 5 e 7 gramas lado a lado, com o preço de partida de cada uma.",
+    "link": "https://example.com/fora-4"
+   },
+   {
+    "titulo": "O que eu recuso fazer",
+    "conta": "Marceneiro, nicho vizinho",
+    "resultado": "11 vezes a mediana da conta",
+    "formato": "Reels falado, na oficina",
+    "por_que_funciona": "Opinião de ofício gera concordância e discussão. A pessoa mostra critério.",
+    "versao_do_cliente": "\"Três alianças que eu não faço, mesmo se o cliente pedir\", com o motivo técnico.",
+    "link": "https://example.com/fora-5"
+   }
+  ],
+  "leitura": "O padrão das cinco é o mesmo: a peça começa no meio de uma ação e entrega um número ou um segredo de ofício.",
+  "evitar": [
+   "Sorteio com \"marque três amigos\". Traz seguidor que não compra e polui a base.",
+   "Áudio em alta com foto de catálogo. O Concorrente A faz toda semana e fica abaixo do próprio normal."
+  ]
+ },
+ "anuncios": {
+  "titulo": "Dois concorrentes anunciam o ano todo",
+  "texto": "Anúncio que fica meses no ar é indício de resultado, e não prova.",
+  "itens": [
+   {
+    "anunciante": "Concorrente A",
+    "ativos": 22,
+    "mais_antigo": "há 4 meses",
+    "mensagem": "Parcelamento em 12 vezes",
+    "leitura": "Vende condição, sem falar da peça"
+   },
+   {
+    "anunciante": "Concorrente B",
+    "ativos": 9,
+    "mais_antigo": "há 7 meses",
+    "mensagem": "Aliança pronta em 10 dias",
+    "leitura": "O prazo é o argumento que ele mantém no ar"
+   },
+   {
+    "anunciante": "Concorrente C",
+    "ativos": 3,
+    "mais_antigo": "há 12 dias",
+    "mensagem": "Coleção de fim de ano",
+    "leitura": "Campanha de data"
+   },
+   {
+    "anunciante": "Joalheria Exemplo",
+    "ativos": 1,
+    "mais_antigo": "há 5 dias",
+    "mensagem": "Publicação impulsionada",
+    "leitura": "Sem campanha de mensagem",
+    "cliente": true
+   }
+  ],
+  "leitura": "Ninguém anuncia a peça sendo feita, que é o conteúdo com mais visualização do cliente.",
+  "fonte": "Biblioteca de Anúncios da Meta, Brasil, anúncios ativos, 02/12/2026.",
+  "desempenho": [
+   {
+    "titulo": "Custo por conversa iniciada, em R$ (quanto menor, melhor)",
+    "unidade": "reais por conversa",
+    "itens": [
+     {
+      "nome": "Ouro derretendo (61 conversas)",
+      "valor": 4.1,
+      "texto": "R$ 4,10",
+      "forte": true,
+      "nota": "R$ 250 gastos"
+     },
+     {
+      "nome": "Coleção Primavera (12)",
+      "valor": 12.5,
+      "texto": "R$ 12,50",
+      "nota": "R$ 150 gastos"
+     }
+    ],
+    "leitura": "O vídeo da oficina custa um terço do vídeo de catálogo por conversa. A verba deveria estar nele."
+   }
+  ]
+ },
+ "voz": {
+  "titulo": "O medo é o prazo, e o encanto é ver a peça nascer",
+  "texto": "Leitura de 60 avaliações do Google, do cliente e de três concorrentes, e dos comentários da amostra.",
+  "temas": [
+   {
+    "tema": "Motivo da escolha",
+    "frase": "\"Acompanhei cada etapa por foto\"",
+    "onde": "Avaliações do cliente, 9 menções",
+    "uso": "Virar promessa: você recebe foto da sua aliança em cada etapa."
+   },
+   {
+    "tema": "Medo antes de comprar",
+    "frase": "\"Será que fica pronta a tempo?\"",
+    "onde": "Comentários e avaliações de concorrentes, 14 menções",
+    "uso": "Prazo na bio, no fixado e na primeira mensagem."
+   },
+   {
+    "tema": "Frustração com o mercado",
+    "frase": "\"Chamei e nunca passaram o preço\"",
+    "onde": "Avaliações do Concorrente A, 6 menções",
+    "uso": "Preço de partida público, com o que muda o valor."
+   },
+   {
+    "tema": "Palavras que usam",
+    "frase": "\"aliança que não machuca\"",
+    "onde": "Comentários, 5 menções",
+    "uso": "Título de vídeo e página sobre anatomia da aliança."
+   }
+  ]
+ },
+ "funil": {
+  "titulo": "O interesse chega e fica sem resposta",
+  "texto": "O caminho do casal, da primeira visualização até o pedido.",
+  "etapas": [
+   {
+    "nome": "Descoberta",
+    "gravidade": 1,
+    "funciona": "Vídeo de oficina alcança quem ainda não segue.",
+    "vaza": "Metade da amostra é catálogo e não sai da base."
+   },
+   {
+    "nome": "Visita ao perfil",
+    "gravidade": 3,
+    "vaza": "4.180 visitas viram 96 toques no link. A bio não diz que é sob medida.",
+    "conserto": "Bio, nome e fixados novos nesta semana."
+   },
+   {
+    "nome": "Conversa",
+    "gravidade": 2,
+    "funciona": "O atendimento responde em até 20 minutos no horário comercial.",
+    "vaza": "A pergunta de preço volta como \"depende\".",
+    "conserto": "Tabela de partida por gramas e mensagem com três faixas."
+   },
+   {
+    "nome": "Pedido",
+    "gravidade": 1,
+    "funciona": "Quem visita a oficina fecha na maior parte das vezes, segundo o cliente."
+   }
+  ]
+ },
+ "sintese": {
+  "titulo": "O que não mexer e o que corrigir primeiro",
+  "manter": [
+   "O nome de usuário e a frequência de três publicações por semana.",
+   "Os vídeos de oficina, no tom que o ourives já usa.",
+   "A resposta rápida no WhatsApp."
+  ],
+  "corrigir": [
+   {
+    "texto": "Reescrever nome e bio com produto, prazo e preço de partida.",
+    "impacto": "alto",
+    "esforco": "baixo"
+   },
+   {
+    "texto": "Trocar os três fixados.",
+    "impacto": "alto",
+    "esforco": "médio"
+   },
+   {
+    "texto": "Levar o link direto ao WhatsApp com mensagem pronta.",
+    "impacto": "alto",
+    "esforco": "baixo"
+   },
+   {
+    "texto": "Criar os cinco destaques com capa nova.",
+    "impacto": "médio",
+    "esforco": "médio"
+   },
+   {
+    "texto": "Trocar metade do catálogo por peças de dúvida gravadas na bancada.",
+    "impacto": "alto",
+    "esforco": "alto"
+   }
+  ]
+ },
+ "ideias": {
+  "titulo": "Seis peças para a primeira gravação",
+  "texto": "Cada uma nasce de algo que já deu certo, no perfil do cliente ou fora dele.",
+  "pecas": [
+   {
+    "titulo": "Quanto custa uma aliança de ouro",
+    "tipo": "Objeção",
+    "formato": "Reels, bancada",
+    "gancho": "\"Esta tem 4 gramas e esta tem 7. A diferença no preço está aqui.\"",
+    "origem": "17 perguntas de preço no vídeo do ouro"
+   },
+   {
+    "titulo": "O anel que virou dois",
+    "tipo": "Conexão",
+    "formato": "Reels, história",
+    "gancho": "\"Ela chegou com o anel da avó e pediu para eu cortar no meio.\"",
+    "origem": "Terceira melhor peça do perfil"
+   },
+   {
+    "titulo": "Vinte dias em trinta segundos",
+    "tipo": "Objeção",
+    "formato": "Reels, acelerado",
+    "gancho": "\"Dia 1. O casal ainda não sabe a largura.\"",
+    "origem": "Medo do prazo nas avaliações"
+   },
+   {
+    "titulo": "Como medir o dedo em casa",
+    "tipo": "Objeção",
+    "formato": "Carrossel",
+    "gancho": "Capa: \"Meça à noite, nunca de manhã\"",
+    "origem": "Peça de fora, 6 vezes a mediana"
+   },
+   {
+    "titulo": "O teste do ouro falso",
+    "tipo": "Autoridade",
+    "formato": "Reels, bancada",
+    "gancho": "\"Comprei esta como 18k. Vamos ver.\"",
+    "origem": "Peça de fora, 9 vezes a mediana"
+   },
+   {
+    "titulo": "Anatomia da aliança que não machuca",
+    "tipo": "Autoridade",
+    "formato": "Carrossel",
+    "gancho": "Capa: \"Se marca o dedo, o problema é a borda\"",
+    "origem": "Palavra usada nos comentários"
+   }
+  ]
+ },
+ "plano_titulo": "Os próximos 90 dias",
+ "plano": [
+  {
+   "periodo": "0 a 30 dias",
+   "nome": "Arrumar a porta de entrada",
+   "itens": [
+    {
+     "titulo": "Vitrine nova.",
+     "texto": "Nome, bio, foto, link, cinco destaques e três fixados.",
+     "dono": "Orbe aplica, cliente aprova"
+    },
+    {
+     "titulo": "Preço de partida.",
+     "texto": "Definir três faixas e o que muda o valor.",
+     "dono": "Cliente"
+    },
+    {
+     "titulo": "Primeira gravação.",
+     "texto": "As seis peças da lista, em uma manhã na oficina.",
+     "dono": "Orbe e cliente"
+    }
+   ],
+   "marco": "Toques no link de 96 para 200 por mês."
+  },
+  {
+   "periodo": "30 a 60 dias",
+   "nome": "Responder e provar",
+   "itens": [
+    {
+     "titulo": "Série \"Dia 1 ao dia 20\".",
+     "texto": "Um casal por quinzena, com autorização."
+    },
+    {
+     "titulo": "Campanha de mensagem.",
+     "texto": "O vídeo do ouro com preço de partida, verba de teste combinada."
+    },
+    {
+     "titulo": "Teste de abertura.",
+     "texto": "Ação na tela contra pergunta na tela, três peças de cada."
+    }
+   ],
+   "marco": "8 pedidos de aliança no mês."
+  },
+  {
+   "periodo": "60 a 90 dias",
+   "nome": "Repetir o que vendeu",
+   "itens": [
+    {
+     "titulo": "Calendário fixo.",
+     "texto": "Três peças por semana na mistura recomendada."
+    },
+    {
+     "titulo": "Página de aliança sob medida.",
+     "texto": "Uma página para busca e para resposta de IA."
+    },
+    {
+     "titulo": "Relatório.",
+     "texto": "Pedidos por origem contra a linha de base."
+    }
+   ],
+   "marco": "12 pedidos de aliança no mês."
+  }
+ ],
+ "metodo": {
+  "coleta": "Exemplo fictício, escrito para mostrar o nível de detalhe esperado. Nomes, números e links não correspondem a empresas reais.",
+  "fontes": [
+   {
+    "nome": "Perfil do cliente, 14 Reels de 90 dias",
+    "data": "01/12/2026"
+   },
+   {
+    "nome": "Cinco perfis da cidade e duas referências",
+    "data": "01 e 02/12/2026"
+   },
+   {
+    "nome": "Biblioteca de Anúncios da Meta",
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "60 avaliações do Google",
+    "data": "02/12/2026"
+   },
+   {
+    "nome": "Insights enviados pelo cliente",
+    "data": "30/11/2026"
+   }
+  ],
+  "nao_verificado": [
+   "Quanto de cada vídeo foi impulsionado.",
+   "Prazo e preço de partida, que o cliente precisa confirmar."
+  ]
+ }
+}

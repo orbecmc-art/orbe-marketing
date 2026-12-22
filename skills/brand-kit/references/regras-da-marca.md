@@ -1,6 +1,6 @@
 # Regras da marca: o arquivo `brandkit-<cliente>.md`
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: baixa
+> Verificado em 22/12/2026 · v1.1 · volatilidade: baixa
 
 É o arquivo que deixa a marca regrada dentro do projeto do cliente. Quem lê é a equipe e, principalmente, as outras skills: `design-documentos` tira dele os tokens, `criar-conteudo` e `copy` tiram a voz, `criativos-anuncio` tira o que pode e o que não pode aparecer. Por isso ele é curto, imperativo e sem adjetivo de apresentação. Frase de manual.
 
@@ -18,7 +18,7 @@ Três regras do arquivo:
 | Essência | Briefing, site, bio, fala do dono na reunião | Escrever posicionamento que o cliente nunca disse |
 | Voz e escrita | `voz-e-escrita.md`, sobre legendas e textos reais do cliente | Lista de adjetivos sem frase de exemplo |
 | Logo | Saída de `scripts/inventario_marca.py`, conferida no olho | Listar versão que não existe na pasta |
-| Cores | Manual ou SVG. Sem eles, cor medida, marcada como medida | HEX de memória. Pantone ou CMYK inventado |
+| Cores | Manual ou SVG. Sem eles, cor medida e confirmada em caixa pelo responsável da conta | HEX de memória. Pantone ou CMYK inventado |
 | Papéis da cor | Tabela de contraste do script | Cor de marca em texto pequeno sem contraste |
 | Tipografia | Manual, arquivo de fonte, inspeção do site | Nomear fonte "parecida" como se fosse a oficial |
 | Imagem | Fotos aprovadas e feed atual | Regra genérica que serve para qualquer marca |
@@ -54,6 +54,7 @@ Fonte única da identidade de <Cliente> neste projeto. Não improvisar cor, font
 | <manual, pasta de logos, site, perfil> | <data> | <oficial, desatualizado, parcial> |
 
 Em conflito, vale: <o que vence>.
+Cores principais: <confirmadas por quem e quando, ou [SUPOSIÇÃO: medidas, sem confirmação]>.
 Decisões de identidade aprovadas: <quem, quando, o quê> ou "nenhuma mudança aprovada".
 
 ## 2. Essência
