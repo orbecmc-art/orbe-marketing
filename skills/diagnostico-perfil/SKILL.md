@@ -1,14 +1,16 @@
 ---
 name: diagnostico-perfil
-description: "Diagnóstico e otimização da vitrine do cliente, o Pilar 1 do Framework Orbe. Use quando pedirem para auditar ou analisar um perfil do Instagram, revisar bio, nome, foto, destaques, fixados, link da bio ou feed, avaliar o Perfil da Empresa no Google, registrar a linha de base de um cliente novo ou entender por que o perfil recebe visita e não converte. Também atende 'analisa esse perfil', 'o que melhorar no Instagram', 'auditoria de perfil' e /diagnostico-perfil."
+description: "Revisão rápida da vitrine do cliente, o Pilar 1 do Framework Orbe. Use quando pedirem para revisar bio, nome, foto, destaques, fixados, link da bio ou feed, avaliar o Perfil da Empresa no Google, conferir se as correções da auditoria foram aplicadas, atualizar a linha de base ou entender por que o perfil recebe visita e não converte. Também atende 'o que melhorar na bio', 'revisa meu perfil' e /diagnostico-perfil. Para auditoria de entrada ou material de apresentação, com concorrentes, melhores posts, gráficos e a marca do cliente em HTML, use auditoria-cliente."
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Diagnóstico de perfil
 
-Antes de produzir conteúdo, arrume o que o visitante vê quando chega. Conteúdo bom jogado em vitrine ruim perde o cliente na porta. Este é o Pilar 1 do Framework Orbe e a primeira tarefa de todo cliente novo.
+Antes de produzir conteúdo, arrume o que o visitante vê quando chega. Conteúdo bom jogado em vitrine ruim perde o cliente na porta. Este é o Pilar 1 do Framework Orbe.
+
+**Esta skill ou a `auditoria-cliente`?** Cliente novo, reunião de apresentação ou pedido de "auditoria": `auditoria-cliente`, que olha também o mercado, os concorrentes e as melhores peças, e entrega em HTML. Ponto específico do perfil, conferência depois da correção ou resposta rápida para a equipe: esta aqui. Na dúvida, faça a auditoria.
 
 Leia antes: `../metodo-orbe/SKILL.md` e o briefing do cliente. Para o estado atual das plataformas, `../metodo-orbe/references/estado-do-mercado.md`.
 
@@ -76,6 +78,8 @@ Registre os números de hoje para comparar em 30 e 90 dias. Só o que existe no 
 Taxa que interessa: visitas ao perfil que viram toque no link. Se muita gente visita e pouca toca, o problema é a vitrine. Se pouca gente visita, o problema é o conteúdo ou a distribuição.
 
 ## Entrega
+
+Resposta para a equipe sai no chat, no formato abaixo. Se o material vai para o cliente, monte pela `auditoria-cliente` com o alcance "só a vitrine", que traz o perfil de hoje ao lado do ideal, em HTML. Os critérios do perfil ideal, com exemplo de capa de destaque e de fixado, estão em `../auditoria-cliente/references/vitrine-ideal.md`.
 
 ```markdown
 # Diagnóstico de perfil · <CLIENTE> · <data>

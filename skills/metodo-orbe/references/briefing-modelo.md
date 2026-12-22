@@ -1,6 +1,6 @@
 # Briefing do cliente (modelo)
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: baixa
+> Verificado em 22/12/2026 · v1.1 · volatilidade: baixa
 
 O briefing é o arquivo que todo projeto de cliente tem no conhecimento do projeto. Todas as skills leem dele antes de trabalhar. Quem preenche é a skill `novo-cliente`, a partir das respostas da equipe. Quem atualiza é qualquer skill que descobrir um fato novo, sempre com data.
 
@@ -62,7 +62,7 @@ Atualizado em: <DD/MM/AAAA> · Responsável na Orbe: <nome>
 - O que já deu errado:
 
 ## 7. Objetivo e medida
-- Objetivo dos próximos 90 dias, com número:
+- O que o cliente disse que quer, com número (o objetivo que rege o trabalho fica na `engine-<cliente>.md`):
 - Como vamos medir: <agendamentos, vendas, leads qualificados, faturamento>
 - Número de partida (linha de base) e data:
 - Verba de mídia aprovada:

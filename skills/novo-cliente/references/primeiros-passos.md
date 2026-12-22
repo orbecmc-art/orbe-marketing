@@ -1,6 +1,6 @@
 # Primeiros passos com o cliente
 
-> Verificado em 07/12/2026 · v1.1 · volatilidade: baixa
+> Verificado em 22/12/2026 · v1.2 · volatilidade: baixa
 
 Plano dos primeiros 30 dias. Ele é montado em três camadas, nesta ordem:
 
@@ -11,6 +11,8 @@ Plano dos primeiros 30 dias. Ele é montado em três camadas, nesta ordem:
 Se a auditoria de entrada foi feita, cada achado de prioridade alta vira um item da semana 1 ou 2, no módulo da frente dele, e o item de auditoria sai do plano. Se não foi feita, a auditoria é o primeiro trabalho da semana 1. Adapte prazos ao que foi contratado e marque o que depende do cliente.
 
 ## Formato de entrega
+
+O cliente recebe em HTML com a marca dele, montado pela `design-documentos` (`../../metodo-orbe/references/formatos-de-entrega.md`). A estrutura abaixo é o conteúdo. "Fora do escopo, vale conversar", pauta do kickoff e perguntas em aberto ficam com a equipe e não entram na versão do cliente.
 
 ```markdown
 # Primeiros passos · <CLIENTE>
@@ -48,12 +50,12 @@ Entra em todo plano, na semana 1.
 | # | O que | Skill |
 |---|---|---|
 | 1 | Reunião de kickoff e pedido de acessos | (pauta abaixo) |
-| 2 | Completar o briefing e o brand kit (regras da marca) com o que saiu do kickoff e com os arquivos recebidos | `novo-cliente` + `brand-kit` |
-| 3 | Auditoria da vitrine e das frentes contratadas. Se já foi feita na entrada, este item vira "aplicar as correções de prioridade alta" | `diagnostico-perfil` e a skill de cada frente |
-| 4 | Registrar a linha de base: os números de hoje da métrica combinada | `diagnostico-perfil` |
+| 2 | Completar o briefing, o brandkit e a engine com o que saiu do kickoff e com os arquivos recebidos. Confirmar com o cliente o objetivo e as cores | `novo-cliente` + `brand-kit` |
+| 3 | Auditoria completa, em HTML com a marca do cliente. Se já foi feita na entrada, este item vira "apresentar e aplicar as correções de prioridade alta" | `auditoria-cliente` e a skill de cada frente |
+| 4 | Registrar a linha de base: os números de hoje da métrica combinada, na engine | `auditoria-cliente` |
 | 5 | Conferência de conformidade, se o nicho for regulado | `metodo-orbe` (`nichos-regulados.md`) |
 
-No fim do mês, todo plano fecha com o relatório de 30 dias em PDF: o que foi feito, números contra a linha de base e os próximos 30 dias (`design-documentos`).
+No fim do mês, todo plano fecha com o relatório de 30 dias, em HTML com a marca do cliente e em PDF se ele quiser arquivar: o que foi feito, números contra a linha de base e os próximos 30 dias (`design-documentos`).
 
 ## Módulos por serviço contratado
 

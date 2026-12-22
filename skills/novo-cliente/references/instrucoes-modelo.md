@@ -1,13 +1,13 @@
 # Modelos de instruções do projeto
 
-> Verificado em 07/12/2026 · v1.0 · volatilidade: baixa (muda quando a Orbe mudar o padrão dos projetos)
+> Verificado em 22/12/2026 · v1.1 · volatilidade: baixa (muda quando a Orbe mudar o padrão dos projetos)
 
 O texto abaixo é o padrão que a Orbe usa nos projetos de cliente no claude.ai, levantado em 07/12/2026 a partir das instruções de 16 projetos da conta. A estrutura é fixa. O que muda de cliente para cliente são as variáveis entre `<...>` e os blocos opcionais.
 
 Duas mudanças em relação ao texto original, as duas pequenas:
 
 1. A numeração das seções foi corrigida para 1, 2, 3 (no original pula do 2 para o 4).
-2. Entraram três blocos opcionais: de plugin, de brand kit e de nicho regulado. Sem eles, o texto fica idêntico ao padrão atual.
+2. Entraram quatro blocos opcionais: de plugin, de engine, de brand kit e de nicho regulado. Sem eles, o texto fica idêntico ao padrão atual.
 
 ## Variáveis
 
@@ -113,6 +113,20 @@ FERRAMENTAS DA ORBE:
 - Use as skills do plugin orbe-marketing: comece por metodo-orbe quando não souber qual usar.
 - Meta Ads é com o plugin meta-ads-orbe. Vídeo é com o plugin orbe-video.
 - PDF, proposta, relatório e apresentação seguem a skill design-documentos.
+- Auditoria é com a skill auditoria-cliente.
+```
+
+### Bloco de engine (sempre que o projeto tiver o arquivo de engine)
+
+```text
+ENGINE:
+- Antes de qualquer tarefa, leia o arquivo de engine deste projeto: objetivo, estratégia, achados da auditoria, decisões e o que não fazer.
+- Toda entrega serve ao objetivo que está lá. Se o pedido for contra ele, avise em duas linhas e entregue mesmo assim.
+- O objetivo só muda com a decisão do responsável da conta. Decisão nova entra no registro, com data e nome.
+
+FORMATO DE ENTREGA:
+- O que o cliente ou a equipe vai ver sai em HTML com a marca do cliente, em um arquivo só, com gráfico quando houver comparação. PDF quando for pedido.
+- Arquivo .md só para engine, briefing e brandkit.
 ```
 
 ### Bloco de brand kit (sempre que o projeto tiver o arquivo de brandkit)
@@ -238,6 +252,7 @@ Profissional, executivo, direto, focado em resultado tangível.
 - O pronome combina com o tipo de cliente?
 - A abrangência está entre parênteses e fala a sede?
 - Cliente regulado tem o bloco do conselho certo?
+- O bloco de engine entrou, já que o projeto recebe a `engine-<cliente>.md`?
 - O bloco de brand kit entrou, já que o projeto recebe o `brandkit-<cliente>.md`?
 - Não sobrou nenhum `<...>` no texto?
 - Nenhum dado sensível do cliente entrou nas instruções?

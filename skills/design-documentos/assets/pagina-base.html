@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primeiros 30 dias | Cliente Exemplo</title>
+<!--
+  PÁGINA-BASE · orbe-marketing · skill design-documentos
+  Esqueleto para o que se apresenta na tela: plano, estratégia, calendário, relatório.
+  1. Troque os tokens em :root pelo brandkit do cliente (cores, fontes, logo).
+  2. Troque o conteúdo. Apague os componentes que não usar.
+  3. Gere o arquivo de entrega: scripts/arquivo_unico.py pagina.html -o plano-cliente.html
+  O conteúdo abaixo é de exemplo e fictício. Nunca entregue com ele.
+-->
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("__FONTES__/BricolageGrotesque-Bold.ttf");font-weight:700}
+@font-face{font-family:"Instrument Sans";src:url("__FONTES__/InstrumentSans-Regular.ttf");font-weight:400}
+@font-face{font-family:"Instrument Sans";src:url("__FONTES__/InstrumentSans-Bold.ttf");font-weight:700}
+
+/* ---------- Tokens: troque pelo brandkit ---------- */
+:root{
+  --papel:#FFFFFF;
+  --tinta:#15202B;        /* texto */
+  --tinta-suave:#55606E;  /* apoio, 4,5:1 sobre o papel */
+  --linha:#D5DBE3;
+  --fundo-suave:#F1F4F7;
+  --marca:#0B5D5E;        /* capa, barra em destaque */
+  --sobre-marca:#FFFFFF;  /* texto sobre a marca, 4,5:1 */
+  --neutro:#A9B3BE;       /* barras de comparação */
+  --alerta:#B42318;       /* só para queda ou risco */
+  --fonte-titulo:"Bricolage Grotesque",sans-serif;
+  --fonte-texto:"Instrument Sans",sans-serif;
+  --raio:4px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.6 var(--fonte-texto);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-family:var(--fonte-titulo);font-weight:700;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,76px);max-width:16ch}
+h2{font-size:clamp(28px,3.6vw,44px);max-width:24ch}
+h3{font-size:19px;line-height:1.35}
+p{max-width:68ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--marca);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 32px}
+.suave{color:var(--tinta-suave)}
+.nota{font-size:14px;color:var(--tinta-suave);margin-top:16px}
+
+/* capa: o objetivo em uma frase */
+.capa{background:var(--marca);color:var(--sobre-marca);padding:36px 0 64px}
+.capa .topo{display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:15px}
+.capa .topo img{height:44px;max-width:220px;object-fit:contain}
+.capa h1{margin-top:96px}
+.capa p{font-size:20px;margin-top:28px}
+
+section{padding:88px 0 0}
+section:last-of-type{padding-bottom:96px}
+section>.w>p:first-of-type{margin-top:18px}
+.bloco{margin-top:40px}
+
+/* números com comparação */
+.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:32px;border-top:1px solid var(--linha);padding-top:24px}
+.numeros strong{display:block;font-size:36px;line-height:1.1}
+.numeros span{display:block;font-size:15px;color:var(--tinta-suave);margin-top:8px}
+.queda{color:var(--alerta)}
+
+/* linha do tempo: a sequência é real, então a ordem aparece */
+.etapas{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.etapas>li{border-top:3px solid var(--marca);padding-top:18px}
+.etapas h3{margin-bottom:12px}
+.etapas li li{padding:10px 0;border-top:1px solid var(--linha);font-size:16px}
+
+/* barras: --v é o valor sobre o maior da lista, de 0 a 1 */
+.barras li{display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:20px;align-items:center;padding:6px 0;font-size:15px}
+.barras i{display:flex;align-items:center;font-style:normal;white-space:nowrap}
+.barras i::before{content:"";height:18px;width:calc(var(--v)*(100% - 96px));background:var(--neutro);border-radius:0 4px 4px 0;margin-right:10px}
+.barras .forte{font-weight:700}
+.barras .forte i::before{background:var(--marca)}
+
+.rolar{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px;min-width:560px}
+th,td{text-align:left;vertical-align:top;padding:14px 20px 14px 0;border-top:1px solid var(--linha)}
+thead th{border-top:0;font-size:15px;color:var(--tinta-suave)}
+
+.decisao{background:var(--fundo-suave);border-radius:var(--raio);padding:28px 32px}
+.decisao p{font-size:20px;margin-top:8px}
+
+@media (max-width:760px){
+  .w{padding:0 20px}
+  .capa h1{margin-top:64px}
+  section{padding-top:64px}
+  .etapas{grid-template-columns:1fr;gap:32px}
+  .barras li{grid-template-columns:1fr;gap:4px;padding:8px 0}
+}
+@media print{.capa,.barras i::before{print-color-adjust:exact;-webkit-print-color-adjust:exact}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="capa"><div class="w">
+  <div class="topo"><strong>Cliente Exemplo</strong><span>Dezembro de 2026, por Orbe</span></div>
+  <h1>Trinta dias para encher a agenda de terça e quarta</h1>
+  <p>Os outros dias já lotam. O plano arruma o perfil, responde às três dúvidas que travam a marcação e põe verba só nesses dois dias.</p>
+</div></header>
+
+<main>
+<section><div class="w">
+  <h2>De onde partimos</h2>
+  <p class="suave">Números de novembro de 2026, enviados pela recepção.</p>
+  <div class="numeros bloco">
+    <div><strong>38</strong><span>agendamentos por semana. Cabem 60</span></div>
+    <div><strong>9 em 10</strong><span>horários vagos caem na terça e na quarta</span></div>
+    <div><strong class="queda">47 min</strong><span>até a primeira resposta no WhatsApp</span></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>O que acontece em cada semana</h2>
+  <ol class="etapas bloco">
+    <li><h3>Semana 1: arrumar</h3><ul><li>Bio e três fixados novos</li><li>Mensagem de primeira resposta</li></ul></li>
+    <li><h3>Semana 2: decidir</h3><ul><li>Oito temas escolhidos com a equipe</li><li>Roteiros aprovados</li></ul></li>
+    <li><h3>Semanas 3 e 4: testar</h3><ul><li>Primeira gravação, com seis vídeos</li><li>Anúncio para terça e quarta</li></ul></li>
+  </ol>
+</div></section>
+
+<section><div class="w">
+  <h2>As dúvidas que mais travam a marcação</h2>
+  <ul class="barras bloco">
+    <li class="forte"><span>Quanto custa</span><i style="--v:1">31 conversas</i></li>
+    <li><span>Aceita convênio</span><i style="--v:.58">18</i></li>
+    <li><span>Quanto tempo dura</span><i style="--v:.35">11</i></li>
+  </ul>
+  <p class="nota">Leitura de 80 conversas de novembro, sem identificar ninguém. Preço vira o primeiro fixado.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>O que precisamos de vocês</h2>
+  <div class="rolar bloco"><table>
+    <thead><tr><th>O que</th><th>Quem</th><th>Até</th></tr></thead>
+    <tbody>
+      <tr><td>Tabela de preços de partida</td><td>Recepção</td><td>05/01</td></tr>
+      <tr><td>Manhã de gravação</td><td>Quem aparece nos vídeos</td><td>14/01</td></tr>
+    </tbody>
+  </table></div>
+  <div class="decisao bloco"><h3>Para decidir hoje</h3><p>O preço de partida pode aparecer no perfil?</p></div>
+</div></section>
+</main>
+</body>
+</html>
